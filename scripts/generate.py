@@ -83,6 +83,16 @@ def enrich_data(bands, clubs, cities, genres, gigs):
         c['city_token'] = city.get('token')
         c['gig_count']  = club_gig_counts.get(c['id'], 0)
 
+    # band.references ("См. также") stores the related band's id and name; most
+    # entries also carry a token, but not all. The id is the foreign key, so
+    # resolve the token from it and fall back to any stored value.
+    bands_by_id = {b['id']: b for b in bands}
+    for b in bands:
+        for ref in (b.get('references') or []):
+            target = bands_by_id.get(ref.get('id'))
+            if target:
+                ref['token'] = target['token']
+
     # A gig carries its own city_id, recorded when the venue was not a registered
     # club. Resolve it for display; fall back to the linked club's city.
     clubs_by_id = {c['id']: c for c in clubs}
