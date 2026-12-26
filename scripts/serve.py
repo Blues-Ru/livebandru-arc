@@ -9,7 +9,7 @@ import socketserver
 import urllib.parse
 from pathlib import Path
 
-SITE = Path(__file__).parent.parent.parent / "liveband-site"
+SITE = Path(__file__).parent.parent / "liveband-site"   # must match SITE in generate.py
 PORT = 8083
 
 
