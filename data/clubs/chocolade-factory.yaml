@@ -1,7 +1,9 @@
 id: 420
 token: chocolade-factory
 name: Шоколадная фабрика
-aliases: Арт-этаж, концерты, выставки, мастер-классы
+aliases: 'Арт-этаж, концерты, выставки, мастер-классы
+
+  Арт-этаж Шоколадная фабрика'
 alive: true
 address: Рабочая, 38
 subway: Площадь Ильича, Римская
@@ -19,3 +21,8 @@ clips:
   url: http://vk.com/club9311470
   name: Страница ВКонтакте
   sort_order: 100
+- id: 3390
+  type: weblink
+  url: http://shokoladnayafabrika.ru
+  name: Официальный сайт
+  sort_order: 0
