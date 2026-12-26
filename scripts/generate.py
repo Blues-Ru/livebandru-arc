@@ -909,7 +909,7 @@ def copy_static():
         else:
             shutil.copy2(s, d)
     shutil.copy2(TMPL / '404.html', dst / '404.html')
-    for name in ('robots.txt', '_routes.json'):
+    for name in ('robots.txt', '_routes.json', '_redirects'):
         shutil.copy2(ARC / name, dst / name)
 
 

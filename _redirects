@@ -1,0 +1,14 @@
+# Cloudflare Pages redirects for liveband.ru
+#
+# Club cards that were merged into another card. The merged-away token no
+# longer generates a page, so send it to the surviving card. The /* line
+# covers /gigs/ and any other sub-page.
+#
+# Generated pages only — www and http are handled in functions/_middleware.js.
+
+/club/blackbery-cafe/                   /club/blackberry-cafe/                  301
+/club/blackbery-cafe/*                  /club/blackberry-cafe/:splat            301
+/club/zapasnik/                         /club/art-garbage/                      301
+/club/zapasnik/*                        /club/art-garbage/:splat                301
+/club/art-ehtazh-shokoladnaya-fabrika/  /club/chocolade-factory/                301
+/club/art-ehtazh-shokoladnaya-fabrika/* /club/chocolade-factory/:splat          301
