@@ -1,3 +1,20 @@
+- id: 24593
+  date: '2012-01-11'
+  time: '20:00'
+  band_id: 554
+  band_name: Линии Жизни
+  band_token: linii-zhizni
+  club_name: Грааль
+  city_id: 101
+- id: 24594
+  date: '2012-01-13'
+  time: '20:00'
+  band_id: 232
+  band_name: Петрович Бэнд
+  band_token: petrovich-band
+  club_name: р-н "Спасский"
+  city_id: 52
+  price: 300 руб.
 - id: 24119
   date: '2012-01-17'
   time: '20:00'
@@ -19,15 +36,6 @@
   band_token: gastarbayter-blues
   club_name: Blues Cafe @ Сто ручьев
   city_id: 7
-- id: 24594
-  date: '2012-01-13'
-  time: '20:00'
-  band_id: 232
-  band_name: Петрович Бэнд
-  band_token: petrovich-band
-  club_name: р-н "Спасский"
-  city_id: 52
-  price: 300 руб.
 - id: 25163
   date: '2012-02-02'
   time: '20:00'
@@ -36,6 +44,23 @@
   band_token: linii-zhizni
   club_name: Грин
   city_id: 78
+- id: 25427
+  date: '2012-02-09'
+  time: '20:00'
+  band_id: 68
+  band_name: Эд Губайдуллин
+  band_token: edison
+  club_name: Каста
+  city_id: 1
+  price: 500 руб.
+- id: 25460
+  date: '2012-02-10'
+  time: '21:00'
+  band_id: 63
+  band_name: Вадим Иващенко и The Boneshakers
+  band_token: ivaschenko
+  club_name: ул Б Семеновская 20 стр 1   "Янтарь"
+  city_id: 1
 - id: 25447
   date: '2012-02-12'
   time: '18:00'
@@ -49,39 +74,6 @@
   - id: 512
     name: Marimba Plus
     token: marimba-plus
-- id: 24593
-  date: '2012-01-11'
-  time: '20:00'
-  band_id: 554
-  band_name: Линии Жизни
-  band_token: linii-zhizni
-  club_name: Грааль
-  city_id: 101
-- id: 24916
-  date: '2012-02-24'
-  time: '19:00'
-  band_name: Государственный оркестр джазовой музыки им. Олега Лундстрема, при уч.
-    Мари Карне
-  club_name: КЦ Вооруженных сил РФ, Краснознаменный зал
-  city_id: 1
-  price: 1000 руб.
-- id: 25460
-  date: '2012-02-10'
-  time: '21:00'
-  band_id: 63
-  band_name: Вадим Иващенко и The Boneshakers
-  band_token: ivaschenko
-  club_name: ул Б Семеновская 20 стр 1   "Янтарь"
-  city_id: 1
-- id: 25427
-  date: '2012-02-09'
-  time: '20:00'
-  band_id: 68
-  band_name: Эд Губайдуллин
-  band_token: edison
-  club_name: Каста
-  city_id: 1
-  price: 500 руб.
 - id: 25598
   date: '2012-02-18'
   time: '18:00'
@@ -93,6 +85,39 @@
   - id: 386
     name: Main Road
     token: main-road
+- id: 24916
+  date: '2012-02-24'
+  time: '19:00'
+  band_name: Государственный оркестр джазовой музыки им. Олега Лундстрема, при уч.
+    Мари Карне
+  club_name: КЦ Вооруженных сил РФ, Краснознаменный зал
+  city_id: 1
+  price: 1000 руб.
+- id: 26356
+  date: '2012-03-08'
+  time: '21:00'
+  band_id: 63
+  band_name: Вадим Иващенко и The Boneshakers
+  band_token: ivaschenko
+  club_name: Люсиновская ул., 9,   8 (499) 237-12-02
+  city_id: 1
+- id: 26386
+  date: '2012-03-14'
+  time: '20:00'
+  band_id: 19
+  band_name: Dr. Nick
+  band_token: dr-nick
+  club_name: Кофеон
+  city_id: 1
+  price: бесплатный
+- id: 26371
+  date: '2012-03-17'
+  band_id: 273
+  band_name: The Blues Gang
+  band_token: blues-gang
+  club_name: Литва
+  city_id: 61
+  price: бесплатный
 - id: 26323
   date: '2012-03-18'
   time: '17:00'
@@ -102,48 +127,6 @@
   club_name: МегаЧел
   city_id: 38
   price: 300 руб.
-- id: 26371
-  date: '2012-03-17'
-  band_id: 273
-  band_name: The Blues Gang
-  band_token: blues-gang
-  club_name: Литва
-  city_id: 61
-  price: бесплатный
-- id: 26356
-  date: '2012-03-08'
-  time: '21:00'
-  band_id: 63
-  band_name: Вадим Иващенко и The Boneshakers
-  band_token: ivaschenko
-  club_name: Люсиновская ул., 9,   8 (499) 237-12-02
-  city_id: 1
-- id: 27651
-  date: '2012-05-04'
-  time: '22:00'
-  band_id: 19
-  band_name: Dr. Nick
-  band_token: dr-nick
-  club_name: Квартира 44
-  city_id: 1
-  price: бесплатный
-- id: 27118
-  date: '2012-04-06'
-  time: '21:00'
-  band_id: 331
-  band_name: Haleo
-  band_token: haleo
-  club_name: Сретенка 26, метро Сухаревская, клуб Завтра
-  city_id: 1
-  price: 100 руб.
-- id: 27119
-  date: '2012-04-13'
-  time: '21:00'
-  band_id: 331
-  band_name: Haleo
-  band_token: haleo
-  club_name: метро Полянка, клуб квартира44
-  city_id: 1
 - id: 26571
   date: '2012-03-31'
   time: '20:00'
@@ -155,15 +138,6 @@
   - id: 167
     name: Макс Таврический
     token: max-tavrichesky
-- id: 26386
-  date: '2012-03-14'
-  time: '20:00'
-  band_id: 19
-  band_name: Dr. Nick
-  band_token: dr-nick
-  club_name: Кофеон
-  city_id: 1
-  price: бесплатный
 - id: 26635
   date: '2012-03-31'
   time: '14:00'
@@ -174,13 +148,15 @@
   city_id: 1
   price: бесплатный
   comments: Концерт-презентация дебютного альбома группы КОЛДСТРИМ. Вход СВОБОДНЫЙ
-- id: 26747
-  date: '2012-09-28'
-  time: '20:30'
-  band_name: The Kooks
-  club_name: Stadium-live
+- id: 27118
+  date: '2012-04-06'
+  time: '21:00'
+  band_id: 331
+  band_name: Haleo
+  band_token: haleo
+  club_name: Сретенка 26, метро Сухаревская, клуб Завтра
   city_id: 1
-  price: 1490 руб.
+  price: 100 руб.
 - id: 27139
   date: '2012-04-11'
   time: '19:00'
@@ -192,6 +168,28 @@
   - id: 454
     name: Osipov Friends
     token: osipov-friends
+- id: 27119
+  date: '2012-04-13'
+  time: '21:00'
+  band_id: 331
+  band_name: Haleo
+  band_token: haleo
+  club_name: метро Полянка, клуб квартира44
+  city_id: 1
+- id: 27256
+  date: '2012-04-21'
+  time: '21:00'
+  band_id: 97
+  band_name: Alex Soloviev
+  band_token: alex-soloviev
+  club_name: Fashion Pub
+  city_id: 1
+- id: 27318
+  date: '2012-04-23'
+  time: '23:00'
+  band_name: Пока не начался Джазз - ночной джазовый джем, True Flavas DJs
+  club_name: Griboedov Hill
+  city_id: 2
 - id: 27326
   date: '2012-05-01'
   time: '20:00'
@@ -203,14 +201,15 @@
   - id: 232
     name: Петрович Бэнд
     token: petrovich-band
-- id: 27256
-  date: '2012-04-21'
-  time: '21:00'
-  band_id: 97
-  band_name: Alex Soloviev
-  band_token: alex-soloviev
-  club_name: Fashion Pub
+- id: 27651
+  date: '2012-05-04'
+  time: '22:00'
+  band_id: 19
+  band_name: Dr. Nick
+  band_token: dr-nick
+  club_name: Квартира 44
   city_id: 1
+  price: бесплатный
 - id: 27308
   date: '2012-05-06'
   time: '17:00'
@@ -218,12 +217,6 @@
   club_name: СluBar
   city_id: 2
   price: 200-400 рублей
-- id: 27318
-  date: '2012-04-23'
-  time: '23:00'
-  band_name: Пока не начался Джазз - ночной джазовый джем, True Flavas DJs
-  club_name: Griboedov Hill
-  city_id: 2
 - id: 27649
   date: '2012-05-18'
   time: '20:00'
@@ -233,6 +226,50 @@
   club_name: Sorry Mama Bar
   city_id: 2
   price: бесплатный
+- id: 27841
+  date: '2012-05-20'
+  time: '18:00'
+  band_name: New Day Blues Band, Само Собой (soft-rock), Кукла Вуду (post-grunge),
+    Tracy
+  club_name: '"7 Док" (Докер Паб)'
+  city_id: 70
+  price: 25 грн.
+  extra_bands:
+  - id: 297
+    name: New Day Blues Band
+    token: new-day-blues-band
+- id: 27742
+  date: '2012-05-22'
+  time: '20:00'
+  band_id: 454
+  band_name: Osipov Friends
+  band_token: osipov-friends
+  club_name: Jazz Club "Квадрат". Филармония джазовой музыки.
+  city_id: 2
+- id: 27850
+  date: '2012-05-24'
+  time: '20:00'
+  band_id: 454
+  band_name: Osipov Friends
+  band_token: osipov-friends
+  club_name: 48 Стульев
+  city_id: 2
+- id: 27739
+  date: '2012-05-25'
+  time: '20:00'
+  band_id: 554
+  band_name: Линии Жизни
+  band_token: linii-zhizni
+  club_name: Волга
+  city_id: 101
+  comments: Акустика
+- id: 27774
+  date: '2012-05-27'
+  band_id: 153
+  band_name: SOBO
+  band_token: sobo
+  club_name: Блюзовый Фестиваль
+  city_id: 51
 - id: 27737
   date: '2012-05-28'
   time: '19:00'
@@ -244,46 +281,6 @@
   - id: 554
     name: Линии Жизни
     token: linii-zhizni
-- id: 27739
-  date: '2012-05-25'
-  time: '20:00'
-  band_id: 554
-  band_name: Линии Жизни
-  band_token: linii-zhizni
-  club_name: Волга
-  city_id: 101
-  comments: Акустика
-- id: 27709
-  date: '2012-06-06'
-  time: '20:00'
-  band_id: 19
-  band_name: Dr. Nick
-  band_token: dr-nick
-  club_name: теплоход Сильвер
-  city_id: 1
-- id: 27742
-  date: '2012-05-22'
-  time: '20:00'
-  band_id: 454
-  band_name: Osipov Friends
-  band_token: osipov-friends
-  club_name: Jazz Club "Квадрат". Филармония джазовой музыки.
-  city_id: 2
-- id: 27774
-  date: '2012-05-27'
-  band_id: 153
-  band_name: SOBO
-  band_token: sobo
-  club_name: Блюзовый Фестиваль
-  city_id: 51
-- id: 27850
-  date: '2012-05-24'
-  time: '20:00'
-  band_id: 454
-  band_name: Osipov Friends
-  band_token: osipov-friends
-  club_name: 48 Стульев
-  city_id: 2
 - id: 27881
   date: '2012-06-02'
   time: '20:00'
@@ -300,35 +297,14 @@
   - id: 199
     name: PsycheDelta Blues Band
     token: psychedelta
-- id: 27841
-  date: '2012-05-20'
-  time: '18:00'
-  band_name: New Day Blues Band, Само Собой (soft-rock), Кукла Вуду (post-grunge),
-    Tracy
-  club_name: '"7 Док" (Докер Паб)'
-  city_id: 70
-  price: 25 грн.
-  extra_bands:
-  - id: 297
-    name: New Day Blues Band
-    token: new-day-blues-band
-- id: 28154
-  date: '2012-06-30'
-  time: '15:00'
-  band_id: 569
-  band_name: Avocado Band
-  band_token: avocado
-  club_name: Площадка ДОСААФ ЮВАО в парке Кузьминки
+- id: 27709
+  date: '2012-06-06'
+  time: '20:00'
+  band_id: 19
+  band_name: Dr. Nick
+  band_token: dr-nick
+  club_name: теплоход Сильвер
   city_id: 1
-  price: бесплатный
-- id: 28476
-  date: '2012-06-15'
-  time: '18:00'
-  band_name: Третий "Квартирник". Антон Духовской, Сергей Калугин, Григорий Данской,
-    Наталья Гермогентова, Саша Ветров, Дмитрий Максимачев,, Роман Филиппов
-  club_name: Михайловский сад
-  city_id: 2
-  price: символически платный
 - id: 28519
   date: '2012-06-14'
   time: '21:00'
@@ -338,6 +314,14 @@
   club_name: Кому ОхотаКому  Охота   м.Бауманская, ул. Фридриха Энгельса, д. 3-5,
     стр.4
   city_id: 1
+- id: 28476
+  date: '2012-06-15'
+  time: '18:00'
+  band_name: Третий "Квартирник". Антон Духовской, Сергей Калугин, Григорий Данской,
+    Наталья Гермогентова, Саша Ветров, Дмитрий Максимачев,, Роман Филиппов
+  club_name: Михайловский сад
+  city_id: 2
+  price: символически платный
 - id: 28581
   date: '2012-06-25'
   time: '19:00'
@@ -346,6 +330,15 @@
   band_token: jumping-cats
   club_name: Фестиваль чешской кухни (парк Сокольники)
   city_id: 1
+- id: 28154
+  date: '2012-06-30'
+  time: '15:00'
+  band_id: 569
+  band_name: Avocado Band
+  band_token: avocado
+  club_name: Площадка ДОСААФ ЮВАО в парке Кузьминки
+  city_id: 1
+  price: бесплатный
 - id: 28579
   date: '2012-06-30'
   time: '15:00'
@@ -375,22 +368,6 @@
   - id: 573
     name: Shaky Jake
     token: shaky-jake
-- id: 29457
-  date: '2012-08-30'
-  time: '19:00'
-  band_id: 400
-  band_name: The Road Dogs
-  band_token: road-dogs
-  club_name: Re:public club
-  city_id: 17
-  price: '30.000'
-- id: 29551
-  date: '2012-09-08'
-  band_id: 19
-  band_name: Dr. Nick
-  band_token: dr-nick
-  club_name: Серпухов
-  city_id: 1
 - id: 28674
   date: '2012-06-30'
   time: '13:00'
@@ -426,6 +403,36 @@
   - id: 232
     name: Петрович Бэнд
     token: petrovich-band
+- id: 29457
+  date: '2012-08-30'
+  time: '19:00'
+  band_id: 400
+  band_name: The Road Dogs
+  band_token: road-dogs
+  club_name: Re:public club
+  city_id: 17
+  price: '30.000'
+- id: 29551
+  date: '2012-09-08'
+  band_id: 19
+  band_name: Dr. Nick
+  band_token: dr-nick
+  club_name: Серпухов
+  city_id: 1
+- id: 30083
+  date: '2012-09-27'
+  time: '19:00'
+  band_name: Prattica terza, Наталья Костина, немецкая музыка восемнадцатого века
+  club_name: Музей-усадьба Г. Р. Державина
+  city_id: 2
+  price: 400 рублей
+- id: 26747
+  date: '2012-09-28'
+  time: '20:30'
+  band_name: The Kooks
+  club_name: Stadium-live
+  city_id: 1
+  price: 1490 руб.
 - id: 30045
   date: '2012-09-28'
   time: '20:00'
@@ -437,22 +444,6 @@
   - id: 232
     name: Петрович Бэнд
     token: petrovich-band
-- id: 30083
-  date: '2012-09-27'
-  time: '19:00'
-  band_name: Prattica terza, Наталья Костина, немецкая музыка восемнадцатого века
-  club_name: Музей-усадьба Г. Р. Державина
-  city_id: 2
-  price: 400 рублей
-- id: 30636
-  date: '2012-10-14'
-  time: '20:00'
-  band_id: 120
-  band_name: Wolf Mail
-  band_token: wolf-mail
-  club_name: Живое ТВ
-  city_id: 1
-  price: бесплатный
 - id: 30635
   date: '2012-10-13'
   time: '21:00'
@@ -478,6 +469,15 @@
     \ атмосфера, своеобразный музыкальный разговор между близкими по духу людьми.\
     \ \r\n\r\nПриходите, мы вас всех очень ждем!\r\n\r\nЧиВ \r\n\r\nВход - 100 р.\r\
     \nАдрес: (8 марта, 8-д, вход со двора)\r\n\r\nСтраница встречи: http://vk.com/event43603701"
+- id: 30636
+  date: '2012-10-14'
+  time: '20:00'
+  band_id: 120
+  band_name: Wolf Mail
+  band_token: wolf-mail
+  club_name: Живое ТВ
+  city_id: 1
+  price: бесплатный
 - id: 30787
   date: '2012-10-19'
   time: '19:00'
@@ -510,14 +510,6 @@
   - id: 592
     name: Чемякин & Винтер
     token: chewin
-- id: 30861
-  date: '2012-11-16'
-  time: '21:00'
-  band_id: 68
-  band_name: Эд Губайдуллин
-  band_token: edison
-  club_name: кафе "Пеппер"
-  city_id: 1
 - id: 31501
   date: '2012-11-02'
   time: '22:00'
@@ -542,6 +534,62 @@
   band_name: Женщина с Бородой
   club_name: Оранж-центр
   city_id: 19
+- id: 31717
+  date: '2012-11-10'
+  time: '20:00'
+  band_id: 63
+  band_name: Вадим Иващенко и The Boneshakers
+  band_token: ivaschenko
+  club_name: '"Chalet"    МО, Химки, Кантри Парк, Панфилова 19'
+  city_id: 1
+- id: 31631
+  date: '2012-11-15'
+  time: '19:00'
+  band_id: 153
+  band_name: SOBO
+  band_token: sobo
+  club_name: MesAmis
+  city_id: 55
+- id: 30861
+  date: '2012-11-16'
+  time: '21:00'
+  band_id: 68
+  band_name: Эд Губайдуллин
+  band_token: edison
+  club_name: кафе "Пеппер"
+  city_id: 1
+- id: 31627
+  date: '2012-11-16'
+  time: '22:00'
+  band_id: 273
+  band_name: The Blues Gang
+  band_token: blues-gang
+  club_name: Aleksandri Pub, Parnu, Estonia
+  city_id: 61
+  price: бесплатный
+- id: 31632
+  date: '2012-11-16'
+  time: '20:00'
+  band_id: 153
+  band_name: SOBO
+  band_token: sobo
+  club_name: Маяк
+  city_id: 41
+- id: 31628
+  date: '2012-11-17'
+  time: '22:00'
+  band_id: 273
+  band_name: The Blues Gang
+  band_token: blues-gang
+  club_name: Somewere in Kaunas, Letland
+  city_id: 61
+  price: бесплатный
+- id: 30703
+  date: '2012-11-18'
+  time: '19:00'
+  band_name: Джон Маклафлин (гитара) и "The Fourth Dimension" (Великобритания)
+  club_name: Театр музкомедии
+  city_id: 17
 - id: 31550
   date: '2012-11-21'
   time: '19:00'
@@ -557,48 +605,6 @@
   club_name: Fontain Palace, Liepaja
   city_id: 61
   price: 400 руб.
-- id: 31631
-  date: '2012-11-15'
-  time: '19:00'
-  band_id: 153
-  band_name: SOBO
-  band_token: sobo
-  club_name: MesAmis
-  city_id: 55
-- id: 31661
-  date: '2012-11-24'
-  time: '21:00'
-  band_id: 97
-  band_name: Alex Soloviev
-  band_token: alex-soloviev
-  club_name: Мумикафе
-  city_id: 1
-- id: 31717
-  date: '2012-11-10'
-  time: '20:00'
-  band_id: 63
-  band_name: Вадим Иващенко и The Boneshakers
-  band_token: ivaschenko
-  club_name: '"Chalet"    МО, Химки, Кантри Парк, Панфилова 19'
-  city_id: 1
-- id: 31627
-  date: '2012-11-16'
-  time: '22:00'
-  band_id: 273
-  band_name: The Blues Gang
-  band_token: blues-gang
-  club_name: Aleksandri Pub, Parnu, Estonia
-  city_id: 61
-  price: бесплатный
-- id: 31628
-  date: '2012-11-17'
-  time: '22:00'
-  band_id: 273
-  band_name: The Blues Gang
-  band_token: blues-gang
-  club_name: Somewere in Kaunas, Letland
-  city_id: 61
-  price: бесплатный
 - id: 31775
   date: '2012-11-23'
   time: '20:00'
@@ -619,24 +625,6 @@
   - id: 612
     name: Splav Band'a
     token: splav
-- id: 32298
-  date: '2012-12-15'
-  time: '19:00'
-  band_id: 411
-  band_name: Гастарбайтер Блюз
-  band_token: gastarbayter-blues
-  club_name: Проект Облака
-  city_id: 8
-  price: 200 руб.
-- id: 32050
-  date: '2012-12-07'
-  time: '21:00'
-  band_id: 594
-  band_name: Yet No Name
-  band_token: 1582ma
-  club_name: Океан
-  city_id: 1
-  price: бесплатный
 - id: 32289
   date: '2012-12-05'
   time: '20:00'
@@ -646,6 +634,15 @@
   club_name: арт кафе Корова,http://city360.com.ua/korova/
   city_id: 15
   price: free
+- id: 32050
+  date: '2012-12-07'
+  time: '21:00'
+  band_id: 594
+  band_name: Yet No Name
+  band_token: 1582ma
+  club_name: Океан
+  city_id: 1
+  price: бесплатный
 - id: 32291
   date: '2012-12-09'
   time: '19:00'
@@ -655,22 +652,6 @@
   club_name: Проект Облака  http://vk.com/event46034246
   city_id: 8
   price: 200 руб.
-- id: 32294
-  date: '2012-12-14'
-  time: '21:00'
-  band_id: 114
-  band_name: Gulishian Trio
-  band_token: hovikgulishian
-  club_name: Ресторан "Ян Примус"
-  city_id: 1
-- id: 32295
-  date: '2012-12-21'
-  time: '21:00'
-  band_id: 114
-  band_name: Gulishian Trio
-  band_token: hovikgulishian
-  club_name: Ресторан "Ян Примус"
-  city_id: 1
 - id: 32303
   date: '2012-12-09'
   time: '16:00'
@@ -683,19 +664,6 @@
     \ новейшего сольного альбома Юлии Ломоносовой \"Чудесные Дары\" и менестрельская\
     \ программа \"Песни Томаса Лермонта\". Дружеское общение в теплой и уютной атмосфере\
     \ клуба.\r\nВход: 150р. - добровольные пожертвования.\r\nЗаходи, путник!"
-- id: 32302
-  date: '2012-12-21'
-  time: '21:30'
-  band_id: 594
-  band_name: Yet No Name
-  band_token: 1582ma
-  club_name: Океан
-  city_id: 1
-  price: бесплатный
-  comments: "Чистый рок-н-ролл, облаченный в задорные формы и передаваемый энергетически\
-    \ позитивным составом замечательной группы ...что может быть лучше в день Конца\
-    \ света!? :) \r\n21 декабря 2012, Начало концерта в 22-00\r\nДепозит на входе\
-    \ - 500р (учитывается при оплате съеденного и выпитого :) \r\n\r\nhttp://oceanbar.ru/afisha.html"
 - id: 32301
   date: '2012-12-10'
   time: '19:00'
@@ -715,3 +683,41 @@
     \ широко распространен в Ирландии и почитается там как национальное достояние.\
     \ Такой инструмент не используют арфисты академической школы, его нельзя услышать\
     \ на концерте симфонической музыки."
+- id: 32294
+  date: '2012-12-14'
+  time: '21:00'
+  band_id: 114
+  band_name: Gulishian Trio
+  band_token: hovikgulishian
+  club_name: Ресторан "Ян Примус"
+  city_id: 1
+- id: 32298
+  date: '2012-12-15'
+  time: '19:00'
+  band_id: 411
+  band_name: Гастарбайтер Блюз
+  band_token: gastarbayter-blues
+  club_name: Проект Облака
+  city_id: 8
+  price: 200 руб.
+- id: 32295
+  date: '2012-12-21'
+  time: '21:00'
+  band_id: 114
+  band_name: Gulishian Trio
+  band_token: hovikgulishian
+  club_name: Ресторан "Ян Примус"
+  city_id: 1
+- id: 32302
+  date: '2012-12-21'
+  time: '21:30'
+  band_id: 594
+  band_name: Yet No Name
+  band_token: 1582ma
+  club_name: Океан
+  city_id: 1
+  price: бесплатный
+  comments: "Чистый рок-н-ролл, облаченный в задорные формы и передаваемый энергетически\
+    \ позитивным составом замечательной группы ...что может быть лучше в день Конца\
+    \ света!? :) \r\n21 декабря 2012, Начало концерта в 22-00\r\nДепозит на входе\
+    \ - 500р (учитывается при оплате съеденного и выпитого :) \r\n\r\nhttp://oceanbar.ru/afisha.html"

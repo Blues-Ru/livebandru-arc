@@ -83,6 +83,16 @@ def enrich_data(bands, clubs, cities, genres, gigs):
         c['city_token'] = city.get('token')
         c['gig_count']  = club_gig_counts.get(c['id'], 0)
 
+    # A gig carries its own city_id, recorded when the venue was not a registered
+    # club. Resolve it for display; fall back to the linked club's city.
+    clubs_by_id = {c['id']: c for c in clubs}
+    for g in gigs:
+        city = cities_by_id.get(g.get('city_id'), {})
+        name = city.get('name')
+        if not name and g.get('club_id'):
+            name = (clubs_by_id.get(g['club_id']) or {}).get('city_name')
+        g['city_name'] = name
+
     bands_per_city: dict[int, int] = defaultdict(int)
     clubs_per_city: dict[int, int] = defaultdict(int)
     for b in bands:
