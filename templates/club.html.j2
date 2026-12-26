@@ -1,8 +1,7 @@
 {% extends "base.html.j2" %}
 {% block title %}{{ club.name }} — LiveBand.Ru{% endblock %}
+{% block item_nav %}{% include "item_nav.html.j2" %}{% endblock %}
 {% block content %}
-{% include "item_nav.html.j2" %}
-
 <div id="aboutBox">
   {% if main_photo %}
   <div class="photo">

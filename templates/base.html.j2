@@ -47,6 +47,8 @@
         </div>
       </div>
       <div id="mcol">
+        {# Tab menu stays outside .contentZone, whose table styles would break it #}
+        {% block item_nav %}{% endblock %}
         <div class="contentZone">
           {% block content %}{% endblock %}
         </div>

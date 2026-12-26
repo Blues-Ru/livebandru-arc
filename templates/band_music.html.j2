@@ -1,8 +1,7 @@
 {% extends "base.html.j2" %}
 {% block title %}{{ band.name }} — Музыка — LiveBand.Ru{% endblock %}
+{% block item_nav %}{% include "item_nav.html.j2" %}{% endblock %}
 {% block content %}
-{% include "item_nav.html.j2" %}
-
 {% if youtube_clips %}
 <h3 class="und">Видео</h3>
 {% for clip in youtube_clips %}
