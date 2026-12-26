@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "include": [
+    "/band/*/images/*",
+    "/band/*/music/*.mp3",
+    "/club/*/images/*"
+  ],
+  "exclude": []
+}

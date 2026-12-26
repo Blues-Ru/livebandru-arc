@@ -2,6 +2,8 @@
  * Cloudflare Pages Function middleware.
  * Proxies /band/{token}/images/{file} and /band/{token}/music/{file}
  * to the R2-backed media CDN.
+ *
+ * Runs only for URLs listed in /_routes.json; add new media patterns there too.
  */
 
 const MEDIA_BASE = 'https://internal-media.blues.ru/livebandru-media';
