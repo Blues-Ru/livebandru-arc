@@ -12,3 +12,8 @@ clips:
   url: http://www.cdk.ru/
   name: Официальный сайт
   sort_order: 0
+- id: 1330
+  type: rss
+  url: http://www.cdk.ru/rss/
+  sort_order: 99
+aliases: CDК МАИ
