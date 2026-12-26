@@ -1,0 +1,16 @@
+- id: 41393
+  date: '2014-02-20'
+  time: '20:00'
+  band_name: Cross B Band, Deluxe Blues Band
+  club_id: 945
+  club_name: 7й Док (Докер Паб)
+  club_token: 7-dok
+  club_name_raw: 7й Док Бульвар Шевченко 65
+  city_id: 70
+  extra_bands:
+  - id: 377
+    name: Deluxe Blues Band
+    token: deluxe-blues-band
+  - id: 390
+    name: Cross B Band
+    token: cross-b-band

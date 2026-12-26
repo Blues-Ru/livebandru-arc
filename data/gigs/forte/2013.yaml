@@ -1,12 +1,3 @@
-- id: 33123
-  date: '2013-01-10'
-  time: '20:00'
-  band_id: 77
-  band_name: Алехин & Salt Peanutz
-  band_token: salt-peanutz
-  club_id: 1
-  club_name: Forte
-  club_token: forte
 - id: 32791
   date: '2013-01-02'
   time: '20:00'
@@ -16,12 +7,27 @@
   club_id: 1
   club_name: Forte
   club_token: forte
-- id: 33525
-  date: '2013-02-13'
+- id: 33123
+  date: '2013-01-10'
   time: '20:00'
-  band_id: 331
-  band_name: Haleo
-  band_token: haleo
+  band_id: 77
+  band_name: Алехин & Salt Peanutz
+  band_token: salt-peanutz
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 33670
+  date: '2013-01-31'
+  band_id: 24
+  band_name: Belinov Blues Band
+  band_token: belinov-blues-band
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 33671
+  date: '2013-02-01'
+  time: '20:00'
+  band_name: Артур Беркут
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -70,6 +76,44 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+- id: 33672
+  date: '2013-02-07'
+  time: '20:00'
+  band_name: Алексей Козлов и «Арсенал»
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+  extra_bands:
+  - id: 110
+    name: Алексей Козлов и Арсенал
+    token: alexey-kozlov
+- id: 33162
+  date: '2013-02-08'
+  time: '20:00'
+  band_id: 591
+  band_name: Chiefs Band
+  band_token: chiefs-band
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+  club_name_raw: клуб "Форте"
+  city_id: 1
+- id: 33891
+  date: '2013-02-08'
+  time: '21:00'
+  band_id: 591
+  band_name: Chiefs Band
+  band_token: chiefs-band
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 33673
+  date: '2013-02-09'
+  time: '20:00'
+  band_name: Egari (Грузия)
+  club_id: 1
+  club_name: Forte
+  club_token: forte
 - id: 33658
   date: '2013-02-10'
   time: '20:00'
@@ -97,6 +141,32 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+- id: 33525
+  date: '2013-02-13'
+  time: '20:00'
+  band_id: 331
+  band_name: Haleo
+  band_token: haleo
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 33674
+  date: '2013-02-14'
+  time: '20:00'
+  band_name: Smooth Jazz Шоу Святослава Текучева и Евгения Ревнюка
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 33833
+  date: '2013-02-15'
+  time: '20:00'
+  band_id: 18
+  band_name: MISHOURIS Blues
+  band_token: mishouris
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+  price: 500 руб.
 - id: 33661
   date: '2013-02-18'
   time: '20:00'
@@ -124,12 +194,32 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+- id: 33675
+  date: '2013-02-21'
+  time: '20:00'
+  band_name: Алексей Козлов и «Арсенал»
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+  extra_bands:
+  - id: 110
+    name: Алексей Козлов и Арсенал
+    token: alexey-kozlov
 - id: 33664
   date: '2013-02-22'
   time: '20:00'
   band_id: 160
   band_name: Андрей Давидян и Sound Cake
   band_token: sound-cake
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 34165
+  date: '2013-02-22'
+  time: '20:00'
+  band_id: 77
+  band_name: Алехин & Salt Peanutz
+  band_token: salt-peanutz
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -178,92 +268,6 @@
   club_id: 1
   club_name: Forte
   club_token: forte
-- id: 33670
-  date: '2013-01-31'
-  band_id: 24
-  band_name: Belinov Blues Band
-  band_token: belinov-blues-band
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 33671
-  date: '2013-02-01'
-  time: '20:00'
-  band_name: Артур Беркут
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 33672
-  date: '2013-02-07'
-  time: '20:00'
-  band_name: Алексей Козлов и «Арсенал»
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-  extra_bands:
-  - id: 110
-    name: Алексей Козлов и Арсенал
-    token: alexey-kozlov
-- id: 33673
-  date: '2013-02-09'
-  time: '20:00'
-  band_name: Egari (Грузия)
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 33674
-  date: '2013-02-14'
-  time: '20:00'
-  band_name: Smooth Jazz Шоу Святослава Текучева и Евгения Ревнюка
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 33675
-  date: '2013-02-21'
-  time: '20:00'
-  band_name: Алексей Козлов и «Арсенал»
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-  extra_bands:
-  - id: 110
-    name: Алексей Козлов и Арсенал
-    token: alexey-kozlov
-- id: 33833
-  date: '2013-02-15'
-  time: '20:00'
-  band_id: 18
-  band_name: MISHOURIS Blues
-  band_token: mishouris
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-  price: 500 руб.
-- id: 34165
-  date: '2013-02-22'
-  time: '20:00'
-  band_id: 77
-  band_name: Алехин & Salt Peanutz
-  band_token: salt-peanutz
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 33891
-  date: '2013-02-08'
-  time: '21:00'
-  band_id: 591
-  band_name: Chiefs Band
-  band_token: chiefs-band
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 34658
-  date: '2013-03-15'
-  time: '20:00'
-  band_name: Real Jam
-  club_id: 1
-  club_name: Forte
-  club_token: forte
 - id: 34449
   date: '2013-03-01'
   time: '20:00'
@@ -288,6 +292,24 @@
   band_id: 162
   band_name: Esh
   band_token: esh
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 34466
+  date: '2013-03-06'
+  time: '20:00'
+  band_id: 83
+  band_name: Николай Садиков
+  band_token: sadikov
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 34467
+  date: '2013-03-07'
+  time: '20:00'
+  band_id: 110
+  band_name: Алексей Козлов и Арсенал
+  band_token: alexey-kozlov
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -345,6 +367,13 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+- id: 34658
+  date: '2013-03-15'
+  time: '20:00'
+  band_name: Real Jam
+  club_id: 1
+  club_name: Forte
+  club_token: forte
 - id: 34458
   date: '2013-03-17'
   time: '20:00'
@@ -369,6 +398,24 @@
   band_id: 162
   band_name: Esh
   band_token: esh
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 34468
+  date: '2013-03-20'
+  time: '20:00'
+  band_id: 83
+  band_name: Николай Садиков
+  band_token: sadikov
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 34469
+  date: '2013-03-21'
+  time: '20:00'
+  band_id: 110
+  band_name: Алексей Козлов и Арсенал
+  band_token: alexey-kozlov
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -417,57 +464,12 @@
   club_id: 1
   club_name: Forte
   club_token: forte
-- id: 34466
-  date: '2013-03-06'
-  time: '20:00'
-  band_id: 83
-  band_name: Николай Садиков
-  band_token: sadikov
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 34467
-  date: '2013-03-07'
-  time: '20:00'
-  band_id: 110
-  band_name: Алексей Козлов и Арсенал
-  band_token: alexey-kozlov
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 34468
-  date: '2013-03-20'
-  time: '20:00'
-  band_id: 83
-  band_name: Николай Садиков
-  band_token: sadikov
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 34469
-  date: '2013-03-21'
-  time: '20:00'
-  band_id: 110
-  band_name: Алексей Козлов и Арсенал
-  band_token: alexey-kozlov
-  club_id: 1
-  club_name: Forte
-  club_token: forte
 - id: 34656
   date: '2013-03-27'
   time: '20:00'
   band_id: 331
   band_name: Haleo
   band_token: haleo
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 34657
-  date: '2013-03-31'
-  time: '20:00'
-  band_id: 15
-  band_name: Modern Blues Band
-  band_token: modern-blues-band
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -484,6 +486,15 @@
   band_id: 182
   band_name: Balls of Fire
   band_token: balls-of-fire
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 34657
+  date: '2013-03-31'
+  time: '20:00'
+  band_id: 15
+  band_name: Modern Blues Band
+  band_token: modern-blues-band
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -511,6 +522,27 @@
   band_id: 162
   band_name: Esh
   band_token: esh
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 35422
+  date: '2013-04-10'
+  time: '20:00'
+  band_name: Classy Jazz
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 35423
+  date: '2013-04-11'
+  time: '20:00'
+  band_name: Андрей Кондаков Electric Project
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 35424
+  date: '2013-04-12'
+  time: '20:00'
+  band_name: Real Jam
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -550,6 +582,15 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+- id: 35425
+  date: '2013-04-17'
+  time: '20:00'
+  band_id: 83
+  band_name: Николай Садиков
+  band_token: sadikov
+  club_id: 1
+  club_name: Forte
+  club_token: forte
 - id: 35414
   date: '2013-04-18'
   time: '20:00'
@@ -559,6 +600,20 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+- id: 35426
+  date: '2013-04-20'
+  time: '20:00'
+  band_name: John Nemeth (USA) & The Jumpin' Cats
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+  extra_bands:
+  - id: 46
+    name: The Jumping Cats
+    token: jumping-cats
+  - id: 624
+    name: John Nemeth
+    token: john-nemeth
 - id: 35415
   date: '2013-04-21'
   time: '20:00'
@@ -594,6 +649,33 @@
   club_name: Forte
   club_token: forte
   price: бесплатный
+- id: 35427
+  date: '2013-04-25'
+  time: '20:00'
+  band_id: 110
+  band_name: Алексей Козлов и Арсенал
+  band_token: alexey-kozlov
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+  price: 500 руб.
+- id: 35685
+  date: '2013-04-26'
+  time: '20:00'
+  band_name: Закрытое мероприятие
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 35428
+  date: '2013-04-27'
+  time: '20:00'
+  band_id: 160
+  band_name: Андрей Давидян и Sound Cake
+  band_token: sound-cake
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+  price: 500 руб.
 - id: 35420
   date: '2013-04-29'
   time: '20:00'
@@ -612,70 +694,6 @@
   club_id: 1
   club_name: Forte
   club_token: forte
-- id: 35422
-  date: '2013-04-10'
-  time: '20:00'
-  band_name: Classy Jazz
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 35423
-  date: '2013-04-11'
-  time: '20:00'
-  band_name: Андрей Кондаков Electric Project
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 35424
-  date: '2013-04-12'
-  time: '20:00'
-  band_name: Real Jam
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 35425
-  date: '2013-04-17'
-  time: '20:00'
-  band_id: 83
-  band_name: Николай Садиков
-  band_token: sadikov
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 35426
-  date: '2013-04-20'
-  time: '20:00'
-  band_name: John Nemeth (USA) & The Jumpin' Cats
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-  extra_bands:
-  - id: 46
-    name: The Jumping Cats
-    token: jumping-cats
-  - id: 624
-    name: John Nemeth
-    token: john-nemeth
-- id: 35427
-  date: '2013-04-25'
-  time: '20:00'
-  band_id: 110
-  band_name: Алексей Козлов и Арсенал
-  band_token: alexey-kozlov
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-  price: 500 руб.
-- id: 35428
-  date: '2013-04-27'
-  time: '20:00'
-  band_id: 160
-  band_name: Андрей Давидян и Sound Cake
-  band_token: sound-cake
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-  price: 500 руб.
 - id: 35573
   date: '2013-05-01'
   time: '20:00'
@@ -691,43 +709,6 @@
   band_id: 83
   band_name: Николай Садиков
   band_token: sadikov
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-  price: 500 руб.
-- id: 35685
-  date: '2013-04-26'
-  time: '20:00'
-  band_name: Закрытое мероприятие
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 35687
-  date: '2013-05-05'
-  time: '20:00'
-  band_id: 15
-  band_name: Modern Blues Band
-  band_token: modern-blues-band
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-  price: 500 руб.
-- id: 35688
-  date: '2013-05-06'
-  time: '20:00'
-  band_id: 161
-  band_name: Анна Королева и группа Jump
-  band_token: anna-koroleva
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-  price: 500 руб.
-- id: 35690
-  date: '2013-05-08'
-  time: '20:00'
-  band_id: 331
-  band_name: Haleo
-  band_token: haleo
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -752,8 +733,8 @@
   club_name: Forte
   club_token: forte
   price: 500 руб.
-- id: 35956
-  date: '2013-05-26'
+- id: 35687
+  date: '2013-05-05'
   time: '20:00'
   band_id: 15
   band_name: Modern Blues Band
@@ -761,12 +742,33 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+  price: 500 руб.
+- id: 35688
+  date: '2013-05-06'
+  time: '20:00'
+  band_id: 161
+  band_name: Анна Королева и группа Jump
+  band_token: anna-koroleva
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+  price: 500 руб.
 - id: 35689
   date: '2013-05-07'
   time: '20:00'
   band_id: 162
   band_name: Esh
   band_token: esh
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+  price: 500 руб.
+- id: 35690
+  date: '2013-05-08'
+  time: '20:00'
+  band_id: 331
+  band_name: Haleo
+  band_token: haleo
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -781,6 +783,15 @@
   club_name: Forte
   club_token: forte
   price: 500 руб.
+- id: 35711
+  date: '2013-05-11'
+  time: '20:00'
+  band_id: 182
+  band_name: Balls of Fire
+  band_token: balls-of-fire
+  club_id: 1
+  club_name: Forte
+  club_token: forte
 - id: 35700
   date: '2013-05-12'
   time: '20:00'
@@ -879,15 +890,6 @@
   club_id: 1
   club_name: Forte
   club_token: forte
-- id: 35711
-  date: '2013-05-11'
-  time: '20:00'
-  band_id: 182
-  band_name: Balls of Fire
-  band_token: balls-of-fire
-  club_id: 1
-  club_name: Forte
-  club_token: forte
 - id: 35712
   date: '2013-05-23'
   time: '20:00'
@@ -905,6 +907,15 @@
   band_id: 182
   band_name: Balls of Fire
   band_token: balls-of-fire
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 35956
+  date: '2013-05-26'
+  time: '20:00'
+  band_id: 15
+  band_name: Modern Blues Band
+  band_token: modern-blues-band
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -950,22 +961,22 @@
   club_name: Forte
   club_token: forte
   price: 500 руб.
-- id: 36560
-  date: '2013-06-03'
-  time: '20:00'
-  band_id: 161
-  band_name: Анна Королева и группа Jump
-  band_token: anna-koroleva
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-  price: 500 руб.
 - id: 36443
   date: '2013-05-31'
   time: '20:00'
   band_id: 18
   band_name: MISHOURIS Blues
   band_token: mishouris
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+  price: 500 руб.
+- id: 36560
+  date: '2013-06-03'
+  time: '20:00'
+  band_id: 161
+  band_name: Анна Королева и группа Jump
+  band_token: anna-koroleva
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -993,6 +1004,14 @@
   band_id: 110
   band_name: Алексей Козлов и Арсенал
   band_token: alexey-kozlov
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+  price: 500 руб.
+- id: 36564
+  date: '2013-06-07'
+  time: '20:00'
+  band_name: Real JAM
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -1064,81 +1083,6 @@
   club_name: Forte
   club_token: forte
   price: 750 руб.
-- id: 36564
-  date: '2013-06-07'
-  time: '20:00'
-  band_name: Real JAM
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-  price: 500 руб.
-- id: 36871
-  date: '2013-06-30'
-  time: '20:00'
-  band_id: 15
-  band_name: Modern Blues Band
-  band_token: modern-blues-band
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-  price: 500 руб.
-- id: 36872
-  date: '2013-07-01'
-  time: '20:00'
-  band_name: Закрытое мероприятие
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 36873
-  date: '2013-07-02'
-  time: '20:00'
-  band_id: 162
-  band_name: Esh
-  band_token: esh
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-  price: 500 руб.
-- id: 36874
-  date: '2013-07-03'
-  time: '20:00'
-  band_id: 331
-  band_name: Haleo
-  band_token: haleo
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-  price: 500 руб.
-- id: 36875
-  date: '2013-07-04'
-  time: '20:00'
-  band_id: 110
-  band_name: Алексей Козлов и Арсенал
-  band_token: alexey-kozlov
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-  price: 500 руб.
-- id: 36856
-  date: '2013-06-28'
-  time: '20:00'
-  band_id: 160
-  band_name: Андрей Давидян и Sound Cake
-  band_token: sound-cake
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-  price: 500 руб.
-- id: 36857
-  date: '2013-06-29'
-  time: '20:00'
-  band_id: 18
-  band_name: MISHOURIS Blues
-  band_token: mishouris
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-  price: 500 руб.
 - id: 36847
   date: '2013-06-19'
   time: '20:00'
@@ -1225,61 +1169,28 @@
   - id: 12
     name: Денис Мажуков и Off Beat
     token: offbeat
-- id: 37371
-  date: '2013-07-15'
+- id: 36856
+  date: '2013-06-28'
   time: '20:00'
-  band_id: 77
-  band_name: Алехин & Salt Peanutz
-  band_token: salt-peanutz
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 37374
-  date: '2013-07-16'
-  time: '20:00'
-  band_id: 162
-  band_name: Esh
-  band_token: esh
+  band_id: 160
+  band_name: Андрей Давидян и Sound Cake
+  band_token: sound-cake
   club_id: 1
   club_name: Forte
   club_token: forte
   price: 500 руб.
-- id: 37375
-  date: '2013-07-17'
+- id: 36857
+  date: '2013-06-29'
   time: '20:00'
-  band_id: 331
-  band_name: Haleo
-  band_token: haleo
+  band_id: 18
+  band_name: MISHOURIS Blues
+  band_token: mishouris
   club_id: 1
   club_name: Forte
   club_token: forte
   price: 500 руб.
-- id: 37376
-  date: '2013-07-18'
-  time: '20:00'
-  band_name: Lazer Lloyd (USA-Israel)
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 37377
-  date: '2013-07-19'
-  time: '20:00'
-  band_id: 182
-  band_name: Balls of Fire
-  band_token: balls-of-fire
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-  price: 750 руб.
-- id: 37378
-  date: '2013-07-20'
-  time: '20:00'
-  band_name: Закрытое мероприятие
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 37379
-  date: '2013-07-21'
+- id: 36871
+  date: '2013-06-30'
   time: '20:00'
   band_id: 15
   band_name: Modern Blues Band
@@ -1288,13 +1199,43 @@
   club_name: Forte
   club_token: forte
   price: 500 руб.
-- id: 37380
-  date: '2013-07-22'
+- id: 36872
+  date: '2013-07-01'
   time: '20:00'
   band_name: Закрытое мероприятие
   club_id: 1
   club_name: Forte
   club_token: forte
+- id: 36873
+  date: '2013-07-02'
+  time: '20:00'
+  band_id: 162
+  band_name: Esh
+  band_token: esh
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+  price: 500 руб.
+- id: 36874
+  date: '2013-07-03'
+  time: '20:00'
+  band_id: 331
+  band_name: Haleo
+  band_token: haleo
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+  price: 500 руб.
+- id: 36875
+  date: '2013-07-04'
+  time: '20:00'
+  band_id: 110
+  band_name: Алексей Козлов и Арсенал
+  band_token: alexey-kozlov
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+  price: 500 руб.
 - id: 37326
   date: '2013-07-07'
   time: '20:00'
@@ -1372,6 +1313,76 @@
   club_name: Forte
   club_token: forte
   price: 500 руб.
+- id: 37371
+  date: '2013-07-15'
+  time: '20:00'
+  band_id: 77
+  band_name: Алехин & Salt Peanutz
+  band_token: salt-peanutz
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 37374
+  date: '2013-07-16'
+  time: '20:00'
+  band_id: 162
+  band_name: Esh
+  band_token: esh
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+  price: 500 руб.
+- id: 37375
+  date: '2013-07-17'
+  time: '20:00'
+  band_id: 331
+  band_name: Haleo
+  band_token: haleo
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+  price: 500 руб.
+- id: 37376
+  date: '2013-07-18'
+  time: '20:00'
+  band_name: Lazer Lloyd (USA-Israel)
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 37377
+  date: '2013-07-19'
+  time: '20:00'
+  band_id: 182
+  band_name: Balls of Fire
+  band_token: balls-of-fire
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+  price: 750 руб.
+- id: 37378
+  date: '2013-07-20'
+  time: '20:00'
+  band_name: Закрытое мероприятие
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 37379
+  date: '2013-07-21'
+  time: '20:00'
+  band_id: 15
+  band_name: Modern Blues Band
+  band_token: modern-blues-band
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+  price: 500 руб.
+- id: 37380
+  date: '2013-07-22'
+  time: '20:00'
+  band_name: Закрытое мероприятие
+  club_id: 1
+  club_name: Forte
+  club_token: forte
 - id: 37558
   date: '2013-07-29'
   time: '20:00'
@@ -1383,6 +1394,13 @@
   - id: 161
     name: Анна Королева и группа Jump
     token: anna-koroleva
+- id: 37577
+  date: '2013-07-30'
+  time: '20:00'
+  band_name: Bairro Do Sol (Бразилия)
+  club_id: 1
+  club_name: Forte
+  club_token: forte
 - id: 37559
   date: '2013-07-31'
   time: '20:00'
@@ -1392,12 +1410,26 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+- id: 37578
+  date: '2013-08-01'
+  time: '20:00'
+  band_name: Classy Jazz
+  club_id: 1
+  club_name: Forte
+  club_token: forte
 - id: 37560
   date: '2013-08-02'
   time: '20:00'
   band_id: 132
   band_name: Сергей Манукян
   band_token: manukyan
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 37579
+  date: '2013-08-03'
+  time: '20:00'
+  band_name: Ани Арзу
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -1430,6 +1462,26 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+- id: 37580
+  date: '2013-08-07'
+  time: '20:00'
+  band_id: 83
+  band_name: Николай Садиков
+  band_token: sadikov
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 37581
+  date: '2013-08-08'
+  time: '20:00'
+  band_name: Алексей Козлов и «Арсенал»
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+  extra_bands:
+  - id: 110
+    name: Алексей Козлов и Арсенал
+    token: alexey-kozlov
 - id: 37564
   date: '2013-08-10'
   time: '20:00'
@@ -1459,6 +1511,13 @@
   - id: 161
     name: Анна Королева и группа Jump
     token: anna-koroleva
+- id: 37582
+  date: '2013-08-13'
+  time: '20:00'
+  band_name: Bairro Do Sol (Бразилия)
+  club_id: 1
+  club_name: Forte
+  club_token: forte
 - id: 37567
   date: '2013-08-14'
   time: '20:00'
@@ -1506,6 +1565,15 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+- id: 37583
+  date: '2013-08-21'
+  time: '20:00'
+  band_id: 83
+  band_name: Николай Садиков
+  band_token: sadikov
+  club_id: 1
+  club_name: Forte
+  club_token: forte
 - id: 37572
   date: '2013-08-22'
   time: '20:00'
@@ -1533,63 +1601,6 @@
   club_id: 1
   club_name: Forte
   club_token: forte
-- id: 37577
-  date: '2013-07-30'
-  time: '20:00'
-  band_name: Bairro Do Sol (Бразилия)
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 37578
-  date: '2013-08-01'
-  time: '20:00'
-  band_name: Classy Jazz
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 37579
-  date: '2013-08-03'
-  time: '20:00'
-  band_name: Ани Арзу
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 37580
-  date: '2013-08-07'
-  time: '20:00'
-  band_id: 83
-  band_name: Николай Садиков
-  band_token: sadikov
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 37581
-  date: '2013-08-08'
-  time: '20:00'
-  band_name: Алексей Козлов и «Арсенал»
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-  extra_bands:
-  - id: 110
-    name: Алексей Козлов и Арсенал
-    token: alexey-kozlov
-- id: 37582
-  date: '2013-08-13'
-  time: '20:00'
-  band_name: Bairro Do Sol (Бразилия)
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 37583
-  date: '2013-08-21'
-  time: '20:00'
-  band_id: 83
-  band_name: Николай Садиков
-  band_token: sadikov
-  club_id: 1
-  club_name: Forte
-  club_token: forte
 - id: 37575
   date: '2013-08-26'
   time: '20:00'
@@ -1607,15 +1618,6 @@
   band_id: 162
   band_name: Esh
   band_token: esh
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 38055
-  date: '2013-09-27'
-  time: '20:00'
-  band_id: 632
-  band_name: Real Jam
-  band_token: real-jam
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -1722,6 +1724,15 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+- id: 38580
+  date: '2013-09-12'
+  time: '20:00'
+  band_id: 203
+  band_name: Mama's Bad Boys
+  band_token: mamas-bad-boys
+  club_id: 1
+  club_name: Forte
+  club_token: forte
 - id: 38083
   date: '2013-09-14'
   time: '20:00'
@@ -1798,15 +1809,6 @@
   - id: 161
     name: Анна Королева и группа Jump
     token: anna-koroleva
-- id: 38581
-  date: '2013-09-25'
-  time: '20:00'
-  band_id: 83
-  band_name: Николай Садиков
-  band_token: sadikov
-  club_id: 1
-  club_name: Forte
-  club_token: forte
 - id: 38576
   date: '2013-09-24'
   time: '20:00'
@@ -1816,12 +1818,30 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+- id: 38581
+  date: '2013-09-25'
+  time: '20:00'
+  band_id: 83
+  band_name: Николай Садиков
+  band_token: sadikov
+  club_id: 1
+  club_name: Forte
+  club_token: forte
 - id: 38577
   date: '2013-09-26'
   time: '20:00'
   band_id: 364
   band_name: Валерий Каримов
   band_token: valery-karimov
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 38055
+  date: '2013-09-27'
+  time: '20:00'
+  band_id: 632
+  band_name: Real Jam
+  band_token: real-jam
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -1843,12 +1863,12 @@
   club_id: 1
   club_name: Forte
   club_token: forte
-- id: 38580
-  date: '2013-09-12'
+- id: 39263
+  date: '2013-10-18'
   time: '20:00'
-  band_id: 203
-  band_name: Mama's Bad Boys
-  band_token: mamas-bad-boys
+  band_id: 77
+  band_name: Алехин & Salt Peanutz
+  band_token: salt-peanutz
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -1862,15 +1882,6 @@
   club_name: Forte
   club_token: forte
   price: 500 руб.
-- id: 39263
-  date: '2013-10-18'
-  time: '20:00'
-  band_id: 77
-  band_name: Алехин & Salt Peanutz
-  band_token: salt-peanutz
-  club_id: 1
-  club_name: Forte
-  club_token: forte
 - id: 39647
   date: '2013-10-26'
   time: '20:00'
@@ -1891,12 +1902,30 @@
   - id: 161
     name: Анна Королева и группа Jump
     token: anna-koroleva
+- id: 39661
+  date: '2013-10-30'
+  time: '20:00'
+  band_id: 83
+  band_name: Николай Садиков
+  band_token: sadikov
+  club_id: 1
+  club_name: Forte
+  club_token: forte
 - id: 39649
   date: '2013-10-31'
   time: '20:00'
   band_id: 160
   band_name: Андрей Давидян и Sound Cake
   band_token: sound-cake
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 39662
+  date: '2013-11-01'
+  time: '20:00'
+  band_id: 182
+  band_name: Balls of Fire
+  band_token: balls-of-fire
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -1918,12 +1947,26 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+- id: 39663
+  date: '2013-11-06'
+  time: '20:00'
+  band_name: Лера Гехнер & Alexey Popov Project
+  club_id: 1
+  club_name: Forte
+  club_token: forte
 - id: 39652
   date: '2013-11-07'
   time: '20:00'
   band_id: 132
   band_name: Сергей Манукян
   band_token: manukyan
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 39664
+  date: '2013-11-08'
+  time: '20:00'
+  band_name: Prime Time
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -1956,12 +1999,33 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+- id: 39665
+  date: '2013-11-13'
+  time: '20:00'
+  band_name: Classy Jazz
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 39666
+  date: '2013-11-14'
+  time: '20:00'
+  band_name: Therr Maitz
+  club_id: 1
+  club_name: Forte
+  club_token: forte
 - id: 39656
   date: '2013-11-15'
   time: '20:00'
   band_id: 160
   band_name: Андрей Давидян и Sound Cake
   band_token: sound-cake
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 39667
+  date: '2013-11-16'
+  time: '20:00'
+  band_name: Артур Беркут
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -2000,59 +2064,6 @@
   band_id: 331
   band_name: Haleo
   band_token: haleo
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 39661
-  date: '2013-10-30'
-  time: '20:00'
-  band_id: 83
-  band_name: Николай Садиков
-  band_token: sadikov
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 39662
-  date: '2013-11-01'
-  time: '20:00'
-  band_id: 182
-  band_name: Balls of Fire
-  band_token: balls-of-fire
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 39663
-  date: '2013-11-06'
-  time: '20:00'
-  band_name: Лера Гехнер & Alexey Popov Project
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 39664
-  date: '2013-11-08'
-  time: '20:00'
-  band_name: Prime Time
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 39665
-  date: '2013-11-13'
-  time: '20:00'
-  band_name: Classy Jazz
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 39666
-  date: '2013-11-14'
-  time: '20:00'
-  band_name: Therr Maitz
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 39667
-  date: '2013-11-16'
-  time: '20:00'
-  band_name: Артур Беркут
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -2110,6 +2121,15 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+- id: 40115
+  date: '2013-11-27'
+  time: '20:00'
+  band_id: 83
+  band_name: Николай Садиков
+  band_token: sadikov
+  club_id: 1
+  club_name: Forte
+  club_token: forte
 - id: 40113
   date: '2013-11-28'
   time: '20:00'
@@ -2128,39 +2148,12 @@
   club_id: 1
   club_name: Forte
   club_token: forte
-- id: 40115
-  date: '2013-11-27'
-  time: '20:00'
-  band_id: 83
-  band_name: Николай Садиков
-  band_token: sadikov
-  club_id: 1
-  club_name: Forte
-  club_token: forte
 - id: 40116
   date: '2013-11-30'
   time: '20:00'
   band_id: 182
   band_name: Balls of Fire
   band_token: balls-of-fire
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 40272
-  date: '2013-12-05'
-  time: '20:00'
-  band_id: 160
-  band_name: Андрей Давидян и Sound Cake
-  band_token: sound-cake
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 40277
-  date: '2013-12-12'
-  time: '20:00'
-  band_id: 80
-  band_name: Lex & Team
-  band_token: lex-n-team
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -2182,6 +2175,35 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+- id: 40284
+  date: '2013-12-04'
+  time: '20:00'
+  band_id: 83
+  band_name: Николай Садиков
+  band_token: sadikov
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 40272
+  date: '2013-12-05'
+  time: '20:00'
+  band_id: 160
+  band_name: Андрей Давидян и Sound Cake
+  band_token: sound-cake
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 40285
+  date: '2013-12-06'
+  time: '20:00'
+  band_name: Грассмейстер
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+  extra_bands:
+  - id: 8
+    name: ГрАссмейстер
+    token: grassmejster
 - id: 40273
   date: '2013-12-08'
   time: '20:00'
@@ -2217,6 +2239,15 @@
   band_id: 331
   band_name: Haleo
   band_token: haleo
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 40277
+  date: '2013-12-12'
+  time: '20:00'
+  band_id: 80
+  band_name: Lex & Team
+  band_token: lex-n-team
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -2276,32 +2307,21 @@
   club_id: 1
   club_name: Forte
   club_token: forte
-- id: 40284
-  date: '2013-12-04'
-  time: '20:00'
-  band_id: 83
-  band_name: Николай Садиков
-  band_token: sadikov
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-- id: 40285
-  date: '2013-12-06'
-  time: '20:00'
-  band_name: Грассмейстер
-  club_id: 1
-  club_name: Forte
-  club_token: forte
-  extra_bands:
-  - id: 8
-    name: ГрАссмейстер
-    token: grassmejster
 - id: 40286
   date: '2013-12-25'
   time: '20:00'
   band_id: 83
   band_name: Николай Садиков
   band_token: sadikov
+  club_id: 1
+  club_name: Forte
+  club_token: forte
+- id: 41041
+  date: '2013-12-29'
+  time: '20:00'
+  band_id: 15
+  band_name: Modern Blues Band
+  band_token: modern-blues-band
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -2316,15 +2336,6 @@
   - id: 161
     name: Анна Королева и группа Jump
     token: anna-koroleva
-- id: 41041
-  date: '2013-12-29'
-  time: '20:00'
-  band_id: 15
-  band_name: Modern Blues Band
-  band_token: modern-blues-band
-  club_id: 1
-  club_name: Forte
-  club_token: forte
 - id: 41059
   date: '2013-12-31'
   time: '20:00'

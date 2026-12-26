@@ -1,3 +1,47 @@
+- id: 20023
+  date: '2011-05-30'
+  time: '20:00'
+  band_name: Антон Берлев
+  club_id: 483
+  club_name: Арт-кафе Кипяток
+  club_token: kipyatok
+  club_name_raw: Кипяток
+  city_id: 2
+  price: свободный
+- id: 20908
+  date: '2011-07-24'
+  time: '20:00'
+  band_name: Spb Blues Jam. Glenn Patrik (USA) и все желающие
+  club_id: 483
+  club_name: Арт-кафе Кипяток
+  club_token: kipyatok
+  club_name_raw: арт-кафе "Кипяток"
+  city_id: 2
+  price: бесплатный
+  comments: Заморский музыкант ищет новых блюзовых впечатлений и знакомств. Кузнечный
+    переулок, д. 14а
+  extra_bands:
+  - id: 223
+    name: Saint Petes Blues
+    token: spb-blues
+- id: 20934
+  date: '2011-07-26'
+  time: '20:00'
+  band_name: Стас Камышников (саксофон)
+  club_id: 483
+  club_name: Арт-кафе Кипяток
+  club_token: kipyatok
+  club_name_raw: Кипяток
+  city_id: 2
+- id: 20935
+  date: '2011-07-27'
+  time: '20:00'
+  band_name: Евгений Васильченко - вечер гитары
+  club_id: 483
+  club_name: Арт-кафе Кипяток
+  club_token: kipyatok
+  club_name_raw: Кипяток
+  city_id: 2
 - id: 21335
   date: '2011-08-14'
   time: '20:00'
@@ -14,14 +58,6 @@
   club_name: Арт-кафе Кипяток
   club_token: kipyatok
   price: 150 руб.
-- id: 21338
-  date: '2011-08-18'
-  time: '20:00'
-  band_name: Elephant & Castle
-  club_id: 483
-  club_name: Арт-кафе Кипяток
-  club_token: kipyatok
-  price: 150 руб.
 - id: 21337
   date: '2011-08-17'
   time: '20:00'
@@ -30,6 +66,14 @@
   club_name: Арт-кафе Кипяток
   club_token: kipyatok
   price: 100 руб.
+- id: 21338
+  date: '2011-08-18'
+  time: '20:00'
+  band_name: Elephant & Castle
+  club_id: 483
+  club_name: Арт-кафе Кипяток
+  club_token: kipyatok
+  price: 150 руб.
 - id: 21476
   date: '2011-08-19'
   time: '20:00'
@@ -38,32 +82,14 @@
   club_name: Арт-кафе Кипяток
   club_token: kipyatok
   price: 150 руб.
-- id: 21480
-  date: '2011-08-24'
+- id: 21339
+  date: '2011-08-20'
   time: '20:00'
-  band_name: Евгений Васильченко (гитара)
+  band_name: Domino
   club_id: 483
   club_name: Арт-кафе Кипяток
   club_token: kipyatok
-  price: 100 руб.
-- id: 21483
-  date: '2011-08-29'
-  time: '20:00'
-  band_name: Сompany of Musicians "AquaTap"
-  club_id: 483
-  club_name: Арт-кафе Кипяток
-  club_token: kipyatok
-  price: 150 руб.
-  comments: '"AquaTap" - музыкальный проект соединяющий в себе одновременно ритмы
-    джаза, голоса музыкальных инструментов и tap dance.'
-- id: 21484
-  date: '2011-08-30'
-  time: '20:00'
-  band_name: Анна Бокум (саксофон)
-  club_id: 483
-  club_name: Арт-кафе Кипяток
-  club_token: kipyatok
-  price: 150 руб.
+  price: 200 руб.
 - id: 21477
   date: '2011-08-21'
   time: '20:00'
@@ -84,22 +110,6 @@
   price: 150 руб.
   comments: '"AquaTap" - музыкальный проект соединяющий в себе одновременно ритмы
     джаза, голоса музыкальных инструментов и tap dance.'
-- id: 21485
-  date: '2011-08-31'
-  time: '20:00'
-  band_name: Евгений Васильченко (гитара)
-  club_id: 483
-  club_name: Арт-кафе Кипяток
-  club_token: kipyatok
-  price: 100 руб.
-- id: 21339
-  date: '2011-08-20'
-  time: '20:00'
-  band_name: Domino
-  club_id: 483
-  club_name: Арт-кафе Кипяток
-  club_token: kipyatok
-  price: 200 руб.
 - id: 21479
   date: '2011-08-23'
   time: '20:00'
@@ -108,6 +118,14 @@
   club_name: Арт-кафе Кипяток
   club_token: kipyatok
   price: 150 руб.
+- id: 21480
+  date: '2011-08-24'
+  time: '20:00'
+  band_name: Евгений Васильченко (гитара)
+  club_id: 483
+  club_name: Арт-кафе Кипяток
+  club_token: kipyatok
+  price: 100 руб.
 - id: 21481
   date: '2011-08-25'
   time: '20:00'
@@ -128,6 +146,32 @@
     и латино-американской музыки. Вас ждут зажигательные мелодии, сопровождающие танец
     Марины Коробко - уникальной танцовщицы фламенко, обладающей своим собственным
     стилем и завораживающей пластикой.
+- id: 21483
+  date: '2011-08-29'
+  time: '20:00'
+  band_name: Сompany of Musicians "AquaTap"
+  club_id: 483
+  club_name: Арт-кафе Кипяток
+  club_token: kipyatok
+  price: 150 руб.
+  comments: '"AquaTap" - музыкальный проект соединяющий в себе одновременно ритмы
+    джаза, голоса музыкальных инструментов и tap dance.'
+- id: 21484
+  date: '2011-08-30'
+  time: '20:00'
+  band_name: Анна Бокум (саксофон)
+  club_id: 483
+  club_name: Арт-кафе Кипяток
+  club_token: kipyatok
+  price: 150 руб.
+- id: 21485
+  date: '2011-08-31'
+  time: '20:00'
+  band_name: Евгений Васильченко (гитара)
+  club_id: 483
+  club_name: Арт-кафе Кипяток
+  club_token: kipyatok
+  price: 100 руб.
 - id: 23069
   date: '2011-11-03'
   time: '20:00'

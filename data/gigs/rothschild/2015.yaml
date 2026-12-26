@@ -1,0 +1,41 @@
+- id: 50200
+  date: '2015-03-05'
+  time: '20:00'
+  band_name: Петрович Бэнд featuring Павел Зибров (Soul Mate)
+  club_id: 1076
+  club_name: Rothschild
+  club_token: rothschild
+  city_id: 1
+  price: бесплатный
+  extra_bands:
+  - id: 232
+    name: Петрович Бэнд
+    token: petrovich-band
+  - id: 53
+    name: Soul Mate
+    token: soulmate
+- id: 50381
+  date: '2015-03-19'
+  time: '20:00'
+  band_name: Петрович & Hot Rod Band, в гостях Ксения Федулова
+  club_id: 1076
+  club_name: Rothschild
+  club_token: rothschild
+  city_id: 1
+  price: бесплатный
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
+  - id: 438
+    name: Ксения Федулова
+    token: ksenia-fedulova
+- id: 50451
+  date: '2015-03-26'
+  time: '20:00'
+  band_name: Блюз-вечеринка с Петровичем
+  club_id: 1076
+  club_name: Rothschild
+  club_token: rothschild
+  city_id: 1
+  price: бесплатный

@@ -1,12 +1,3 @@
-- id: 42097
-  date: '2014-03-28'
-  time: '21:00'
-  band_id: 138
-  band_name: Крематорий
-  band_token: crematory
-  club_id: 40
-  club_name: Б2
-  club_token: b2
 - id: 42098
   date: '2014-02-12'
   time: '20:00'
@@ -199,21 +190,32 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+- id: 42097
+  date: '2014-03-28'
+  time: '21:00'
+  band_id: 138
+  band_name: Крематорий
+  band_token: crematory
+  club_id: 40
+  club_name: Б2
+  club_token: b2
+- id: 42762
+  date: '2014-03-28'
+  time: '22:00'
+  band_id: 537
+  band_name: Дмитрий Новокольский
+  band_token: dmitry-novokolsky
+  club_id: 40
+  club_name: Б2
+  club_token: b2
+  club_name_raw: Б2 (малый зал)
+  city_id: 1
 - id: 44098
   date: '2014-05-16'
   time: '22:00'
   band_id: 632
   band_name: Real Jam
   band_token: real-jam
-  club_id: 40
-  club_name: Б2
-  club_token: b2
-- id: 45520
-  date: '2014-08-22'
-  time: '21:30'
-  band_id: 61
-  band_name: 26 Герц
-  band_token: 26herz
   club_id: 40
   club_name: Б2
   club_token: b2
@@ -235,48 +237,12 @@
   club_id: 40
   club_name: Б2
   club_token: b2
-- id: 45730
-  date: '2014-08-21'
-  time: '21:00'
-  band_id: 254
-  band_name: Easy Dizzy
-  band_token: easy-dizzy
-  club_id: 40
-  club_name: Б2
-  club_token: b2
-- id: 45731
-  date: '2014-08-23'
-  time: '21:00'
-  band_id: 138
-  band_name: Крематорий
-  band_token: crematory
-  club_id: 40
-  club_name: Б2
-  club_token: b2
-- id: 45732
-  date: '2014-08-29'
-  time: '21:00'
-  band_id: 152
-  band_name: Аукцыон
-  band_token: auktyon
-  club_id: 40
-  club_name: Б2
-  club_token: b2
-- id: 45733
-  date: '2014-09-12'
-  time: '21:00'
-  band_id: 320
-  band_name: Ногу свело!
-  band_token: nogu-svelo
-  club_id: 40
-  club_name: Б2
-  club_token: b2
-- id: 45734
-  date: '2014-09-19'
-  time: '23:00'
-  band_id: 137
-  band_name: Моральный Кодекс
-  band_token: moral-codex
+- id: 45766
+  date: '2014-08-01'
+  time: '21:30'
+  band_id: 632
+  band_name: Real Jam
+  band_token: real-jam
   club_id: 40
   club_name: Б2
   club_token: b2
@@ -284,6 +250,22 @@
   date: '2014-08-02'
   time: '21:00'
   band_name: Чичерина
+  club_id: 40
+  club_name: Б2
+  club_token: b2
+- id: 45767
+  date: '2014-08-02'
+  time: '21:30'
+  band_id: 350
+  band_name: Эдельвейс
+  band_token: edelveys
+  club_id: 40
+  club_name: Б2
+  club_token: b2
+- id: 45768
+  date: '2014-08-05'
+  time: '21:00'
+  band_name: Relax Trio
   club_id: 40
   club_name: Б2
   club_token: b2
@@ -314,12 +296,26 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+- id: 45769
+  date: '2014-08-12'
+  time: '21:00'
+  band_name: Prostoband (совместный проект от групп "7Б" и Znaki)
+  club_id: 40
+  club_name: Б2
+  club_token: b2
 - id: 45739
   date: '2014-08-13'
   time: '20:00'
   band_id: 91
   band_name: Dynamic James
   band_token: dynamic-james
+  club_id: 40
+  club_name: Б2
+  club_token: b2
+- id: 45770
+  date: '2014-08-14'
+  time: '21:00'
+  band_name: Квартал
   club_id: 40
   club_name: Б2
   club_token: b2
@@ -364,12 +360,39 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+- id: 45730
+  date: '2014-08-21'
+  time: '21:00'
+  band_id: 254
+  band_name: Easy Dizzy
+  band_token: easy-dizzy
+  club_id: 40
+  club_name: Б2
+  club_token: b2
 - id: 45745
   date: '2014-08-21'
   time: '21:00'
   band_id: 1
   band_name: Blues Cousins
   band_token: blues-cousins
+  club_id: 40
+  club_name: Б2
+  club_token: b2
+- id: 45520
+  date: '2014-08-22'
+  time: '21:30'
+  band_id: 61
+  band_name: 26 Герц
+  band_token: 26herz
+  club_id: 40
+  club_name: Б2
+  club_token: b2
+- id: 45731
+  date: '2014-08-23'
+  time: '21:00'
+  band_id: 138
+  band_name: Крематорий
+  band_token: crematory
   club_id: 40
   club_name: Б2
   club_token: b2
@@ -414,6 +437,15 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+- id: 45732
+  date: '2014-08-29'
+  time: '21:00'
+  band_id: 152
+  band_name: Аукцыон
+  band_token: auktyon
+  club_id: 40
+  club_name: Б2
+  club_token: b2
 - id: 45751
   date: '2014-08-29'
   time: '21:30'
@@ -441,6 +473,13 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+- id: 45771
+  date: '2014-08-31'
+  time: '20:00'
+  band_name: Дуэт "От А до Я"
+  club_id: 40
+  club_name: Б2
+  club_token: b2
 - id: 45754
   date: '2014-09-01'
   time: '21:30'
@@ -463,6 +502,24 @@
   band_id: 91
   band_name: Dynamic James
   band_token: dynamic-james
+  club_id: 40
+  club_name: Б2
+  club_token: b2
+- id: 45772
+  date: '2014-09-04'
+  time: '21:00'
+  band_id: 350
+  band_name: Эдельвейс
+  band_token: edelveys
+  club_id: 40
+  club_name: Б2
+  club_token: b2
+- id: 45757
+  date: '2014-09-05'
+  time: '21:30'
+  band_id: 327
+  band_name: Софи Окран
+  band_token: sofi-okran
   club_id: 40
   club_name: Б2
   club_token: b2
@@ -498,12 +555,30 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+- id: 45762
+  date: '2014-09-10'
+  time: '20:00'
+  band_id: 91
+  band_name: Dynamic James
+  band_token: dynamic-james
+  club_id: 40
+  club_name: Б2
+  club_token: b2
 - id: 45763
   date: '2014-09-11'
   time: '21:00'
   band_id: 1
   band_name: Blues Cousins
   band_token: blues-cousins
+  club_id: 40
+  club_name: Б2
+  club_token: b2
+- id: 45733
+  date: '2014-09-12'
+  time: '21:00'
+  band_id: 320
+  band_name: Ногу свело!
+  band_token: nogu-svelo
   club_id: 40
   club_name: Б2
   club_token: b2
@@ -518,79 +593,6 @@
   date: '2014-09-13'
   time: '21:00'
   band_name: Вячеслав Бутусов и Ю-питер
-  club_id: 40
-  club_name: Б2
-  club_token: b2
-- id: 45757
-  date: '2014-09-05'
-  time: '21:30'
-  band_id: 327
-  band_name: Софи Окран
-  band_token: sofi-okran
-  club_id: 40
-  club_name: Б2
-  club_token: b2
-- id: 45762
-  date: '2014-09-10'
-  time: '20:00'
-  band_id: 91
-  band_name: Dynamic James
-  band_token: dynamic-james
-  club_id: 40
-  club_name: Б2
-  club_token: b2
-- id: 45766
-  date: '2014-08-01'
-  time: '21:30'
-  band_id: 632
-  band_name: Real Jam
-  band_token: real-jam
-  club_id: 40
-  club_name: Б2
-  club_token: b2
-- id: 45767
-  date: '2014-08-02'
-  time: '21:30'
-  band_id: 350
-  band_name: Эдельвейс
-  band_token: edelveys
-  club_id: 40
-  club_name: Б2
-  club_token: b2
-- id: 45768
-  date: '2014-08-05'
-  time: '21:00'
-  band_name: Relax Trio
-  club_id: 40
-  club_name: Б2
-  club_token: b2
-- id: 45769
-  date: '2014-08-12'
-  time: '21:00'
-  band_name: Prostoband (совместный проект от групп "7Б" и Znaki)
-  club_id: 40
-  club_name: Б2
-  club_token: b2
-- id: 45770
-  date: '2014-08-14'
-  time: '21:00'
-  band_name: Квартал
-  club_id: 40
-  club_name: Б2
-  club_token: b2
-- id: 45771
-  date: '2014-08-31'
-  time: '20:00'
-  band_name: Дуэт "От А до Я"
-  club_id: 40
-  club_name: Б2
-  club_token: b2
-- id: 45772
-  date: '2014-09-04'
-  time: '21:00'
-  band_id: 350
-  band_name: Эдельвейс
-  band_token: edelveys
   club_id: 40
   club_name: Б2
   club_token: b2
@@ -632,6 +634,15 @@
   date: '2014-09-18'
   time: '21:00'
   band_name: TWO Siberians | Белый Острог
+  club_id: 40
+  club_name: Б2
+  club_token: b2
+- id: 45734
+  date: '2014-09-19'
+  time: '23:00'
+  band_id: 137
+  band_name: Моральный Кодекс
+  band_token: moral-codex
   club_id: 40
   club_name: Б2
   club_token: b2

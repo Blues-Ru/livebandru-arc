@@ -1,3 +1,47 @@
+- id: 41426
+  date: '2014-01-25'
+  time: '21:00'
+  band_id: 643
+  band_name: Giles Robson
+  band_token: giles-robson
+  club_id: 775
+  club_name: Портъ Артуръ
+  club_token: port-artur
+  club_name_raw: Порт Артур
+  city_id: 2
+- id: 41116
+  date: '2014-02-22'
+  time: '21:00'
+  band_id: 645
+  band_name: Bex Marshall
+  band_token: bex-marshall
+  club_id: 775
+  club_name: Портъ Артуръ
+  club_token: port-artur
+  club_name_raw: Порт-Артур
+  city_id: 2
+- id: 42308
+  date: '2014-03-29'
+  time: '21:00'
+  band_id: 657
+  band_name: Will Johns
+  band_token: will-johns
+  club_id: 775
+  club_name: Портъ Артуръ
+  club_token: port-artur
+  club_name_raw: Порт-Артур
+  city_id: 2
+- id: 44054
+  date: '2014-05-10'
+  time: '21:00'
+  band_id: 650
+  band_name: Danny Giles
+  band_token: danny-giles
+  club_id: 775
+  club_name: Портъ Артуръ
+  club_token: port-artur
+  club_name_raw: Порт-Артуръ
+  city_id: 2
 - id: 44351
   date: '2014-05-30'
   time: '21:00'
@@ -68,18 +112,18 @@
   club_id: 775
   club_name: Портъ Артуръ
   club_token: port-artur
-- id: 47434
-  date: '2014-11-29'
-  time: '21:00'
-  band_name: Brill Brothers
-  club_id: 775
-  club_name: Портъ Артуръ
-  club_token: port-artur
 - id: 47835
   date: '2014-11-22'
   band_id: 120
   band_name: Wolf Mail
   band_token: wolf-mail
+  club_id: 775
+  club_name: Портъ Артуръ
+  club_token: port-artur
+- id: 47434
+  date: '2014-11-29'
+  time: '21:00'
+  band_name: Brill Brothers
   club_id: 775
   club_name: Портъ Артуръ
   club_token: port-artur

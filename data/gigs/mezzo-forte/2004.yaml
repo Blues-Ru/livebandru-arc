@@ -1,16 +1,33 @@
-- id: 3439
-  date: '2004-06-04'
-  band_id: 51
-  band_name: Владимир Кораблин & Александр Братецкий
-  band_token: vladimir-korablin-aleksandr-bratetskij
+- id: 3438
+  date: '2004-05-14'
+  band_id: 40
+  band_name: Blackmailers Rekord Orkestr
+  band_token: blackmailers
   club_id: 79
   club_name: Mezzo Forte
   club_token: mezzo-forte
+  city_id: 1
 - id: 3456
   date: '2004-05-21'
   band_id: 46
   band_name: The Jumping Cats
   band_token: jumping-cats
+  club_id: 79
+  club_name: Mezzo Forte
+  club_token: mezzo-forte
+- id: 3488
+  date: '2004-05-28'
+  band_id: 53
+  band_name: Soul Mate
+  band_token: soulmate
+  club_id: 79
+  club_name: Mezzo Forte
+  club_token: mezzo-forte
+- id: 3439
+  date: '2004-06-04'
+  band_id: 51
+  band_name: Владимир Кораблин & Александр Братецкий
+  band_token: vladimir-korablin-aleksandr-bratetskij
   club_id: 79
   club_name: Mezzo Forte
   club_token: mezzo-forte
@@ -23,14 +40,6 @@
   club_name: Mezzo Forte
   club_token: mezzo-forte
   price: open jam!
-- id: 3488
-  date: '2004-05-28'
-  band_id: 53
-  band_name: Soul Mate
-  band_token: soulmate
-  club_id: 79
-  club_name: Mezzo Forte
-  club_token: mezzo-forte
 - id: 3557
   date: '2004-07-09'
   band_id: 27

@@ -1,0 +1,22 @@
+- id: 44683
+  date: '2014-06-12'
+  time: '20:00'
+  band_id: 97
+  band_name: Alex Soloviev
+  band_token: alex-soloviev
+  club_id: 1045
+  club_name: Муми кафе
+  club_token: mumi-kafe
+  city_id: 1
+- id: 45341
+  date: '2014-07-26'
+  time: '21:00'
+  band_name: Александр Соловьев
+  club_id: 1045
+  club_name: Муми кафе
+  club_token: mumi-kafe
+  city_id: 1
+  extra_bands:
+  - id: 97
+    name: Alex Soloviev
+    token: alex-soloviev

@@ -16,6 +16,17 @@
   club_id: 37
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
+- id: 45861
+  date: '2014-08-09'
+  time: '20:00'
+  band_id: 671
+  band_name: Jon Amor
+  band_token: jon-amor
+  club_id: 37
+  club_name: G.A. Blues Club
+  club_token: g.a.-blues-club
+  club_name_raw: Jimi Hendrix Blues Bar
+  city_id: 2
 - id: 46423
   date: '2014-09-20'
   time: '20:30'
@@ -34,8 +45,8 @@
   club_id: 37
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
-- id: 47354
-  date: '2014-11-29'
+- id: 47924
+  date: '2014-11-15'
   time: '20:30'
   band_id: 685
   band_name: The Mojoworkers
@@ -43,8 +54,8 @@
   club_id: 37
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
-- id: 47924
-  date: '2014-11-15'
+- id: 47354
+  date: '2014-11-29'
   time: '20:30'
   band_id: 685
   band_name: The Mojoworkers

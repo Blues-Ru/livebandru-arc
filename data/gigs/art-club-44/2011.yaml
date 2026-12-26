@@ -1,3 +1,14 @@
+- id: 14856
+  date: '2011-01-08'
+  time: '23:00'
+  band_id: 357
+  band_name: SunSay
+  band_token: sunsay
+  club_id: 424
+  club_name: Арт-Клуб "44"
+  club_token: art-club-44
+  club_name_raw: '44'
+  city_id: 16
 - id: 17402
   date: '2011-04-17'
   time: '19:00'
@@ -14,3 +25,13 @@
   - id: 422
     name: Slow Roll
     token: slow-roll
+- id: 20037
+  date: '2011-07-01'
+  band_id: 484
+  band_name: Jeff Rowe
+  band_token: jeff-rowe
+  club_id: 424
+  club_name: Арт-Клуб "44"
+  club_token: art-club-44
+  club_name_raw: '44'
+  city_id: 16

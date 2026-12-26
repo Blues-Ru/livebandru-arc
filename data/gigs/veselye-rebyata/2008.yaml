@@ -1,17 +1,39 @@
-- id: 8563
-  date: '2008-02-29'
+- id: 8440
+  date: '2008-01-03'
   band_id: 27
   band_name: Scolder Blues
   band_token: scolder-blues
   club_id: 109
   club_name: Веселые Ребята
   club_token: veselye-rebyata
+  club_name_raw: Веселые ребята (www.beerboys.ru)
+  city_id: 1
+  price: 150 руб.
+- id: 8444
+  date: '2008-01-19'
+  band_id: 27
+  band_name: Scolder Blues
+  band_token: scolder-blues
+  club_id: 109
+  club_name: Веселые Ребята
+  club_token: veselye-rebyata
+  club_name_raw: Веселые ребята (www.beerboys.ru)
+  city_id: 1
   price: 150 руб.
 - id: 8652
   date: '2008-02-16'
   band_id: 70
   band_name: Rockin' Dad
   band_token: rockindad
+  club_id: 109
+  club_name: Веселые Ребята
+  club_token: veselye-rebyata
+  price: 150 руб.
+- id: 8563
+  date: '2008-02-29'
+  band_id: 27
+  band_name: Scolder Blues
+  band_token: scolder-blues
   club_id: 109
   club_name: Веселые Ребята
   club_token: veselye-rebyata

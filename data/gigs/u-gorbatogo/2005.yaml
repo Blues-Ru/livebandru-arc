@@ -1,13 +1,24 @@
-- id: 4898
-  date: '2005-07-06'
-  band_id: 1
-  band_name: Blues Cousins
-  band_token: blues-cousins
+- id: 4564
+  date: '2005-04-08'
+  band_id: 7
+  band_name: Crossroadz
+  band_token: crossroadz
   club_id: 91
   club_name: У Горбатого
   club_token: u-gorbatogo
-- id: 4899
-  date: '2005-07-13'
+  club_name_raw: '"У Горбатого", ул. Щипок д.22, ст.м. Серпуховская'
+  city_id: 1
+- id: 4831
+  date: '2005-06-23'
+  band_id: 7
+  band_name: Crossroadz
+  band_token: crossroadz
+  club_id: 91
+  club_name: У Горбатого
+  club_token: u-gorbatogo
+  city_id: 1
+- id: 4898
+  date: '2005-07-06'
   band_id: 1
   band_name: Blues Cousins
   band_token: blues-cousins
@@ -19,6 +30,14 @@
   band_id: 20
   band_name: Mishouris And His Orchestra
   band_token: mishouris-and-his-orchestra
+  club_id: 91
+  club_name: У Горбатого
+  club_token: u-gorbatogo
+- id: 4899
+  date: '2005-07-13'
+  band_id: 1
+  band_name: Blues Cousins
+  band_token: blues-cousins
   club_id: 91
   club_name: У Горбатого
   club_token: u-gorbatogo
@@ -94,11 +113,19 @@
   club_id: 91
   club_name: У Горбатого
   club_token: u-gorbatogo
-- id: 5148
-  date: '2005-10-20'
-  band_id: 38
-  band_name: Серебряный Рубль
-  band_token: serebryanyj-rubl
+- id: 5211
+  date: '2005-09-28'
+  band_id: 1
+  band_name: Blues Cousins
+  band_token: blues-cousins
+  club_id: 91
+  club_name: У Горбатого
+  club_token: u-gorbatogo
+- id: 5212
+  date: '2005-09-29'
+  band_id: 54
+  band_name: Blues Hammer Band
+  band_token: blues-hammer-band
   club_id: 91
   club_name: У Горбатого
   club_token: u-gorbatogo
@@ -138,6 +165,14 @@
   club_id: 91
   club_name: У Горбатого
   club_token: u-gorbatogo
+- id: 5148
+  date: '2005-10-20'
+  band_id: 38
+  band_name: Серебряный Рубль
+  band_token: serebryanyj-rubl
+  club_id: 91
+  club_name: У Горбатого
+  club_token: u-gorbatogo
 - id: 5209
   date: '2005-10-26'
   band_id: 1
@@ -149,22 +184,6 @@
 - id: 5210
   date: '2005-10-27'
   band_name: 'Михаил Журавлёв и “Азартная игра” '
-  club_id: 91
-  club_name: У Горбатого
-  club_token: u-gorbatogo
-- id: 5211
-  date: '2005-09-28'
-  band_id: 1
-  band_name: Blues Cousins
-  band_token: blues-cousins
-  club_id: 91
-  club_name: У Горбатого
-  club_token: u-gorbatogo
-- id: 5212
-  date: '2005-09-29'
-  band_id: 54
-  band_name: Blues Hammer Band
-  band_token: blues-hammer-band
   club_id: 91
   club_name: У Горбатого
   club_token: u-gorbatogo
@@ -245,14 +264,6 @@
   club_id: 91
   club_name: У Горбатого
   club_token: u-gorbatogo
-- id: 5453
-  date: '2005-12-08'
-  band_id: 7
-  band_name: Crossroadz
-  band_token: crossroadz
-  club_id: 91
-  club_name: У Горбатого
-  club_token: u-gorbatogo
 - id: 5454
   date: '2005-12-07'
   band_id: 60
@@ -262,6 +273,14 @@
   club_name: У Горбатого
   club_token: u-gorbatogo
   price: 150 руб.
+- id: 5453
+  date: '2005-12-08'
+  band_id: 7
+  band_name: Crossroadz
+  band_token: crossroadz
+  club_id: 91
+  club_name: У Горбатого
+  club_token: u-gorbatogo
 - id: 5455
   date: '2005-12-14'
   band_id: 1

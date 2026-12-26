@@ -1,4 +1,12 @@
-- id: 70522
+- id: 70523
+  date: '2018-02-03'
+  time: '19:00'
+  band_name: 'Вечер с саксофоном: Влад Сухих, Георгий Фефелов, Алексей Пиоттух, Борис
+    Еремеев'
+  club_id: 277
+  club_name: Джаз Кафе Underground
+  club_token: underground-jazz
+- id: 70425
   date: '2018-02-06'
   time: '20:00'
   band_id: 716
@@ -7,11 +15,14 @@
   club_id: 277
   club_name: Джаз Кафе Underground
   club_token: underground-jazz
-- id: 70523
-  date: '2018-02-03'
-  time: '19:00'
-  band_name: 'Вечер с саксофоном: Влад Сухих, Георгий Фефелов, Алексей Пиоттух, Борис
-    Еремеев'
+  club_name_raw: Джаз Кафе "Underground"
+  city_id: 41
+- id: 70522
+  date: '2018-02-06'
+  time: '20:00'
+  band_id: 716
+  band_name: Corey Harris
+  band_token: corey-harris
   club_id: 277
   club_name: Джаз Кафе Underground
   club_token: underground-jazz
@@ -36,6 +47,34 @@
   date: '2018-04-12'
   time: '20:00'
   band_name: Квинтет Анастасии Лютовой
+  club_id: 277
+  club_name: Джаз Кафе Underground
+  club_token: underground-jazz
+- id: 72579
+  date: '2018-05-16'
+  time: '20:00'
+  band_name: Lil' Jimmy Reed (США)
+  club_id: 277
+  club_name: Джаз Кафе Underground
+  club_token: underground-jazz
+- id: 72907
+  date: '2018-06-01'
+  time: '20:00'
+  band_name: Нина Кукарцева (вокал)
+  club_id: 277
+  club_name: Джаз Кафе Underground
+  club_token: underground-jazz
+- id: 72908
+  date: '2018-06-02'
+  time: '19:00'
+  band_name: Влад Сухих (саксофон)
+  club_id: 277
+  club_name: Джаз Кафе Underground
+  club_token: underground-jazz
+- id: 72909
+  date: '2018-06-06'
+  time: '20:00'
+  band_name: Joander Santos (вокал, гитара, Бразилия)
   club_id: 277
   club_name: Джаз Кафе Underground
   club_token: underground-jazz
@@ -67,24 +106,10 @@
   club_id: 277
   club_name: Джаз Кафе Underground
   club_token: underground-jazz
-- id: 72907
-  date: '2018-06-01'
+- id: 72915
+  date: '2018-06-29'
   time: '20:00'
-  band_name: Нина Кукарцева (вокал)
-  club_id: 277
-  club_name: Джаз Кафе Underground
-  club_token: underground-jazz
-- id: 72908
-  date: '2018-06-02'
-  time: '19:00'
-  band_name: Влад Сухих (саксофон)
-  club_id: 277
-  club_name: Джаз Кафе Underground
-  club_token: underground-jazz
-- id: 72909
-  date: '2018-06-06'
-  time: '20:00'
-  band_name: Joander Santos (вокал, гитара, Бразилия)
+  band_name: Вероника Терешкова
   club_id: 277
   club_name: Джаз Кафе Underground
   club_token: underground-jazz
@@ -95,26 +120,10 @@
   club_id: 277
   club_name: Джаз Кафе Underground
   club_token: underground-jazz
-- id: 72915
-  date: '2018-06-29'
+- id: 74247
+  date: '2018-08-31'
   time: '20:00'
-  band_name: Вероника Терешкова
-  club_id: 277
-  club_name: Джаз Кафе Underground
-  club_token: underground-jazz
-- id: 72579
-  date: '2018-05-16'
-  time: '20:00'
-  band_name: Lil' Jimmy Reed (США)
-  club_id: 277
-  club_name: Джаз Кафе Underground
-  club_token: underground-jazz
-- id: 74244
-  date: '2018-09-26'
-  time: '20:00'
-  band_id: 766
-  band_name: Chris Cain
-  band_token: chris-cain
+  band_name: 2+1 (Новосибирск)
   club_id: 277
   club_name: Джаз Кафе Underground
   club_token: underground-jazz
@@ -125,10 +134,12 @@
   club_id: 277
   club_name: Джаз Кафе Underground
   club_token: underground-jazz
-- id: 74247
-  date: '2018-08-31'
+- id: 74244
+  date: '2018-09-26'
   time: '20:00'
-  band_name: 2+1 (Новосибирск)
+  band_id: 766
+  band_name: Chris Cain
+  band_token: chris-cain
   club_id: 277
   club_name: Джаз Кафе Underground
   club_token: underground-jazz

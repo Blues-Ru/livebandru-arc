@@ -1,0 +1,46 @@
+- id: 24592
+  date: '2012-01-14'
+  time: '20:00'
+  band_id: 554
+  band_name: Линии Жизни
+  band_token: linii-zhizni
+  club_id: 1100
+  club_name: Веранда
+  club_token: veranda-ivanovo
+  city_id: 78
+- id: 25162
+  date: '2012-01-28'
+  time: '21:00'
+  band_id: 554
+  band_name: Линии Жизни
+  band_token: linii-zhizni
+  club_id: 1100
+  club_name: Веранда
+  club_token: veranda-ivanovo
+  city_id: 78
+- id: 27738
+  date: '2012-05-12'
+  time: '21:00'
+  band_id: 554
+  band_name: Линии Жизни
+  band_token: linii-zhizni
+  club_id: 1100
+  club_name: Веранда
+  club_token: veranda-ivanovo
+  city_id: 78
+  price: 150 руб.
+- id: 30426
+  date: '2012-10-05'
+  time: '21:00'
+  band_name: Jimmy C & The Boneshakers
+  club_id: 1100
+  club_name: Веранда
+  club_token: veranda-ivanovo
+  city_id: 78
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
+  - id: 312
+    name: Jimmy C
+    token: jimmy-c

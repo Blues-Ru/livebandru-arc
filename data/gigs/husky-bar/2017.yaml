@@ -1,0 +1,13 @@
+- id: 69765
+  date: '2017-12-09'
+  time: '21:00'
+  band_name: 'ZebraWood Blues Band, Адрес клуба: 4-ая Красноармейская, 12'
+  club_id: 997
+  club_name: Husky Bar
+  club_token: husky-bar
+  city_id: 2
+  price: бесплатный
+  extra_bands:
+  - id: 730
+    name: ZebraWood Blues Band
+    token: zebrawood

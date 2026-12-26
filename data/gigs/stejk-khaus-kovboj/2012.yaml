@@ -1,0 +1,29 @@
+- id: 25660
+  date: '2012-02-17'
+  time: '21:00'
+  band_name: Дмитрий Новокольский, Эд Губайдуллин
+  club_id: 1092
+  club_name: Стейк-хаус "Ковбой"
+  club_token: stejk-khaus-kovboj
+  club_name_raw: стейк хаус "Ковбой"
+  city_id: 1
+  price: .
+  extra_bands:
+  - id: 537
+    name: Дмитрий Новокольский
+    token: dmitry-novokolsky
+  - id: 68
+    name: Эд Губайдуллин
+    token: edison
+- id: 27650
+  date: '2012-05-12'
+  time: '20:00'
+  band_id: 68
+  band_name: Эд Губайдуллин
+  band_token: edison
+  club_id: 1092
+  club_name: Стейк-хаус "Ковбой"
+  club_token: stejk-khaus-kovboj
+  club_name_raw: стейк-хаус Ковбой
+  city_id: 1
+  price: .

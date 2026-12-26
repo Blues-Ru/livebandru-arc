@@ -1,3 +1,19 @@
+- id: 14774
+  date: '2011-01-15'
+  time: '20:00'
+  band_name: Necondition
+  club_id: 412
+  club_name: Pipl
+  club_token: pipl
+  city_id: 1
+- id: 15669
+  date: '2011-02-23'
+  time: '20:00'
+  band_name: Блондинка Ксю
+  club_id: 412
+  club_name: Pipl
+  club_token: pipl
+  city_id: 1
 - id: 16135
   date: '2011-03-08'
   time: '20:00'
@@ -5,10 +21,24 @@
   club_id: 412
   club_name: Pipl
   club_token: pipl
+- id: 16780
+  date: '2011-03-25'
+  time: '20:00'
+  band_name: Kypck (Финляндия)
+  club_id: 412
+  club_name: Pipl
+  club_token: pipl
 - id: 16790
   date: '2011-03-26'
   time: '20:00'
   band_name: Ландыши
+  club_id: 412
+  club_name: Pipl
+  club_token: pipl
+- id: 16809
+  date: '2011-03-27'
+  time: '20:00'
+  band_name: Skaльпель
   club_id: 412
   club_name: Pipl
   club_token: pipl
@@ -23,20 +53,6 @@
   date: '2011-04-03'
   time: '20:00'
   band_name: Bzik, Udodz
-  club_id: 412
-  club_name: Pipl
-  club_token: pipl
-- id: 16780
-  date: '2011-03-25'
-  time: '20:00'
-  band_name: Kypck (Финляндия)
-  club_id: 412
-  club_name: Pipl
-  club_token: pipl
-- id: 16809
-  date: '2011-03-27'
-  time: '20:00'
-  band_name: Skaльпель
   club_id: 412
   club_name: Pipl
   club_token: pipl
@@ -70,17 +86,17 @@
   club_id: 412
   club_name: Pipl
   club_token: pipl
-- id: 17966
-  date: '2011-04-22'
-  time: '20:00'
-  band_name: Distemper
-  club_id: 412
-  club_name: Pipl
-  club_token: pipl
 - id: 17934
   date: '2011-04-21'
   time: '18:00'
   band_name: Smash Hit Combo (Франция), Antony Szandor, Hard Crisis, Flying Dick
+  club_id: 412
+  club_name: Pipl
+  club_token: pipl
+- id: 17966
+  date: '2011-04-22'
+  time: '20:00'
+  band_name: Distemper
   club_id: 412
   club_name: Pipl
   club_token: pipl

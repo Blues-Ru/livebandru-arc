@@ -46,6 +46,32 @@
   club_name: Африка
   club_token: africa
   price: 200 руб.
+- id: 25450
+  date: '2012-02-09'
+  time: '20:00'
+  band_name: Сергей Арно
+  club_id: 196
+  club_name: Африка
+  club_token: africa
+  club_name_raw: арт-кафе "Африка"
+  city_id: 2
+  price: 200 руб.
+- id: 25451
+  date: '2012-02-12'
+  time: '19:00'
+  band_name: Ольга и Александр Голубцовы, (песни, акустика)
+  club_id: 196
+  club_name: Африка
+  club_token: africa
+  price: 200 руб.
+- id: 25452
+  date: '2012-02-16'
+  time: '20:00'
+  band_name: Трио Де'Жанейро, (бразильская музыка, босанова)
+  club_id: 196
+  club_name: Африка
+  club_token: africa
+  price: 200 руб.
 - id: 24637
   date: '2012-02-19'
   time: '19:00'
@@ -66,22 +92,6 @@
   date: '2012-02-26'
   time: '19:00'
   band_name: Академия Странствий (арт-рок)
-  club_id: 196
-  club_name: Африка
-  club_token: africa
-  price: 200 руб.
-- id: 25451
-  date: '2012-02-12'
-  time: '19:00'
-  band_name: Ольга и Александр Голубцовы, (песни, акустика)
-  club_id: 196
-  club_name: Африка
-  club_token: africa
-  price: 200 руб.
-- id: 25452
-  date: '2012-02-16'
-  time: '20:00'
-  band_name: Трио Де'Жанейро, (бразильская музыка, босанова)
   club_id: 196
   club_name: Африка
   club_token: africa
@@ -197,6 +207,16 @@
   club_id: 196
   club_name: Африка
   club_token: africa
+  price: 150 рублей
+- id: 30792
+  date: '2012-10-23'
+  time: '19:30'
+  band_name: Даша Емельяненко
+  club_id: 196
+  club_name: Африка
+  club_token: africa
+  club_name_raw: Африка на Фонтанке
+  city_id: 2
   price: 150 рублей
 - id: 30793
   date: '2012-10-25'

@@ -1,10 +1,30 @@
-- id: 17542
-  date: '2011-04-14'
+- id: 14963
+  date: '2011-01-23'
   time: '20:00'
-  band_name: Obstacles (Дания)
+  band_name: Александр Ф. Скляр
   club_id: 319
   club_name: Squat Cafe
   club_token: squat
+  club_name_raw: Сквот
+  city_id: 1
+- id: 15027
+  date: '2011-01-29'
+  time: '20:00'
+  band_name: Miami Scissors, Panda Rhei
+  club_id: 319
+  club_name: Squat Cafe
+  club_token: squat
+  club_name_raw: Сквот
+  city_id: 1
+- id: 16872
+  date: '2011-03-31'
+  time: '20:00'
+  band_name: Usssy, Die Hard
+  club_id: 319
+  club_name: Squat Cafe
+  club_token: squat
+  club_name_raw: Сквот
+  city_id: 1
 - id: 17394
   date: '2011-04-07'
   time: '20:00'
@@ -15,6 +35,20 @@
   club_name: Squat Cafe
   club_token: squat
   price: бесплатный
+- id: 17542
+  date: '2011-04-14'
+  time: '20:00'
+  band_name: Obstacles (Дания)
+  club_id: 319
+  club_name: Squat Cafe
+  club_token: squat
+- id: 18202
+  date: '2011-04-29'
+  time: '20:00'
+  band_name: Бекхан
+  club_id: 319
+  club_name: Squat Cafe
+  club_token: squat
 - id: 17907
   date: '2011-05-05'
   time: '21:00'
@@ -25,13 +59,6 @@
   club_name: Squat Cafe
   club_token: squat
   price: бесплатный
-- id: 18202
-  date: '2011-04-29'
-  time: '20:00'
-  band_name: Бекхан
-  club_id: 319
-  club_name: Squat Cafe
-  club_token: squat
 - id: 18598
   date: '2011-05-07'
   time: '20:00'

@@ -1,3 +1,10 @@
+- id: 2313
+  date: '2003-04-03'
+  band_name: Чер-та
+  club_id: 65
+  club_name: Casus Conus
+  club_token: casus-conus
+  price: бесплатный
 - id: 2280
   date: '2003-04-04'
   band_id: 27
@@ -7,12 +14,14 @@
   club_name: Casus Conus
   club_token: casus-conus
   price: бесплатный
-- id: 2313
-  date: '2003-04-03'
-  band_name: Чер-та
+- id: 2314
+  date: '2003-04-05'
+  band_name: SUN MUSIC
   club_id: 65
   club_name: Casus Conus
   club_token: casus-conus
+  club_name_raw: CASUS CONUS
+  city_id: 1
   price: бесплатный
 - id: 2315
   date: '2003-04-10'
@@ -50,6 +59,15 @@
   club_name: Casus Conus
   club_token: casus-conus
   price: бесплатный
+- id: 2319
+  date: '2003-04-18'
+  band_name: SAN MUSIC
+  club_id: 65
+  club_name: Casus Conus
+  club_token: casus-conus
+  club_name_raw: CASUS CONUS
+  city_id: 1
+  price: бесплатный
 - id: 2320
   date: '2003-04-19'
   band_id: 4
@@ -76,6 +94,15 @@
   club_id: 65
   club_name: Casus Conus
   club_token: casus-conus
+  price: бесплатный
+- id: 2323
+  date: '2003-04-26'
+  band_name: SUN MUSIC
+  club_id: 65
+  club_name: Casus Conus
+  club_token: casus-conus
+  club_name_raw: CASUS CONUS
+  city_id: 1
   price: бесплатный
 - id: 2324
   date: '2003-05-02'

@@ -1,0 +1,129 @@
+- id: 41001
+  date: '2014-01-04'
+  time: '18:00'
+  band_name: 'Фестиваль "Квартирники у Гороховского: 10 лет с вами": Александр Чернецкий
+    ("Разные Люди"), Инка "Ли" Лишенкевич, Саша Ветров, Анатолий Багрицкий, Антон
+    Духовской, Антон Спартаков, Дмитрий Максимачев, Александр Петерсон, Макс Иванов
+    ("Торба-на-круче"), "Ступени" и еще несколько любимых музыкантов'
+  club_id: 950
+  club_name: Backstage
+  club_token: backstage
+  city_id: 2
+  price: 500-600 рублей
+- id: 42120
+  date: '2014-02-12'
+  time: '20:00'
+  band_name: Умка & Броневик
+  club_id: 950
+  club_name: Backstage
+  club_token: backstage
+  city_id: 2
+  price: от 400 рублей
+- id: 42124
+  date: '2014-02-15'
+  time: '20:00'
+  band_name: Легион
+  club_id: 950
+  club_name: Backstage
+  club_token: backstage
+  city_id: 2
+  price: от 450 рублей
+- id: 42125
+  date: '2014-02-22'
+  time: '20:00'
+  band_name: Ят-Ха
+  club_id: 950
+  club_name: Backstage
+  club_token: backstage
+  city_id: 2
+  price: от 500 рублей
+- id: 42126
+  date: '2014-02-25'
+  time: '19:00'
+  band_name: Праздник Музыки The Beatles в День рождения Джорджа Харрисона
+  club_id: 950
+  club_name: Backstage
+  club_token: backstage
+  city_id: 2
+  price: от 200 рублей
+- id: 42127
+  date: '2014-04-06'
+  time: '19:00'
+  band_name: Сергей Калугин (акустика)
+  club_id: 950
+  club_name: Backstage
+  club_token: backstage
+  city_id: 2
+  price: от 500 рублей
+- id: 42128
+  date: '2014-04-10'
+  time: '20:00'
+  band_name: Фестиваль "Блюз Дельты Невы" - J.C. Smith и другие
+  club_id: 950
+  club_name: Backstage
+  club_token: backstage
+  city_id: 2
+  price: от 500 рублей
+  extra_bands:
+  - id: 627
+    name: J.C. Smith
+    token: j-c-smith
+- id: 42129
+  date: '2014-04-12'
+  time: '18:00'
+  band_name: Маврин - Юбилейная программа "Запрещенная Реальность" и новые песни
+  club_id: 950
+  club_name: Backstage
+  club_token: backstage
+  city_id: 2
+- id: 42130
+  date: '2014-04-18'
+  time: '20:00'
+  band_name: Abney Park (USA)
+  club_id: 950
+  club_name: Backstage
+  club_token: backstage
+  city_id: 2
+  price: 900 рублей
+- id: 42856
+  date: '2014-04-25'
+  time: '19:00'
+  band_id: 684
+  band_name: Kamchatka
+  band_token: kamchatka
+  club_id: 950
+  club_name: Backstage
+  club_token: backstage
+  city_id: 2
+  price: 600 руб.
+  comments: "Шведское пауэр-трио KAMCHATKA на сегодняшний день является одной из самых\
+    \ интересных современных блюз-роковых команд старой школы. Музыка группы представляет\
+    \ собой сплав сочного психоделического тяжелого блюза времен Хендрикса и Cream\
+    \ со стоунер-роком от Kyuss и прогрессивом от King Crimson, записанный под впечатлением\
+    \ от суровой северной природы. \r\n\r\nРазнообразие жанров помогает Kamchatka\
+    \ создавать непохожие друг на друга альбомы и избегать самокопирования. На последней\
+    \ пластинке особенно заметен этот многостилистический микс, в котором каждый может\
+    \ найти что-то свое. Новый релиз, \"The Search Goes On\", был записан, по словам\
+    \ музыкантов, на одном дыхании. На альбоме много бородатого блюз-рока а-ля ZZ\
+    \ Top, тягучего стоунера, ярких риффов и, конечно же, свежих выразительных соло.\r\
+    \n\r\nНа российских концертах поклонники шведов смогут услышать не только композиции\
+    \ с нового альбома, но и лучшие песни Kamchatka. Любители тяжелого блюза и атмосферного\
+    \ психоделик-рока услышат и почувствуют все то, за что любят эту музыку."
+- id: 44546
+  date: '2014-06-22'
+  time: '19:00'
+  band_name: '"Оргия праведников" (электричество)'
+  club_id: 950
+  club_name: Backstage
+  club_token: backstage
+  city_id: 2
+  price: От 500 рублей
+- id: 44547
+  date: '2014-06-23'
+  time: '19:00'
+  band_name: '"Оргия праведников" (акустика)'
+  club_id: 950
+  club_name: Backstage
+  club_token: backstage
+  city_id: 2
+  price: От 400 рублей

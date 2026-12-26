@@ -1,10 +1,30 @@
-- id: 16123
-  date: '2011-03-07'
+- id: 15022
+  date: '2011-01-29'
   time: '20:00'
-  band_name: Safety Magic
+  band_name: Намгар
   club_id: 135
   club_name: Дом
   club_token: dom
+  club_name_raw: КЦ "Дом"
+  city_id: 1
+- id: 15375
+  date: '2011-02-10'
+  time: '20:00'
+  band_name: Алексей Айги и Ансамбль 4'33
+  club_id: 135
+  club_name: Дом
+  club_token: dom
+  club_name_raw: КЦ "Дом"
+  city_id: 1
+- id: 15408
+  date: '2011-02-11'
+  time: '20:00'
+  band_name: Ива Нова
+  club_id: 135
+  club_name: Дом
+  club_token: dom
+  club_name_raw: КЦ "Дом"
+  city_id: 1
 - id: 16084
   date: '2011-03-05'
   time: '20:00'
@@ -16,6 +36,13 @@
   date: '2011-03-06'
   time: '20:00'
   band_name: Болот Байрышев
+  club_id: 135
+  club_name: Дом
+  club_token: dom
+- id: 16123
+  date: '2011-03-07'
+  time: '20:00'
+  band_name: Safety Magic
   club_id: 135
   club_name: Дом
   club_token: dom
@@ -41,17 +68,10 @@
   club_id: 135
   club_name: Дом
   club_token: dom
-- id: 16879
-  date: '2011-04-01'
-  time: '21:00'
-  band_name: Sieben (UK)
-  club_id: 135
-  club_name: Дом
-  club_token: dom
-- id: 16915
-  date: '2011-04-03'
+- id: 16743
+  date: '2011-03-23'
   time: '20:00'
-  band_name: Romancero Sefard
+  band_name: Тыва
   club_id: 135
   club_name: Дом
   club_token: dom
@@ -69,17 +89,17 @@
   club_id: 135
   club_name: Дом
   club_token: dom
-- id: 16743
-  date: '2011-03-23'
-  time: '20:00'
-  band_name: Тыва
+- id: 16879
+  date: '2011-04-01'
+  time: '21:00'
+  band_name: Sieben (UK)
   club_id: 135
   club_name: Дом
   club_token: dom
-- id: 17271
-  date: '2011-04-08'
+- id: 16915
+  date: '2011-04-03'
   time: '20:00'
-  band_name: Женские песни, Из глубины веков
+  band_name: Romancero Sefard
   club_id: 135
   club_name: Дом
   club_token: dom
@@ -90,10 +110,10 @@
   club_id: 135
   club_name: Дом
   club_token: dom
-- id: 17571
-  date: '2011-04-15'
+- id: 17271
+  date: '2011-04-08'
   time: '20:00'
-  band_name: Rock'o'Co
+  band_name: Женские песни, Из глубины веков
   club_id: 135
   club_name: Дом
   club_token: dom
@@ -101,6 +121,13 @@
   date: '2011-04-13'
   time: '20:00'
   band_name: Ансамбль Хаима Лука (Марокко)
+  club_id: 135
+  club_name: Дом
+  club_token: dom
+- id: 17571
+  date: '2011-04-15'
+  time: '20:00'
+  band_name: Rock'o'Co
   club_id: 135
   club_name: Дом
   club_token: dom
@@ -146,20 +173,6 @@
   club_id: 135
   club_name: Дом
   club_token: dom
-- id: 19341
-  date: '2011-05-22'
-  time: '19:30'
-  band_name: Субшри Джанардан (Индия)
-  club_id: 135
-  club_name: Дом
-  club_token: dom
-- id: 19491
-  date: '2011-05-24'
-  time: '20:00'
-  band_name: Bio Trio
-  club_id: 135
-  club_name: Дом
-  club_token: dom
 - id: 19319
   date: '2011-05-20'
   time: '20:00'
@@ -171,6 +184,20 @@
   date: '2011-05-21'
   time: '20:00'
   band_name: Комба Бакх
+  club_id: 135
+  club_name: Дом
+  club_token: dom
+- id: 19341
+  date: '2011-05-22'
+  time: '19:30'
+  band_name: Субшри Джанардан (Индия)
+  club_id: 135
+  club_name: Дом
+  club_token: dom
+- id: 19491
+  date: '2011-05-24'
+  time: '20:00'
+  band_name: Bio Trio
   club_id: 135
   club_name: Дом
   club_token: dom
@@ -202,14 +229,6 @@
   club_id: 135
   club_name: Дом
   club_token: dom
-- id: 21744
-  date: '2011-10-05'
-  time: '20:00'
-  band_name: Bester Quartet (ex-The Cracow Klezmer Band)
-  club_id: 135
-  club_name: Дом
-  club_token: dom
-  price: 700-900 руб.
 - id: 21816
   date: '2011-09-23'
   time: '20:00'
@@ -222,13 +241,14 @@
     Freeman (эл. гитара), Сакайде Масами/Sakaide Masami (бас-гитара, электроника),
     Шимизу Казуто /Shimizu Kazuto (фортепиано, синтезатор, бас-кларнет), Сато Масахару/Sato
     Masaharu (ударные, голос). Специальный гость: Алексей Айги (скрипка).'
-- id: 21822
-  date: '2011-11-11'
+- id: 21744
+  date: '2011-10-05'
   time: '20:00'
-  band_name: Татьяна Гриденко, ансамбль Opus Posth и добровольцы
+  band_name: Bester Quartet (ex-The Cracow Klezmer Band)
   club_id: 135
   club_name: Дом
   club_token: dom
+  price: 700-900 руб.
 - id: 21817
   date: '2011-10-11'
   time: '20:00'
@@ -268,6 +288,13 @@
   price: 500-600 руб.
   comments: Эрнст Райзегер/ Ernst Reijseger (виолончель), Хармен Фраанье/ Harmen Fraanje
     (фортепиано), Мола Силла/Mola Sylla (голос, народные инструменты)
+- id: 22374
+  date: '2011-10-31'
+  time: '20:00'
+  band_name: Кен Вандермарк и Пол Нильссен-Лов
+  club_id: 135
+  club_name: Дом
+  club_token: dom
 - id: 22924
   date: '2011-11-04'
   time: '20:00'
@@ -304,6 +331,13 @@
   club_name: Дом
   club_token: dom
   price: 400-500 руб.
+- id: 21822
+  date: '2011-11-11'
+  time: '20:00'
+  band_name: Татьяна Гриденко, ансамбль Opus Posth и добровольцы
+  club_id: 135
+  club_name: Дом
+  club_token: dom
 - id: 22928
   date: '2011-11-12'
   time: '20:00'
@@ -322,34 +356,6 @@
   club_name: Дом
   club_token: dom
   price: 300-400 руб.
-- id: 22374
-  date: '2011-10-31'
-  time: '20:00'
-  band_name: Кен Вандермарк и Пол Нильссен-Лов
-  club_id: 135
-  club_name: Дом
-  club_token: dom
-- id: 23870
-  date: '2011-12-04'
-  time: '20:00'
-  band_name: Хадас Паль-Ярден, Элияху Дагми, Эдвин Серусси (все - Израиль)
-  club_id: 135
-  club_name: Дом
-  club_token: dom
-- id: 23889
-  date: '2011-12-06'
-  time: '20:00'
-  band_name: Туда-сюда
-  club_id: 135
-  club_name: Дом
-  club_token: dom
-- id: 23904
-  date: '2011-12-07'
-  time: '20:00'
-  band_name: Туда-сюда
-  club_id: 135
-  club_name: Дом
-  club_token: dom
 - id: 22930
   date: '2011-11-19'
   time: '20:00'
@@ -387,6 +393,27 @@
   date: '2011-12-03'
   time: '20:00'
   band_name: Deutsch Nepal (Sweden), Glasberg
+  club_id: 135
+  club_name: Дом
+  club_token: dom
+- id: 23870
+  date: '2011-12-04'
+  time: '20:00'
+  band_name: Хадас Паль-Ярден, Элияху Дагми, Эдвин Серусси (все - Израиль)
+  club_id: 135
+  club_name: Дом
+  club_token: dom
+- id: 23889
+  date: '2011-12-06'
+  time: '20:00'
+  band_name: Туда-сюда
+  club_id: 135
+  club_name: Дом
+  club_token: dom
+- id: 23904
+  date: '2011-12-07'
+  time: '20:00'
+  band_name: Туда-сюда
   club_id: 135
   club_name: Дом
   club_token: dom

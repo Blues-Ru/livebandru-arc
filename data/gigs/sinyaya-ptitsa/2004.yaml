@@ -1,13 +1,34 @@
-- id: 3820
-  date: '2004-10-21'
+- id: 3049
+  date: '2004-01-30'
   band_id: 1
   band_name: Blues Cousins
   band_token: blues-cousins
   club_id: 86
   club_name: Синяя Птица
   club_token: sinyaya-ptitsa
-- id: 3828
-  date: '2004-10-28'
+  city_id: 1
+- id: 3694
+  date: '2004-09-09'
+  band_id: 56
+  band_name: Svet Boogie Band
+  band_token: svet-boogie-band
+  club_id: 86
+  club_name: Синяя Птица
+  club_token: sinyaya-ptitsa
+  club_name_raw: Синяя птица
+  city_id: 1
+- id: 3695
+  date: '2004-09-11'
+  band_id: 56
+  band_name: Svet Boogie Band
+  band_token: svet-boogie-band
+  club_id: 86
+  club_name: Синяя Птица
+  club_token: sinyaya-ptitsa
+  club_name_raw: Синяя птица
+  city_id: 1
+- id: 3820
+  date: '2004-10-21'
   band_id: 1
   band_name: Blues Cousins
   band_token: blues-cousins
@@ -19,6 +40,14 @@
   band_id: 56
   band_name: Svet Boogie Band
   band_token: svet-boogie-band
+  club_id: 86
+  club_name: Синяя Птица
+  club_token: sinyaya-ptitsa
+- id: 3828
+  date: '2004-10-28'
+  band_id: 1
+  band_name: Blues Cousins
+  band_token: blues-cousins
   club_id: 86
   club_name: Синяя Птица
   club_token: sinyaya-ptitsa
@@ -54,14 +83,6 @@
   club_id: 86
   club_name: Синяя Птица
   club_token: sinyaya-ptitsa
-- id: 4000
-  date: '2004-12-11'
-  band_id: 56
-  band_name: Svet Boogie Band
-  band_token: svet-boogie-band
-  club_id: 86
-  club_name: Синяя Птица
-  club_token: sinyaya-ptitsa
 - id: 4004
   date: '2004-12-02'
   band_id: 1
@@ -75,6 +96,14 @@
   band_id: 1
   band_name: Blues Cousins
   band_token: blues-cousins
+  club_id: 86
+  club_name: Синяя Птица
+  club_token: sinyaya-ptitsa
+- id: 4000
+  date: '2004-12-11'
+  band_id: 56
+  band_name: Svet Boogie Band
+  band_token: svet-boogie-band
   club_id: 86
   club_name: Синяя Птица
   club_token: sinyaya-ptitsa

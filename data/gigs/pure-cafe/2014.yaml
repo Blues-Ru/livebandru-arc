@@ -1,0 +1,31 @@
+- id: 43429
+  date: '2014-04-17'
+  time: '21:00'
+  band_name: PsycheDELTA Birthday Party
+  club_id: 1069
+  club_name: Pure Cafe
+  club_token: pure-cafe
+  city_id: 1
+  price: бесплатный
+  extra_bands:
+  - id: 199
+    name: PsycheDelta Blues Band
+    token: psychedelta
+- id: 45558
+  date: '2014-08-01'
+  time: '21:00'
+  band_name: Roadhouse Night - долгожданная вечеринка "Дома у Дороги" в ожидании нового
+    помещения. Весь вечер на сцене музыканты Mishouris Blues Band, а также Джулиана
+    Стрейнджлав, Ольга Лисикова, Юрий Каверкин и другие
+  club_id: 1069
+  club_name: Pure Cafe
+  club_token: pure-cafe
+  city_id: 1
+  price: pay what you want
+  extra_bands:
+  - id: 18
+    name: MISHOURIS Blues
+    token: mishouris
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin

@@ -1,3 +1,54 @@
+- id: 2343
+  date: '2003-04-10'
+  band_name: Pacific trio
+  club_id: 69
+  club_name: Элефант
+  club_token: elefant
+  city_id: 1
+  price: бесплатный
+- id: 2341
+  date: '2003-04-11'
+  band_id: 27
+  band_name: Scolder Blues
+  band_token: scolder-blues
+  club_id: 69
+  club_name: Элефант
+  club_token: elefant
+  city_id: 1
+- id: 2344
+  date: '2003-04-12'
+  band_name: Эроплан
+  club_id: 69
+  club_name: Элефант
+  club_token: elefant
+  city_id: 1
+  price: бесплатный
+- id: 2345
+  date: '2003-04-17'
+  band_name: Pacific trio
+  club_id: 69
+  club_name: Элефант
+  club_token: elefant
+  city_id: 1
+  price: бесплатный
+- id: 2342
+  date: '2003-04-18'
+  band_id: 4
+  band_name: Stainless Blues Band
+  band_token: stainless
+  club_id: 69
+  club_name: Элефант
+  club_token: elefant
+  city_id: 1
+  price: бесплатный
+- id: 2346
+  date: '2003-04-24'
+  band_name: Pacific trio
+  club_id: 69
+  club_name: Элефант
+  club_token: elefant
+  city_id: 1
+  price: бесплатный
 - id: 2360
   date: '2003-05-09'
   band_id: 27
@@ -6,6 +57,34 @@
   club_id: 69
   club_name: Элефант
   club_token: elefant
+- id: 2408
+  date: '2003-05-16'
+  band_name: Юлия Смолянин
+  club_id: 69
+  club_name: Элефант
+  club_token: elefant
+  city_id: 1
+  price: бесплатный
+- id: 2409
+  date: '2003-05-17'
+  band_id: 15
+  band_name: Modern Blues Band
+  band_token: modern-blues-band
+  club_id: 69
+  club_name: Элефант
+  club_token: elefant
+  city_id: 1
+  price: бесплатный
+- id: 2410
+  date: '2003-05-23'
+  band_id: 4
+  band_name: Stainless Blues Band
+  band_token: stainless
+  club_id: 69
+  club_name: Элефант
+  club_token: elefant
+  city_id: 1
+  price: бесплатный
 - id: 2427
   date: '2003-05-30'
   band_id: 27
@@ -14,6 +93,13 @@
   club_id: 69
   club_name: Элефант
   club_token: elefant
+- id: 2446
+  date: '2003-05-30'
+  band_name: Петрович и Scolder Blues
+  club_id: 69
+  club_name: Элефант
+  club_token: elefant
+  price: бесплатный
 - id: 2443
   date: '2003-06-06'
   band_id: 27
@@ -33,13 +119,6 @@
 - id: 2445
   date: '2003-06-20'
   band_name: Юлия Смолянин и друзья
-  club_id: 69
-  club_name: Элефант
-  club_token: elefant
-  price: бесплатный
-- id: 2446
-  date: '2003-05-30'
-  band_name: Петрович и Scolder Blues
   club_id: 69
   club_name: Элефант
   club_token: elefant
@@ -67,6 +146,15 @@
   club_id: 69
   club_name: Элефант
   club_token: elefant
+- id: 2598
+  date: '2003-09-26'
+  band_id: 41
+  band_name: Lonesome Blues Band
+  band_token: lonesome-blues-band
+  club_id: 69
+  club_name: Элефант
+  club_token: elefant
+  city_id: 1
 - id: 2759
   date: '2003-11-07'
   band_id: 13
@@ -77,6 +165,14 @@
   club_token: elefant
 - id: 2767
   date: '2003-11-14'
+  band_id: 4
+  band_name: Stainless Blues Band
+  band_token: stainless
+  club_id: 69
+  club_name: Элефант
+  club_token: elefant
+- id: 2901
+  date: '2003-12-11'
   band_id: 4
   band_name: Stainless Blues Band
   band_token: stainless
@@ -97,14 +193,6 @@
   band_id: 13
   band_name: Черный Хлеб и д-р Аграновский
   band_token: agranovsky
-  club_id: 69
-  club_name: Элефант
-  club_token: elefant
-- id: 2901
-  date: '2003-12-11'
-  band_id: 4
-  band_name: Stainless Blues Band
-  band_token: stainless
   club_id: 69
   club_name: Элефант
   club_token: elefant

@@ -16,6 +16,18 @@
   club_token: domuch
   price: 400 руб.
   comments: Малый зал
+- id: 27851
+  date: '2012-05-23'
+  time: '18:30'
+  band_id: 237
+  band_name: Tango Orchestra Misterioso
+  band_token: tango-misterioso
+  club_id: 464
+  club_name: Дом Ученых
+  club_token: domuch
+  club_name_raw: Центральный Дом Ученых
+  city_id: 1
+  price: 300 руб.
 - id: 30056
   date: '2012-10-19'
   time: '18:30'

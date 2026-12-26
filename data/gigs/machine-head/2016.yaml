@@ -1,3 +1,21 @@
+- id: 57461
+  date: '2016-03-08'
+  band_id: 683
+  band_name: Deitra Farr
+  band_token: deitra-farr
+  club_id: 837
+  club_name: Machine Head
+  club_token: machine-head
+  city_id: 29
+- id: 57750
+  date: '2016-04-10'
+  time: '20:00'
+  band_id: 716
+  band_name: Corey Harris
+  band_token: corey-harris
+  club_id: 837
+  club_name: Machine Head
+  club_token: machine-head
 - id: 58922
   date: '2016-05-25'
   band_name: Kenny Blues Boss Wayne (США) feat.Jose Luis Pardo (Аргентина)
@@ -8,15 +26,6 @@
   - id: 561
     name: Jose Luis Pardo
     token: jose-luis-pardo
-- id: 57750
-  date: '2016-04-10'
-  time: '20:00'
-  band_id: 716
-  band_name: Corey Harris
-  band_token: corey-harris
-  club_id: 837
-  club_name: Machine Head
-  club_token: machine-head
 - id: 58923
   date: '2016-05-26'
   band_name: Kenny Blues Boss Wayne (США) feat.Jose Luis Pardo (Аргентина)
@@ -37,3 +46,12 @@
   club_name: Machine Head
   club_token: machine-head
   price: 800 руб.
+- id: 60850
+  date: '2016-09-15'
+  band_name: Blind Boy Tinder
+  club_id: 837
+  club_name: Machine Head
+  club_token: machine-head
+  club_name_raw: Mashine Head
+  city_id: 29
+  comments: https://blues.ru/news/2016/09/#1097

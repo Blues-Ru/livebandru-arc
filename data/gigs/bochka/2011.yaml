@@ -12,3 +12,24 @@
   - id: 139
     name: Bullet Blues Band
     token: bullet-blues-band
+- id: 18556
+  date: '2011-05-08'
+  time: '19:00'
+  band_name: Foxtrot Music Band, Kiev All Stars Blues Band, Banderas Blues Band, Григорий
+    Махно (губная гармоника), Александр Кузнецов (гитара), Владимир Шевчук (гитара,
+    вокал). Елена Павлова (саксофон),Олег Аджикаев (гитара), Виктор Донцов (гитара),
+    Александр Кучерин (барабаны), Стас Луцкий (клавишные), Игорь Гурский (губная гармоника),
+    Макс Таврический (губная гармоника, вокал, гитара)
+  club_id: 418
+  club_name: Бочка
+  club_token: bochka
+  club_name_raw: Бочка на Петровке
+  city_id: 16
+  price: 40 грн.
+  extra_bands:
+  - id: 39
+    name: Banderas Blues Band
+    token: banderas
+  - id: 167
+    name: Макс Таврический
+    token: max-tavrichesky

@@ -1,0 +1,44 @@
+- id: 15756
+  date: '2011-03-02'
+  time: '19:00'
+  band_name: Квартет Романа Нетесова
+  club_id: 947
+  club_name: All Time Bar
+  club_token: all-time-bar
+  city_id: 1
+- id: 16259
+  date: '2011-03-09'
+  time: '19:00'
+  band_name: Евгения Глейберман и Jazz Friends
+  club_id: 947
+  club_name: All Time Bar
+  club_token: all-time-bar
+  city_id: 1
+- id: 16379
+  date: '2011-03-16'
+  time: '19:00'
+  band_name: Jazz Dance Orchestra
+  club_id: 947
+  club_name: All Time Bar
+  club_token: all-time-bar
+  city_id: 1
+- id: 16729
+  date: '2011-03-23'
+  time: '19:00'
+  band_name: Impulse Band
+  club_id: 947
+  club_name: All Time Bar
+  club_token: all-time-bar
+  city_id: 1
+- id: 16847
+  date: '2011-03-30'
+  time: '19:00'
+  band_name: Квартет Олега Киреева
+  club_id: 947
+  club_name: All Time Bar
+  club_token: all-time-bar
+  city_id: 1
+  extra_bands:
+  - id: 140
+    name: Ансамбль Олега Киреева
+    token: kireyev

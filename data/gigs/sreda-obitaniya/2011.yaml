@@ -1,0 +1,27 @@
+- id: 21923
+  date: '2011-09-22'
+  time: '21:00'
+  band_id: 63
+  band_name: Вадим Иващенко и The Boneshakers
+  band_token: ivaschenko
+  club_id: 578
+  club_name: Среда Обитания
+  club_token: sreda-obitaniya
+  club_name_raw: Среда обитания.    м. Таганская кольцевая, ул. Нижняя Радищевская,
+    д. 10
+  city_id: 1
+- id: 22510
+  date: '2011-10-28'
+  time: '19:30'
+  band_name: Павел Козлов & Alright Band
+  club_id: 578
+  club_name: Среда Обитания
+  club_token: sreda-obitaniya
+  club_name_raw: Среда обитания
+  city_id: 1
+  price: бесплатный
+  comments: ул.Нижняя радищевская, д.10 стр.4
+  extra_bands:
+  - id: 334
+    name: Павел Козлов & Alright Band
+    token: pavel-kozlov

@@ -1,5 +1,70 @@
-- id: 37754
-  date: '2013-08-17'
+- id: 33124
+  date: '2013-02-01'
+  time: '22:00'
+  band_name: Эд Губайдуллин и "Edison band"
+  club_id: 718
+  club_name: John Gilroy's Pub
+  club_token: john-gilroys
+  club_name_raw: J.Gilroy pub
+  city_id: 1
+  extra_bands:
+  - id: 68
+    name: Эд Губайдуллин
+    token: edison
+- id: 34167
+  date: '2013-03-09'
+  time: '22:00'
+  band_id: 461
+  band_name: Boogie Child
+  band_token: boogie-child
+  club_id: 718
+  club_name: John Gilroy's Pub
+  club_token: john-gilroys
+  club_name_raw: J.Gilroy's Pub
+  city_id: 1
+  price: бесплатно
+  comments: "ул. Братиславская дом 6\r\nВход свободный"
+- id: 33775
+  date: '2013-03-15'
+  time: '22:00'
+  band_name: Эд Губайдуллин и Edison band"
+  club_id: 718
+  club_name: John Gilroy's Pub
+  club_token: john-gilroys
+  club_name_raw: J.Gilroy's pub
+  city_id: 1
+  extra_bands:
+  - id: 68
+    name: Эд Губайдуллин
+    token: edison
+- id: 34169
+  date: '2013-04-06'
+  time: '22:00'
+  band_id: 461
+  band_name: Boogie Child
+  band_token: boogie-child
+  club_id: 718
+  club_name: John Gilroy's Pub
+  club_token: john-gilroys
+  club_name_raw: J.Gilroy's pub
+  city_id: 1
+  price: бесплатно
+  comments: "ул. Братиславская дом 6\r\nВход свободный"
+- id: 35406
+  date: '2013-04-27'
+  time: '22:00'
+  band_name: Эд Губайдуллин и "Edison band"
+  club_id: 718
+  club_name: John Gilroy's Pub
+  club_token: john-gilroys
+  club_name_raw: J.Gilroy's pub
+  city_id: 1
+  extra_bands:
+  - id: 68
+    name: Эд Губайдуллин
+    token: edison
+- id: 36073
+  date: '2013-05-18'
   time: '22:00'
   band_id: 63
   band_name: Вадим Иващенко и The Boneshakers
@@ -7,6 +72,58 @@
   club_id: 718
   club_name: John Gilroy's Pub
   club_token: john-gilroys
+  club_name_raw: '"John Gilroy''s" м. Братиславская, Братиславская ул. 6'
+  city_id: 1
+- id: 36234
+  date: '2013-06-08'
+  time: '22:00'
+  band_name: Эд Губайдуллин и "Edison band"
+  club_id: 718
+  club_name: John Gilroy's Pub
+  club_token: john-gilroys
+  club_name_raw: J.Gilroy's pub
+  city_id: 1
+  extra_bands:
+  - id: 68
+    name: Эд Губайдуллин
+    token: edison
+- id: 36774
+  date: '2013-06-15'
+  time: '22:00'
+  band_id: 63
+  band_name: Вадим Иващенко и The Boneshakers
+  band_token: ivaschenko
+  club_id: 718
+  club_name: John Gilroy's Pub
+  club_token: john-gilroys
+  club_name_raw: '"John Gilroy''s" м. Братиславская, Братиславская ул. 6'
+  city_id: 1
+- id: 36861
+  date: '2013-07-06'
+  time: '22:00'
+  band_id: 461
+  band_name: Boogie Child
+  band_token: boogie-child
+  club_id: 718
+  club_name: John Gilroy's Pub
+  club_token: john-gilroys
+  club_name_raw: J.Gilroy's Pub
+  city_id: 1
+  price: бесплатно
+  comments: Братиславская улица дом 6
+- id: 37275
+  date: '2013-07-12'
+  time: '22:00'
+  band_name: Эд Губайдуллин и "Edison band"
+  club_id: 718
+  club_name: John Gilroy's Pub
+  club_token: john-gilroys
+  club_name_raw: J.Gilroy pub
+  city_id: 1
+  extra_bands:
+  - id: 68
+    name: Эд Губайдуллин
+    token: edison
 - id: 37813
   date: '2013-08-10'
   time: '22:00'
@@ -18,6 +135,15 @@
   - id: 68
     name: Эд Губайдуллин
     token: edison
+- id: 37754
+  date: '2013-08-17'
+  time: '22:00'
+  band_id: 63
+  band_name: Вадим Иващенко и The Boneshakers
+  band_token: ivaschenko
+  club_id: 718
+  club_name: John Gilroy's Pub
+  club_token: john-gilroys
 - id: 38526
   date: '2013-09-20'
   time: '22:00'

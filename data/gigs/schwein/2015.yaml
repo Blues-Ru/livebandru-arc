@@ -6,18 +6,18 @@
   club_name: Швайн
   club_token: schwein
   price: 500 руб.
-- id: 49696
-  date: '2015-02-26'
-  time: '20:00'
-  band_name: Magic
-  club_id: 33
-  club_name: Швайн
-  club_token: schwein
-  price: бесплатный
 - id: 49718
   date: '2015-02-10'
   time: '19:00'
   band_name: Открытый музыкальный фестиваль (In plans, Zeitgeist, [куб], Освод, Апартеид)
+  club_id: 33
+  club_name: Швайн
+  club_token: schwein
+  price: бесплатный
+- id: 49696
+  date: '2015-02-26'
+  time: '20:00'
+  band_name: Magic
   club_id: 33
   club_name: Швайн
   club_token: schwein
@@ -30,3 +30,15 @@
   club_name: Швайн
   club_token: schwein
   price: бесплатный
+- id: 50392
+  date: '2015-03-24'
+  time: '20:00'
+  band_id: 706
+  band_name: Марракеш блюз бэнд
+  band_token: marrakesh
+  club_id: 33
+  club_name: Швайн
+  club_token: schwein
+  club_name_raw: клуб "Швайн"
+  city_id: 1
+  price: играем даром

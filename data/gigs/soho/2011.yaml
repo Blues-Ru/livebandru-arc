@@ -1,3 +1,16 @@
+- id: 20350
+  date: '2011-06-14'
+  time: '21:00'
+  band_name: Max Tavrichesky, Bridges, джем
+  club_id: 473
+  club_name: Soho
+  club_token: soho
+  city_id: 26
+  price: бесплатный
+  extra_bands:
+  - id: 167
+    name: Макс Таврический
+    token: max-tavrichesky
 - id: 23236
   date: '2011-11-19'
   time: '20:00'

@@ -1,0 +1,26 @@
+- id: 17125
+  date: '2011-04-17'
+  time: '19:00'
+  band_name: Psyhedelta Blues Band, Рома В.П.Р., Кимбата
+  club_id: 1113
+  club_name: Клуб «Живой уголок»
+  club_token: zhivoy-ugolok
+  club_name_raw: Живой Уголок
+  city_id: 1
+  price: 200 руб.
+  extra_bands:
+  - id: 199
+    name: PsycheDelta Blues Band
+    token: psychedelta
+  - id: 111
+    name: Кимбата
+    token: kimbata
+- id: 23836
+  date: '2011-12-03'
+  time: '20:00'
+  band_name: Оля Земляника
+  club_id: 1113
+  club_name: Клуб «Живой уголок»
+  club_token: zhivoy-ugolok
+  club_name_raw: Живой уголок
+  city_id: 1

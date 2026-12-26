@@ -1,3 +1,24 @@
+- id: 7129
+  date: '2007-02-02'
+  band_id: 19
+  band_name: Dr. Nick
+  band_token: dr-nick
+  club_id: 100
+  club_name: Союз Композиторов
+  club_token: ucclub
+  club_name_raw: Союз Композиторов (Брюсов пер., 8/10, стр. 2) http://www.ucclub.ru/
+  city_id: 1
+  price: бесплатный
+- id: 7240
+  date: '2007-03-07'
+  band_id: 12
+  band_name: Денис Мажуков и Off Beat
+  band_token: offbeat
+  club_id: 100
+  club_name: Союз Композиторов
+  club_token: ucclub
+  club_name_raw: Клуб "Союз Композиторов"
+  city_id: 1
 - id: 7347
   date: '2007-03-30'
   band_id: 19
@@ -32,6 +53,14 @@
   club_id: 100
   club_name: Союз Композиторов
   club_token: ucclub
+- id: 7404
+  date: '2007-04-15'
+  band_id: 1
+  band_name: Blues Cousins
+  band_token: blues-cousins
+  club_id: 100
+  club_name: Союз Композиторов
+  club_token: ucclub
 - id: 7360
   date: '2007-04-20'
   band_name: 'JAM: Night Blues с Вадимом Иващенко'
@@ -44,6 +73,13 @@
   club_id: 100
   club_name: Союз Композиторов
   club_token: ucclub
+- id: 7414
+  date: '2007-04-26'
+  band_name: SURF FESTIVAL"MOSCOW RIVERA"
+  club_id: 100
+  club_name: Союз Композиторов
+  club_token: ucclub
+  price: '300 '
 - id: 7362
   date: '2007-04-27'
   band_name: 'JAM: Night Blues с Вадимом Иващенко'
@@ -56,21 +92,6 @@
   club_id: 100
   club_name: Союз Композиторов
   club_token: ucclub
-- id: 7404
-  date: '2007-04-15'
-  band_id: 1
-  band_name: Blues Cousins
-  band_token: blues-cousins
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-- id: 7414
-  date: '2007-04-26'
-  band_name: SURF FESTIVAL"MOSCOW RIVERA"
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-  price: '300 '
 - id: 7853
   date: '2007-07-27'
   band_id: 1

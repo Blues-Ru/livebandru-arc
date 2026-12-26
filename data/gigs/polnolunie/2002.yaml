@@ -1,3 +1,11 @@
+- id: 1374
+  date: '2002-01-04'
+  band_id: 14
+  band_name: The Evergreens
+  band_token: the-evergreens
+  club_id: 25
+  club_name: Полнолуние
+  club_token: polnolunie
 - id: 1286
   date: '2002-01-05'
   band_id: 27
@@ -9,14 +17,6 @@
 - id: 1357
   date: '2002-01-05'
   band_name: Борис Булкин Бэнд - День гитаростроителя (джем)
-  club_id: 25
-  club_name: Полнолуние
-  club_token: polnolunie
-- id: 1374
-  date: '2002-01-04'
-  band_id: 14
-  band_name: The Evergreens
-  band_token: the-evergreens
   club_id: 25
   club_name: Полнолуние
   club_token: polnolunie
@@ -44,16 +44,16 @@
   club_id: 25
   club_name: Полнолуние
   club_token: polnolunie
+- id: 1584
+  date: '2002-03-08'
+  club_id: 25
+  club_name: Полнолуние
+  club_token: polnolunie
 - id: 1576
   date: '2002-03-23'
   band_id: 35
   band_name: Борис Булкин Бэнд
   band_token: boris-bulkin
-  club_id: 25
-  club_name: Полнолуние
-  club_token: polnolunie
-- id: 1584
-  date: '2002-03-08'
   club_id: 25
   club_name: Полнолуние
   club_token: polnolunie
@@ -89,6 +89,15 @@
   club_id: 25
   club_name: Полнолуние
   club_token: polnolunie
+- id: 1927
+  date: '2002-09-27'
+  band_id: 4
+  band_name: Stainless Blues Band
+  band_token: stainless
+  club_id: 25
+  club_name: Полнолуние
+  club_token: polnolunie
+  city_id: 1
 - id: 2000
   date: '2002-10-27'
   band_id: 4

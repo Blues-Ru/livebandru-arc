@@ -1,11 +1,83 @@
-- id: 17720
-  date: '2011-04-22'
+- id: 16147
+  date: '2011-03-03'
   time: '20:00'
-  band_name: Аеро План
+  band_name: Рубль
   club_id: 431
   club_name: Dusche
   club_token: dusche
-  price: 350 руб.
+  city_id: 2
+- id: 16172
+  date: '2011-03-05'
+  time: '20:00'
+  band_name: NRKTK
+  club_id: 431
+  club_name: Dusche
+  club_token: dusche
+  city_id: 2
+- id: 16607
+  date: '2011-03-19'
+  time: '20:00'
+  band_name: Встреча рыбы (Москва)
+  club_id: 431
+  club_name: Dusche
+  club_token: dusche
+  city_id: 2
+- id: 17032
+  date: '2011-03-31'
+  time: '20:00'
+  band_name: Рубль
+  club_id: 431
+  club_name: Dusche
+  club_token: dusche
+  city_id: 2
+- id: 17041
+  date: '2011-04-01'
+  time: '20:00'
+  band_name: Padla Bear Outfit
+  club_id: 431
+  club_name: Dusche
+  club_token: dusche
+  city_id: 2
+- id: 17345
+  date: '2011-04-07'
+  time: '20:00'
+  band_name: Ultrasonoro
+  club_id: 431
+  club_name: Dusche
+  club_token: dusche
+  city_id: 2
+- id: 17352
+  date: '2011-04-08'
+  time: '20:00'
+  band_name: Weloveyouwinona (Москва)
+  club_id: 431
+  club_name: Dusche
+  club_token: dusche
+  city_id: 2
+- id: 17377
+  date: '2011-04-09'
+  time: '20:00'
+  band_name: Mutantos (Финляндия)
+  club_id: 431
+  club_name: Dusche
+  club_token: dusche
+  city_id: 2
+- id: 17668
+  date: '2011-04-15'
+  time: '20:00'
+  band_name: Diamond Brothers (Москва)
+  club_id: 431
+  club_name: Dusche
+  club_token: dusche
+  city_id: 2
+- id: 17714
+  date: '2011-04-17'
+  time: '20:00'
+  band_name: Павел Додонов
+  club_id: 431
+  club_name: Dusche
+  club_token: dusche
+  city_id: 2
 - id: 17721
   date: '2011-04-17'
   time: '20:00'
@@ -14,14 +86,6 @@
   club_name: Dusche
   club_token: dusche
   price: 450 руб.
-- id: 17722
-  date: '2011-04-30'
-  time: '20:00'
-  band_name: Spitfire
-  club_id: 431
-  club_name: Dusche
-  club_token: dusche
-  price: 400 руб.
 - id: 18017
   date: '2011-04-21'
   time: '20:00'
@@ -29,6 +93,14 @@
   club_id: 431
   club_name: Dusche
   club_token: dusche
+- id: 17720
+  date: '2011-04-22'
+  time: '20:00'
+  band_name: Аеро План
+  club_id: 431
+  club_name: Dusche
+  club_token: dusche
+  price: 350 руб.
 - id: 18053
   date: '2011-04-23'
   time: '20:00'
@@ -43,6 +115,14 @@
   club_id: 431
   club_name: Dusche
   club_token: dusche
+- id: 17722
+  date: '2011-04-30'
+  time: '20:00'
+  band_name: Spitfire
+  club_id: 431
+  club_name: Dusche
+  club_token: dusche
+  price: 400 руб.
 - id: 18328
   date: '2011-05-01'
   time: '18:00'
@@ -64,13 +144,6 @@
   club_id: 431
   club_name: Dusche
   club_token: dusche
-- id: 18820
-  date: '2011-05-13'
-  time: '20:00'
-  band_name: Мартин Альварадо (Аргентина)
-  club_id: 431
-  club_name: Dusche
-  club_token: dusche
 - id: 18791
   date: '2011-05-09'
   time: '20:00'
@@ -78,10 +151,10 @@
   club_id: 431
   club_name: Dusche
   club_token: dusche
-- id: 19243
-  date: '2011-05-21'
+- id: 18820
+  date: '2011-05-13'
   time: '20:00'
-  band_name: Опа
+  band_name: Мартин Альварадо (Аргентина)
   club_id: 431
   club_name: Dusche
   club_token: dusche
@@ -92,10 +165,10 @@
   club_id: 431
   club_name: Dusche
   club_token: dusche
-- id: 19727
-  date: '2011-06-04'
+- id: 19243
+  date: '2011-05-21'
   time: '20:00'
-  band_name: KoD
+  band_name: Опа
   club_id: 431
   club_name: Dusche
   club_token: dusche
@@ -134,10 +207,10 @@
   club_id: 431
   club_name: Dusche
   club_token: dusche
-- id: 20275
-  date: '2011-06-12'
+- id: 19727
+  date: '2011-06-04'
   time: '20:00'
-  band_name: Koi
+  band_name: KoD
   club_id: 431
   club_name: Dusche
   club_token: dusche
@@ -166,6 +239,13 @@
   date: '2011-06-11'
   time: '20:00'
   band_name: Магнитная Аномалия
+  club_id: 431
+  club_name: Dusche
+  club_token: dusche
+- id: 20275
+  date: '2011-06-12'
+  time: '20:00'
+  band_name: Koi
   club_id: 431
   club_name: Dusche
   club_token: dusche

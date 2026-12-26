@@ -14,19 +14,39 @@
   club_id: 75
   club_name: Клуб А.Калачева
   club_token: klub-akalacheva
-- id: 3211
-  date: '2004-03-19'
-  band_id: 56
-  band_name: Svet Boogie Band
-  band_token: svet-boogie-band
+- id: 3119
+  date: '2004-02-13'
+  band_id: 51
+  band_name: Владимир Кораблин & Александр Братецкий
+  band_token: vladimir-korablin-aleksandr-bratetskij
   club_id: 75
   club_name: Клуб А.Калачева
   club_token: klub-akalacheva
+  club_name_raw: клуб А.Калачева
+  city_id: 1
+- id: 3183
+  date: '2004-02-27'
+  band_id: 19
+  band_name: Dr. Nick
+  band_token: dr-nick
+  club_id: 75
+  club_name: Клуб А.Калачева
+  club_token: klub-akalacheva
+  club_name_raw: Клуб А. Калачева
+  city_id: 1
 - id: 3222
   date: '2004-03-12'
   band_id: 46
   band_name: The Jumping Cats
   band_token: jumping-cats
+  club_id: 75
+  club_name: Клуб А.Калачева
+  club_token: klub-akalacheva
+- id: 3211
+  date: '2004-03-19'
+  band_id: 56
+  band_name: Svet Boogie Band
+  band_token: svet-boogie-band
   club_id: 75
   club_name: Клуб А.Калачева
   club_token: klub-akalacheva

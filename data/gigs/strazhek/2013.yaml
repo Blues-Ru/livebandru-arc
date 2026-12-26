@@ -1,3 +1,67 @@
+- id: 37918
+  date: '2013-08-15'
+  time: '20:00'
+  band_id: 18
+  band_name: MISHOURIS Blues
+  band_token: mishouris
+  club_id: 723
+  club_name: Стражек
+  club_token: strazhek
+  club_name_raw: ресторан Strazek
+  city_id: 1
+  price: бесплатный
+  comments: Вечерний концерт в новом чешском пивном ресторане Strazek (м. Автозаводская,
+    ул. Мастеркова, 8)
+- id: 37919
+  date: '2013-08-16'
+  time: '20:00'
+  band_id: 18
+  band_name: MISHOURIS Blues
+  band_token: mishouris
+  club_id: 723
+  club_name: Стражек
+  club_token: strazhek
+  club_name_raw: ресторан Strazek
+  city_id: 1
+  price: бесплатный
+  comments: Вечерний концерт в новом чешском пивном ресторане Strazek (м. Автозаводская,
+    ул. Мастеркова, 8)
+- id: 38066
+  date: '2013-08-22'
+  time: '20:00'
+  band_id: 18
+  band_name: MISHOURIS Blues
+  band_token: mishouris
+  club_id: 723
+  club_name: Стражек
+  club_token: strazhek
+  club_name_raw: Ресторан Стражек
+  city_id: 1
+  price: бесплатный
+  comments: Вечерний блюз от Мишуриса в новом чешском ресторане-пивоварне Strazek
+    (м.Автозаводская, ул. Мастеркова 8)
+- id: 38513
+  date: '2013-09-05'
+  time: '20:00'
+  band_id: 18
+  band_name: MISHOURIS Blues
+  band_token: mishouris
+  club_id: 723
+  club_name: Стражек
+  club_token: strazhek
+  price: бесплатный
+  comments: Ресторан-пивоварня Стражек на  Мастеркова, 8 приглашает на вечерний блюз
+    c группой Mishouris Blues Band
+- id: 38515
+  date: '2013-09-06'
+  time: '20:00'
+  band_id: 58
+  band_name: Юрий Каверкин и Nothing Personal
+  band_token: kaverkin
+  club_id: 723
+  club_name: Стражек
+  club_token: strazhek
+  price: бесплатный
 - id: 38514
   date: '2013-09-07'
   time: '20:00'
@@ -16,6 +80,26 @@
   band_id: 18
   band_name: MISHOURIS Blues
   band_token: mishouris
+  club_id: 723
+  club_name: Стражек
+  club_token: strazhek
+  price: бесплатный
+- id: 38516
+  date: '2013-09-13'
+  time: '20:00'
+  band_id: 46
+  band_name: The Jumping Cats
+  band_token: jumping-cats
+  club_id: 723
+  club_name: Стражек
+  club_token: strazhek
+  price: бесплатный
+- id: 38517
+  date: '2013-09-14'
+  time: '20:00'
+  band_id: 126
+  band_name: Gagarin Brothers
+  band_token: gagarin-brothers
   club_id: 723
   club_name: Стражек
   club_token: strazhek
@@ -50,60 +134,8 @@
   club_name: Стражек
   club_token: strazhek
   price: бесплатный
-- id: 38515
-  date: '2013-09-06'
-  time: '20:00'
-  band_id: 58
-  band_name: Юрий Каверкин и Nothing Personal
-  band_token: kaverkin
-  club_id: 723
-  club_name: Стражек
-  club_token: strazhek
-  price: бесплатный
-- id: 38516
-  date: '2013-09-13'
-  time: '20:00'
-  band_id: 46
-  band_name: The Jumping Cats
-  band_token: jumping-cats
-  club_id: 723
-  club_name: Стражек
-  club_token: strazhek
-  price: бесплатный
-- id: 38517
-  date: '2013-09-14'
-  time: '20:00'
-  band_id: 126
-  band_name: Gagarin Brothers
-  band_token: gagarin-brothers
-  club_id: 723
-  club_name: Стражек
-  club_token: strazhek
-  price: бесплатный
-- id: 38513
-  date: '2013-09-05'
-  time: '20:00'
-  band_id: 18
-  band_name: MISHOURIS Blues
-  band_token: mishouris
-  club_id: 723
-  club_name: Стражек
-  club_token: strazhek
-  price: бесплатный
-  comments: Ресторан-пивоварня Стражек на  Мастеркова, 8 приглашает на вечерний блюз
-    c группой Mishouris Blues Band
 - id: 38593
   date: '2013-09-28'
-  time: '20:00'
-  band_id: 18
-  band_name: MISHOURIS Blues
-  band_token: mishouris
-  club_id: 723
-  club_name: Стражек
-  club_token: strazhek
-  price: бесплатный
-- id: 39100
-  date: '2013-10-31'
   time: '20:00'
   band_id: 18
   band_name: MISHOURIS Blues
@@ -122,12 +154,12 @@
   club_name: Стражек
   club_token: strazhek
   price: бесплатный
-- id: 39102
-  date: '2013-10-11'
+- id: 39098
+  date: '2013-10-04'
   time: '20:00'
-  band_id: 58
-  band_name: Юрий Каверкин и Nothing Personal
-  band_token: kaverkin
+  band_id: 595
+  band_name: Ольга Олейникова
+  band_token: olga-oleynikova
   club_id: 723
   club_name: Стражек
   club_token: strazhek
@@ -148,6 +180,16 @@
   band_id: 18
   band_name: MISHOURIS Blues
   band_token: mishouris
+  club_id: 723
+  club_name: Стражек
+  club_token: strazhek
+  price: бесплатный
+- id: 39102
+  date: '2013-10-11'
+  time: '20:00'
+  band_id: 58
+  band_name: Юрий Каверкин и Nothing Personal
+  band_token: kaverkin
   club_id: 723
   club_name: Стражек
   club_token: strazhek
@@ -202,6 +244,14 @@
   club_name: Стражек
   club_token: strazhek
   price: бесплатный
+- id: 39099
+  date: '2013-10-25'
+  time: '20:00'
+  band_name: Marshmallows
+  club_id: 723
+  club_name: Стражек
+  club_token: strazhek
+  price: бесплатный
 - id: 39110
   date: '2013-10-26'
   time: '20:00'
@@ -212,37 +262,9 @@
   club_name: Стражек
   club_token: strazhek
   price: бесплатный
-- id: 39098
-  date: '2013-10-04'
+- id: 39100
+  date: '2013-10-31'
   time: '20:00'
-  band_id: 595
-  band_name: Ольга Олейникова
-  band_token: olga-oleynikova
-  club_id: 723
-  club_name: Стражек
-  club_token: strazhek
-  price: бесплатный
-- id: 39099
-  date: '2013-10-25'
-  time: '20:00'
-  band_name: Marshmallows
-  club_id: 723
-  club_name: Стражек
-  club_token: strazhek
-  price: бесплатный
-- id: 39875
-  date: '2013-11-08'
-  time: '20:30'
-  band_id: 58
-  band_name: Юрий Каверкин и Nothing Personal
-  band_token: kaverkin
-  club_id: 723
-  club_name: Стражек
-  club_token: strazhek
-  price: бесплатный
-- id: 39876
-  date: '2013-11-07'
-  time: '20:30'
   band_id: 18
   band_name: MISHOURIS Blues
   band_token: mishouris
@@ -268,10 +290,50 @@
   club_name: Стражек
   club_token: strazhek
   price: бесплатный
+- id: 39876
+  date: '2013-11-07'
+  time: '20:30'
+  band_id: 18
+  band_name: MISHOURIS Blues
+  band_token: mishouris
+  club_id: 723
+  club_name: Стражек
+  club_token: strazhek
+  price: бесплатный
+- id: 39875
+  date: '2013-11-08'
+  time: '20:30'
+  band_id: 58
+  band_name: Юрий Каверкин и Nothing Personal
+  band_token: kaverkin
+  club_id: 723
+  club_name: Стражек
+  club_token: strazhek
+  price: бесплатный
 - id: 39877
   date: '2013-11-09'
   time: '20:30'
   band_name: Li'l Mary Brick and The Telescopes
+  club_id: 723
+  club_name: Стражек
+  club_token: strazhek
+  price: бесплатный
+- id: 39881
+  date: '2013-11-14'
+  time: '20:30'
+  band_id: 58
+  band_name: Юрий Каверкин и Nothing Personal
+  band_token: kaverkin
+  club_id: 723
+  club_name: Стражек
+  club_token: strazhek
+  price: бесплатный
+- id: 39883
+  date: '2013-11-15'
+  time: '20:30'
+  band_id: 438
+  band_name: Ксения Федулова
+  band_token: ksenia-fedulova
   club_id: 723
   club_name: Стражек
   club_token: strazhek
@@ -296,46 +358,6 @@
   club_name: Стражек
   club_token: strazhek
   price: бесплатный
-- id: 39880
-  date: '2013-11-28'
-  time: '20:30'
-  band_id: 18
-  band_name: MISHOURIS Blues
-  band_token: mishouris
-  club_id: 723
-  club_name: Стражек
-  club_token: strazhek
-  price: бесплатный
-- id: 39881
-  date: '2013-11-14'
-  time: '20:30'
-  band_id: 58
-  band_name: Юрий Каверкин и Nothing Personal
-  band_token: kaverkin
-  club_id: 723
-  club_name: Стражек
-  club_token: strazhek
-  price: бесплатный
-- id: 39882
-  date: '2013-11-29'
-  time: '20:30'
-  band_id: 58
-  band_name: Юрий Каверкин и Nothing Personal
-  band_token: kaverkin
-  club_id: 723
-  club_name: Стражек
-  club_token: strazhek
-  price: бесплатный
-- id: 39883
-  date: '2013-11-15'
-  time: '20:30'
-  band_id: 438
-  band_name: Ксения Федулова
-  band_token: ksenia-fedulova
-  club_id: 723
-  club_name: Стражек
-  club_token: strazhek
-  price: бесплатный
 - id: 39884
   date: '2013-11-22'
   time: '20:30'
@@ -354,15 +376,26 @@
   club_name: Стражек
   club_token: strazhek
   price: бесплатный
-- id: 40189
-  date: '2013-12-14'
+- id: 39880
+  date: '2013-11-28'
   time: '20:30'
-  band_id: 507
-  band_name: Jimmy Woodser Blues Band
-  band_token: jwbb
+  band_id: 18
+  band_name: MISHOURIS Blues
+  band_token: mishouris
   club_id: 723
   club_name: Стражек
   club_token: strazhek
+  price: бесплатный
+- id: 39882
+  date: '2013-11-29'
+  time: '20:30'
+  band_id: 58
+  band_name: Юрий Каверкин и Nothing Personal
+  band_token: kaverkin
+  club_id: 723
+  club_name: Стражек
+  club_token: strazhek
+  price: бесплатный
 - id: 40529
   date: '2013-12-05'
   time: '20:30'
@@ -413,6 +446,15 @@
   club_name: Стражек
   club_token: strazhek
   price: бесплатный
+- id: 40189
+  date: '2013-12-14'
+  time: '20:30'
+  band_id: 507
+  band_name: Jimmy Woodser Blues Band
+  band_token: jwbb
+  club_id: 723
+  club_name: Стражек
+  club_token: strazhek
 - id: 40534
   date: '2013-12-19'
   time: '20:30'

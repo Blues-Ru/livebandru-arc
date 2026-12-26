@@ -1,3 +1,56 @@
+- id: 11683
+  date: '2010-02-12'
+  time: '21:00'
+  band_id: 69
+  band_name: Drunken Sailors Band
+  band_token: drunken-sailors-band
+  club_id: 204
+  club_name: Doolin House
+  club_token: doolin-house
+  club_name_raw: Дулин Хаус (Арбат, 20)
+  city_id: 1
+  price: 200 руб.
+- id: 11786
+  date: '2010-03-05'
+  time: '21:00'
+  band_id: 69
+  band_name: Drunken Sailors Band
+  band_token: drunken-sailors-band
+  club_id: 204
+  club_name: Doolin House
+  club_token: doolin-house
+  club_name_raw: Дулин Хаус (Арбат, 20)
+  city_id: 1
+  price: 200 руб.
+- id: 11936
+  date: '2010-04-09'
+  time: '21:00'
+  band_id: 69
+  band_name: Drunken Sailors Band
+  band_token: drunken-sailors-band
+  club_id: 204
+  club_name: Doolin House
+  club_token: doolin-house
+  club_name_raw: Doolin House (Арбат, 20)
+  city_id: 1
+  price: 300 руб.
+- id: 12285
+  date: '2010-07-09'
+  time: '20:00'
+  band_id: 97
+  band_name: Alex Soloviev
+  band_token: alex-soloviev
+  club_id: 204
+  club_name: Doolin House
+  club_token: doolin-house
+  price: 250 руб.
+- id: 13629
+  date: '2010-11-12'
+  time: '20:00'
+  band_name: Jasper Lee
+  club_id: 204
+  club_name: Doolin House
+  club_token: doolin-house
 - id: 13687
   date: '2010-11-20'
   time: '19:30'
@@ -16,20 +69,3 @@
   club_id: 204
   club_name: Doolin House
   club_token: doolin-house
-- id: 13629
-  date: '2010-11-12'
-  time: '20:00'
-  band_name: Jasper Lee
-  club_id: 204
-  club_name: Doolin House
-  club_token: doolin-house
-- id: 12285
-  date: '2010-07-09'
-  time: '20:00'
-  band_id: 97
-  band_name: Alex Soloviev
-  band_token: alex-soloviev
-  club_id: 204
-  club_name: Doolin House
-  club_token: doolin-house
-  price: 250 руб.

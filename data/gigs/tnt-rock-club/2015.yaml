@@ -1,0 +1,145 @@
+- id: 48498
+  date: '2015-01-07'
+  time: '21:00'
+  band_id: 390
+  band_name: Cross B Band
+  band_token: cross-b-band
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  club_name_raw: tnt rock club
+  city_id: 17
+- id: 48975
+  date: '2015-01-30'
+  time: '22:00'
+  band_id: 400
+  band_name: The Road Dogs
+  band_token: road-dogs
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  city_id: 17
+- id: 49084
+  date: '2015-02-04'
+  time: '21:00'
+  band_id: 390
+  band_name: Cross B Band
+  band_token: cross-b-band
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  club_name_raw: TNT rock club
+  city_id: 17
+  price: бесплатный
+- id: 49715
+  date: '2015-02-11'
+  time: '21:00'
+  band_id: 400
+  band_name: The Road Dogs
+  band_token: road-dogs
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  city_id: 17
+  price: бесплатный
+- id: 49731
+  date: '2015-03-04'
+  time: '21:00'
+  band_id: 390
+  band_name: Cross B Band
+  band_token: cross-b-band
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  club_name_raw: Tnt rock club
+  city_id: 17
+  price: бесплатный
+- id: 50471
+  date: '2015-04-08'
+  time: '21:00'
+  band_id: 390
+  band_name: Cross B Band
+  band_token: cross-b-band
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  club_name_raw: Tnt rock club
+  city_id: 17
+  price: бесплатный
+- id: 51471
+  date: '2015-05-13'
+  time: '21:00'
+  band_id: 708
+  band_name: The Blues Case
+  band_token: blues-case
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  city_id: 17
+  price: бесплатный
+- id: 53276
+  date: '2015-08-18'
+  time: '20:00'
+  band_id: 400
+  band_name: The Road Dogs
+  band_token: road-dogs
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  city_id: 17
+  price: бесплатный
+- id: 53277
+  date: '2015-08-29'
+  time: '22:00'
+  band_id: 400
+  band_name: The Road Dogs
+  band_token: road-dogs
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  city_id: 17
+- id: 53718
+  date: '2015-09-16'
+  time: '21:00'
+  band_id: 390
+  band_name: Cross B Band
+  band_token: cross-b-band
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  club_name_raw: TNT rock club
+  city_id: 17
+  price: бесплатный
+- id: 53637
+  date: '2015-09-23'
+  time: '21:00'
+  band_id: 400
+  band_name: The Road Dogs
+  band_token: road-dogs
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  city_id: 17
+  price: бесплатный
+- id: 55631
+  date: '2015-12-19'
+  time: '22:00'
+  band_name: The Road Dogs, специальный гость Илья Малиновский
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  city_id: 17
+  extra_bands:
+  - id: 400
+    name: The Road Dogs
+    token: road-dogs
+- id: 55629
+  date: '2015-12-30'
+  time: '22:00'
+  band_id: 400
+  band_name: The Road Dogs
+  band_token: road-dogs
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  city_id: 17

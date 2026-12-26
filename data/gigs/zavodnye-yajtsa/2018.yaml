@@ -1,0 +1,70 @@
+- id: 70285
+  date: '2018-01-13'
+  time: '20:00'
+  band_name: Любовь и Рок-н-Ролл. Каверы в диапазоне от Jealous Guy до Lambada, от
+    Return to Sender до Bessa Me Mucho и "Элен и ребят". Песни на английском, русском,
+    французском, португальском, испанском языках. Ретро, рок-н-ролл, поп.
+  club_id: 1112
+  club_name: Заводные яйца
+  club_token: zavodnye-yajtsa
+  city_id: 2
+  price: Б/п
+- id: 70286
+  date: '2018-01-20'
+  time: '20:00'
+  band_name: '"Любовь и Рок-н-Ролл". Каверы в диапазоне от Jealous Guy до Lambada,
+    от Return to Sender до Bessa Me Mucho и "Элен и ребят". Песни на английском, русском,
+    французском, португальском, испанском языках. Ретро, рок-н-ролл, поп.'
+  club_id: 1112
+  club_name: Заводные яйца
+  club_token: zavodnye-yajtsa
+  city_id: 2
+  price: Б/п
+  extra_bands:
+  - id: 756
+    name: '"Любовь и Рок-н-Ролл"'
+    token: lovernr
+- id: 71611
+  date: '2018-04-07'
+  time: '20:00'
+  band_id: 756
+  band_name: '"Любовь и Рок-н-Ролл"'
+  band_token: lovernr
+  club_id: 1112
+  club_name: Заводные яйца
+  club_token: zavodnye-yajtsa
+  city_id: 2
+  price: Вход бесплатный
+- id: 71612
+  date: '2018-04-20'
+  time: '20:00'
+  band_id: 756
+  band_name: '"Любовь и Рок-н-Ролл"'
+  band_token: lovernr
+  club_id: 1112
+  club_name: Заводные яйца
+  club_token: zavodnye-yajtsa
+  city_id: 2
+  price: Б/п
+- id: 72551
+  date: '2018-05-04'
+  time: '20:00'
+  band_id: 756
+  band_name: '"Любовь и Рок-н-Ролл"'
+  band_token: lovernr
+  club_id: 1112
+  club_name: Заводные яйца
+  club_token: zavodnye-yajtsa
+  city_id: 2
+  price: б/п
+- id: 72552
+  date: '2018-05-18'
+  time: '20:00'
+  band_id: 756
+  band_name: '"Любовь и Рок-н-Ролл"'
+  band_token: lovernr
+  club_id: 1112
+  club_name: Заводные яйца
+  club_token: zavodnye-yajtsa
+  city_id: 2
+  price: б/п

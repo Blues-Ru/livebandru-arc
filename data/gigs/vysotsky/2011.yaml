@@ -1,21 +1,15 @@
+- id: 18860
+  date: '2011-05-06'
+  time: '21:00'
+  band_name: Saloon Jazz Band
+  club_id: 452
+  club_name: Высоцкий
+  club_token: vysotsky
+  city_id: 1
 - id: 18892
   date: '2011-05-15'
   time: '19:00'
   band_name: Diferentes
-  club_id: 452
-  club_name: Высоцкий
-  club_token: vysotsky
-- id: 19337
-  date: '2011-05-21'
-  time: '21:00'
-  band_name: Cavertive
-  club_id: 452
-  club_name: Высоцкий
-  club_token: vysotsky
-- id: 19540
-  date: '2011-05-28'
-  time: '21:00'
-  band_name: The Champions
   club_id: 452
   club_name: Высоцкий
   club_token: vysotsky
@@ -26,10 +20,24 @@
   club_id: 452
   club_name: Высоцкий
   club_token: vysotsky
+- id: 19337
+  date: '2011-05-21'
+  time: '21:00'
+  band_name: Cavertive
+  club_id: 452
+  club_name: Высоцкий
+  club_token: vysotsky
 - id: 19526
   date: '2011-05-27'
   time: '21:00'
   band_name: Джазовое трио "Crescendo"
+  club_id: 452
+  club_name: Высоцкий
+  club_token: vysotsky
+- id: 19540
+  date: '2011-05-28'
+  time: '21:00'
+  band_name: The Champions
   club_id: 452
   club_name: Высоцкий
   club_token: vysotsky

@@ -21,13 +21,6 @@
   club_id: 112
   club_name: Bourbon Street
   club_token: bourbon-street
-- id: 77102
-  date: '2019-02-23'
-  time: '23:30'
-  band_name: The Beat Bombers
-  club_id: 112
-  club_name: Bourbon Street
-  club_token: bourbon-street
 - id: 77099
   date: '2019-02-09'
   time: '23:30'
@@ -57,6 +50,13 @@
   club_id: 112
   club_name: Bourbon Street
   club_token: bourbon-street
+- id: 77102
+  date: '2019-02-23'
+  time: '23:30'
+  band_name: The Beat Bombers
+  club_id: 112
+  club_name: Bourbon Street
+  club_token: bourbon-street
 - id: 77964
   date: '2019-03-23'
   time: '23:30'
@@ -67,3 +67,14 @@
   club_name: Bourbon Street
   club_token: bourbon-street
   price: бесплатный
+- id: 82586
+  date: '2019-12-27'
+  time: '23:30'
+  band_id: 744
+  band_name: Moscow Beatballs
+  band_token: moscow-beatballs
+  club_id: 112
+  club_name: Bourbon Street
+  club_token: bourbon-street
+  club_name_raw: Bar Bourbon Street
+  city_id: 1

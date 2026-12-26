@@ -1,14 +1,22 @@
-- id: 15860
-  date: '2011-02-26'
+- id: 15528
+  date: '2011-02-12'
   time: '20:00'
-  band_name: Трипинадва
+  band_name: Juniper
   club_id: 394
   club_name: Стереобар
   club_token: stereobar
+  city_id: 2
 - id: 15821
   date: '2011-02-25'
   time: '20:00'
   band_name: Ольга Бравина
+  club_id: 394
+  club_name: Стереобар
+  club_token: stereobar
+- id: 15860
+  date: '2011-02-26'
+  time: '20:00'
+  band_name: Трипинадва
   club_id: 394
   club_name: Стереобар
   club_token: stereobar
@@ -26,13 +34,6 @@
   club_id: 394
   club_name: Стереобар
   club_token: stereobar
-- id: 16987
-  date: '2011-03-26'
-  time: '20:00'
-  band_name: Don't Panic
-  club_id: 394
-  club_name: Стереобар
-  club_token: stereobar
 - id: 16970
   date: '2011-03-25'
   time: '20:00'
@@ -40,10 +41,10 @@
   club_id: 394
   club_name: Стереобар
   club_token: stereobar
-- id: 18048
-  date: '2011-04-23'
+- id: 16987
+  date: '2011-03-26'
   time: '20:00'
-  band_name: Effect Doplera
+  band_name: Don't Panic
   club_id: 394
   club_name: Стереобар
   club_token: stereobar
@@ -51,6 +52,13 @@
   date: '2011-04-22'
   time: '20:00'
   band_name: Juniper
+  club_id: 394
+  club_name: Стереобар
+  club_token: stereobar
+- id: 18048
+  date: '2011-04-23'
+  time: '20:00'
+  band_name: Effect Doplera
   club_id: 394
   club_name: Стереобар
   club_token: stereobar

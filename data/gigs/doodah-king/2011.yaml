@@ -1,3 +1,44 @@
+- id: 16696
+  date: '2011-04-22'
+  time: '21:00'
+  band_name: Пять Пенсов (Россия, Белгород), Cross B Band, Maddy Daddy Band
+  club_id: 491
+  club_name: Doodah King
+  club_token: doodah-king
+  city_id: 17
+  extra_bands:
+  - id: 393
+    name: Maddy Daddy Band
+    token: maddy-daddy
+  - id: 390
+    name: Cross B Band
+    token: cross-b-band
+- id: 18553
+  date: '2011-05-18'
+  time: '22:00'
+  band_id: 390
+  band_name: Cross B Band
+  band_token: cross-b-band
+  club_id: 491
+  club_name: Doodah King
+  club_token: doodah-king
+  city_id: 17
+- id: 20973
+  date: '2011-08-11'
+  time: '20:00'
+  band_name: Cross B Band, Maddy Daddy Band
+  club_id: 491
+  club_name: Doodah King
+  club_token: doodah-king
+  club_name_raw: Рок Бар Doodah King
+  city_id: 17
+  extra_bands:
+  - id: 393
+    name: Maddy Daddy Band
+    token: maddy-daddy
+  - id: 390
+    name: Cross B Band
+    token: cross-b-band
 - id: 21668
   date: '2011-09-15'
   time: '21:00'
@@ -30,6 +71,15 @@
   - id: 390
     name: Cross B Band
     token: cross-b-band
+- id: 23457
+  date: '2011-10-22'
+  time: '20:00'
+  band_id: 400
+  band_name: The Road Dogs
+  band_token: road-dogs
+  club_id: 491
+  club_name: Doodah King
+  club_token: doodah-king
 - id: 22515
   date: '2011-11-23'
   time: '21:00'
@@ -44,15 +94,6 @@
   - id: 394
     name: Long Way
     token: long-way
-- id: 23457
-  date: '2011-10-22'
-  time: '20:00'
-  band_id: 400
-  band_name: The Road Dogs
-  band_token: road-dogs
-  club_id: 491
-  club_name: Doodah King
-  club_token: doodah-king
 - id: 23465
   date: '2011-12-22'
   time: '20:00'

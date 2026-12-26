@@ -1,0 +1,122 @@
+- id: 29602
+  date: '2012-08-29'
+  time: '20:00'
+  band_id: 19
+  band_name: Dr. Nick
+  band_token: dr-nick
+  club_id: 1080
+  club_name: СейЧас
+  club_token: sejchas
+  club_name_raw: Сейчас
+  city_id: 1
+  price: бесплатный
+- id: 29612
+  date: '2012-09-12'
+  time: '20:00'
+  band_id: 19
+  band_name: Dr. Nick
+  band_token: dr-nick
+  club_id: 1080
+  club_name: СейЧас
+  club_token: sejchas
+  club_name_raw: Сейчас
+  city_id: 1
+  price: бесплатный
+- id: 29613
+  date: '2012-09-19'
+  time: '20:00'
+  band_id: 19
+  band_name: Dr. Nick
+  band_token: dr-nick
+  club_id: 1080
+  club_name: СейЧас
+  club_token: sejchas
+  club_name_raw: Сейчас
+  city_id: 1
+  price: бесплатный
+- id: 30639
+  date: '2012-10-16'
+  time: '20:00'
+  band_name: Dr. Nick, джем
+  club_id: 1080
+  club_name: СейЧас
+  club_token: sejchas
+  city_id: 1
+  extra_bands:
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
+- id: 30637
+  date: '2012-10-24'
+  time: '21:00'
+  band_name: Dr. Nick, винилка Led Zeppelin
+  club_id: 1080
+  club_name: СейЧас
+  club_token: sejchas
+  city_id: 1
+  price: бесплатный
+  extra_bands:
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
+- id: 30638
+  date: '2012-10-31'
+  time: '21:00'
+  band_name: Dr. Nick, винилка Pink Floyd
+  club_id: 1080
+  club_name: СейЧас
+  club_token: sejchas
+  city_id: 1
+  price: бесплатный
+  extra_bands:
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
+- id: 30674
+  date: '2012-11-06'
+  time: '20:00'
+  band_name: Dr. Nick, винилка Pink Floyd part 2
+  club_id: 1080
+  club_name: СейЧас
+  club_token: sejchas
+  city_id: 1
+  extra_bands:
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
+- id: 30675
+  date: '2012-11-13'
+  time: '20:00'
+  band_name: Dr. Nick, винилка Rolling Stones
+  club_id: 1080
+  club_name: СейЧас
+  club_token: sejchas
+  city_id: 1
+  extra_bands:
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
+- id: 30676
+  date: '2012-11-20'
+  time: '20:00'
+  band_name: Dr. Nick, винилка Rolling Stones 2
+  club_id: 1080
+  club_name: СейЧас
+  club_token: sejchas
+  city_id: 1
+  extra_bands:
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
+- id: 31730
+  date: '2012-12-04'
+  time: '20:00'
+  band_name: Dr. Nick, винилка
+  club_id: 1080
+  club_name: СейЧас
+  club_token: sejchas
+  city_id: 1
+  extra_bands:
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick

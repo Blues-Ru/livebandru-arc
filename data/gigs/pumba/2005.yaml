@@ -1,3 +1,21 @@
+- id: 4084
+  date: '2005-01-01'
+  band_id: 27
+  band_name: Scolder Blues
+  band_token: scolder-blues
+  club_id: 83
+  club_name: Пумба
+  club_token: pumba
+  city_id: 1
+- id: 4123
+  date: '2005-01-29'
+  band_id: 27
+  band_name: Scolder Blues
+  band_token: scolder-blues
+  club_id: 83
+  club_name: Пумба
+  club_token: pumba
+  city_id: 1
 - id: 4330
   date: '2005-03-06'
   band_id: 1
@@ -6,6 +24,33 @@
   club_id: 83
   club_name: Пумба
   club_token: pumba
+- id: 4307
+  date: '2005-03-12'
+  band_id: 27
+  band_name: Scolder Blues
+  band_token: scolder-blues
+  club_id: 83
+  club_name: Пумба
+  club_token: pumba
+  city_id: 1
+- id: 4580
+  date: '2005-05-01'
+  band_id: 27
+  band_name: Scolder Blues
+  band_token: scolder-blues
+  club_id: 83
+  club_name: Пумба
+  club_token: pumba
+  city_id: 1
+- id: 4751
+  date: '2005-06-11'
+  band_id: 27
+  band_name: Scolder Blues
+  band_token: scolder-blues
+  club_id: 83
+  club_name: Пумба
+  club_token: pumba
+  city_id: 1
 - id: 4822
   date: '2005-07-01'
   band_name: HOTROD BAND
@@ -20,18 +65,15 @@
   club_id: 83
   club_name: Пумба
   club_token: pumba
-- id: 4865
-  date: '2005-07-29'
-  band_id: 27
-  band_name: Scolder Blues
-  band_token: scolder-blues
-  club_id: 83
-  club_name: Пумба
-  club_token: pumba
-  price: бесплатный
 - id: 4867
   date: '2005-07-01'
   band_name: HOTROD BAND
+  club_id: 83
+  club_name: Пумба
+  club_token: pumba
+- id: 4883
+  date: '2005-07-01'
+  band_name: HOT ROD BAND
   club_id: 83
   club_name: Пумба
   club_token: pumba
@@ -43,12 +85,15 @@
   club_id: 83
   club_name: Пумба
   club_token: pumba
-- id: 4883
-  date: '2005-07-01'
-  band_name: HOT ROD BAND
+- id: 4865
+  date: '2005-07-29'
+  band_id: 27
+  band_name: Scolder Blues
+  band_token: scolder-blues
   club_id: 83
   club_name: Пумба
   club_token: pumba
+  price: бесплатный
 - id: 4916
   date: '2005-08-12'
   band_name: HOTROD BAND

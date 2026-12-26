@@ -1,3 +1,29 @@
+- id: 15356
+  date: '2011-02-08'
+  time: '18:00'
+  band_name: Второе Утро, Доноры Мозга, Коктейль-М, Nefuckt, Шамбала, Калашников,
+    Jahggi
+  club_id: 393
+  club_name: Plan B
+  club_token: plan-b
+  city_id: 1
+- id: 15371
+  date: '2011-02-09'
+  time: '18:00'
+  band_name: Bestseller, Indigo Flow, Побочный Эffект, LINN, Jericho Pipes, ПОлюбоМУ,
+    Середина
+  club_id: 393
+  club_name: Plan B
+  club_token: plan-b
+  city_id: 1
+- id: 15638
+  date: '2011-02-20'
+  time: '21:00'
+  band_name: Grave Diggers (Германия)
+  club_id: 393
+  club_name: Plan B
+  club_token: plan-b
+  city_id: 1
 - id: 15668
   date: '2011-02-23'
   time: '18:00'
@@ -12,12 +38,14 @@
   club_id: 393
   club_name: Plan B
   club_token: plan-b
-- id: 16121
-  date: '2011-03-07'
-  band_name: Оксана Почепа
+- id: 15753
+  date: '2011-03-01'
+  time: '16:30'
+  band_name: Death Therapy, H.O.N.R.O., Regeneration of mind, Trusheba
   club_id: 393
   club_name: Plan B
   club_token: plan-b
+  city_id: 1
 - id: 16047
   date: '2011-03-03'
   time: '19:00'
@@ -37,6 +65,12 @@
   time: '17:00'
   band_name: Grave Oarce, Backside Surfer, Inao, Give You My All, Sweet Sins Paradise,
     Far From Here, The Rose Will Decay
+  club_id: 393
+  club_name: Plan B
+  club_token: plan-b
+- id: 16121
+  date: '2011-03-07'
+  band_name: Оксана Почепа
   club_id: 393
   club_name: Plan B
   club_token: plan-b

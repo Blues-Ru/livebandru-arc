@@ -1,13 +1,3 @@
-- id: 56934
-  date: '2016-02-28'
-  time: '20:00'
-  band_id: 540
-  band_name: Неправильные Пчелы
-  band_token: wrong-bees
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  price: 300 руб.
 - id: 56078
   date: '2016-01-02'
   time: '19:00'
@@ -167,6 +157,24 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 56097
+  date: '2016-01-09'
+  time: '20:00'
+  band_name: Los Gringos
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 56098
+  date: '2016-01-09'
+  time: '21:00'
+  band_name: Леван Ломидзе & Blues Cousins / Н. Липницкая
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
 - id: 56099
   date: '2016-01-09'
   time: '23:30'
@@ -187,6 +195,13 @@
   - id: 99
     name: Полина Касьянова и Django Band
     token: django-band
+- id: 56101
+  date: '2016-01-10'
+  time: '21:00'
+  band_name: Big City Jazz Show
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 56102
   date: '2016-01-11'
   time: '21:00'
@@ -233,6 +248,13 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 56108
+  date: '2016-01-15'
+  time: '19:00'
+  band_name: Solo Mates
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 56109
   date: '2016-01-15'
   time: '20:00'
@@ -253,38 +275,6 @@
   date: '2016-01-15'
   time: '23:30'
   band_name: Rock'n'Lora
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 56097
-  date: '2016-01-09'
-  time: '20:00'
-  band_name: Los Gringos
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 56098
-  date: '2016-01-09'
-  time: '21:00'
-  band_name: Леван Ломидзе & Blues Cousins / Н. Липницкая
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 1
-    name: Blues Cousins
-    token: blues-cousins
-- id: 56101
-  date: '2016-01-10'
-  time: '21:00'
-  band_name: Big City Jazz Show
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 56108
-  date: '2016-01-15'
-  time: '19:00'
-  band_name: Solo Mates
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -379,6 +369,45 @@
   date: '2016-01-21'
   time: '20:00'
   band_name: Jazz Battle
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 56217
+  date: '2016-01-21'
+  time: '21:00'
+  band_name: Дмитрий Хмелев
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 56218
+  date: '2016-01-22'
+  time: '19:00'
+  band_name: SanSalvador
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 56219
+  date: '2016-01-22'
+  time: '20:00'
+  band_name: Stone Shades
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 56220
+  date: '2016-01-22'
+  time: '21:00'
+  band_id: 318
+  band_name: Дмитрий Малолетов
+  band_token: maloletov
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 56221
+  date: '2016-01-22'
+  time: '23:30'
+  band_id: 18
+  band_name: MISHOURIS Blues
+  band_token: mishouris
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -543,45 +572,6 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 56217
-  date: '2016-01-21'
-  time: '21:00'
-  band_name: Дмитрий Хмелев
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 56218
-  date: '2016-01-22'
-  time: '19:00'
-  band_name: SanSalvador
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 56219
-  date: '2016-01-22'
-  time: '20:00'
-  band_name: Stone Shades
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 56220
-  date: '2016-01-22'
-  time: '21:00'
-  band_id: 318
-  band_name: Дмитрий Малолетов
-  band_token: maloletov
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 56221
-  date: '2016-01-22'
-  time: '23:30'
-  band_id: 18
-  band_name: MISHOURIS Blues
-  band_token: mishouris
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
 - id: 56242
   date: '2016-01-31'
   time: '21:00'
@@ -589,25 +579,6 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 56263
-  date: '2016-02-05'
-  time: '23:30'
-  band_id: 18
-  band_name: MISHOURIS Blues
-  band_token: mishouris
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 56366
-  date: '2016-02-15'
-  time: '21:00'
-  band_id: 19
-  band_name: Dr. Nick
-  band_token: dr-nick
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  price: бесплатный
 - id: 56683
   date: '2016-02-01'
   time: '21:00'
@@ -658,6 +629,15 @@
   band_id: 96
   band_name: Дмитрий Четвергов
   band_token: chetvergov
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 56263
+  date: '2016-02-05'
+  time: '23:30'
+  band_id: 18
+  band_name: MISHOURIS Blues
+  band_token: mishouris
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -851,6 +831,16 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 56366
+  date: '2016-02-15'
+  time: '21:00'
+  band_id: 19
+  band_name: Dr. Nick
+  band_token: dr-nick
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  price: бесплатный
 - id: 56714
   date: '2016-02-16'
   time: '19:00'
@@ -906,16 +896,24 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 56743
-  date: '2016-02-29'
-  time: '21:00'
-  band_id: 19
-  band_name: Dr. Nick
-  band_token: dr-nick
+- id: 56721
+  date: '2016-02-19'
+  time: '23:30'
+  band_name: LosAmigos
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-  price: бесплатный
+- id: 56722
+  date: '2016-02-20'
+  time: '19:00'
+  band_name: Квартет Ивана Фармаковского
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 150
+    name: Трио Ивана Фармаковского
+    token: farmakovsky
 - id: 56723
   date: '2016-02-20'
   time: '20:00'
@@ -981,13 +979,6 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 56731
-  date: '2016-02-24'
-  time: '20:30'
-  band_name: BananaMan show. Специальные гости
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
 - id: 56732
   date: '2016-02-23'
   time: '20:30'
@@ -997,10 +988,26 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 56731
+  date: '2016-02-24'
+  time: '20:30'
+  band_name: BananaMan show. Специальные гости
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 56733
   date: '2016-02-25'
   time: '21:00'
   band_name: Real Bodrit
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 56736
+  date: '2016-02-25'
+  time: '23:30'
+  band_id: 63
+  band_name: Вадим Иващенко и The Boneshakers
+  band_token: ivaschenko
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1019,15 +1026,6 @@
   band_id: 80
   band_name: Lex & Team
   band_token: lex-n-team
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 56736
-  date: '2016-02-25'
-  time: '23:30'
-  band_id: 63
-  band_name: Вадим Иващенко и The Boneshakers
-  band_token: ivaschenko
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1065,151 +1063,30 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 56825
-  date: '2016-03-14'
-  time: '21:00'
-  band_id: 19
-  band_name: Dr. Nick
-  band_token: dr-nick
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  price: бесплатный
-- id: 56826
-  date: '2016-03-21'
-  time: '21:00'
-  band_id: 19
-  band_name: Dr. Nick
-  band_token: dr-nick
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  price: бесплатный
-- id: 56827
-  date: '2016-03-28'
-  time: '21:00'
-  band_id: 19
-  band_name: Dr. Nick
-  band_token: dr-nick
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  price: бесплатный
-- id: 56721
-  date: '2016-02-19'
-  time: '23:30'
-  band_name: LosAmigos
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 56722
-  date: '2016-02-20'
-  time: '19:00'
-  band_name: Квартет Ивана Фармаковского
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 150
-    name: Трио Ивана Фармаковского
-    token: farmakovsky
-- id: 57372
-  date: '2016-03-25'
-  time: '21:00'
-  band_name: Денис Мажуков
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 12
-    name: Денис Мажуков и Off Beat
-    token: offbeat
-- id: 57373
-  date: '2016-03-25'
+- id: 56934
+  date: '2016-02-28'
   time: '20:00'
-  band_id: 109
-  band_name: The Backstage
-  band_token: backstage
+  band_id: 540
+  band_name: Неправильные Пчелы
+  band_token: wrong-bees
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 57346
-  date: '2016-03-29'
+  price: 300 руб.
+- id: 56743
+  date: '2016-02-29'
+  time: '21:00'
+  band_id: 19
+  band_name: Dr. Nick
+  band_token: dr-nick
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  price: бесплатный
+- id: 57409
+  date: '2016-03-01'
   time: '19:00'
   band_name: Блюзовый джем
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57347
-  date: '2016-03-22'
-  time: '19:00'
-  band_name: Блюзовый джем
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57348
-  date: '2016-03-15'
-  time: '19:00'
-  band_name: Блюзовый джем
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57349
-  date: '2016-04-28'
-  time: '21:00'
-  band_id: 118
-  band_name: Константин Никольский
-  band_token: nikolsky
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57350
-  date: '2016-04-17'
-  time: '21:00'
-  band_name: Группа Стаса Намина "Цветы"
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57351
-  date: '2016-03-31'
-  time: '21:00'
-  band_name: Дмитрий Хмелев
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57352
-  date: '2016-03-30'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57353
-  date: '2016-03-23'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57354
-  date: '2016-03-16'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57355
-  date: '2016-03-09'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1222,36 +1099,8 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 57357
-  date: '2016-03-30'
-  time: '20:30'
-  band_name: BananaMan show
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57358
-  date: '2016-03-23'
-  time: '20:30'
-  band_name: BananaMan show
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57359
-  date: '2016-03-16'
-  time: '20:30'
-  band_name: BananaMan show
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
 - id: 57360
   date: '2016-03-02'
-  time: '20:30'
-  band_name: BananaMan show
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57361
-  date: '2016-03-09'
   time: '20:30'
   band_name: BananaMan show
   club_id: 74
@@ -1264,6 +1113,134 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 57412
+  date: '2016-03-03'
+  time: '20:30'
+  band_name: Саша Фрид & Funk Band
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57408
+  date: '2016-03-04'
+  time: '23:30'
+  band_id: 470
+  band_name: Blues Gravity
+  band_token: blues-gravity
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57410
+  date: '2016-03-04'
+  time: '21:00'
+  band_id: 114
+  band_name: Gulishian Trio
+  band_token: hovikgulishian
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57411
+  date: '2016-03-04'
+  time: '20:00'
+  band_name: Time For Heroes
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57404
+  date: '2016-03-05'
+  time: '23:30'
+  band_id: 537
+  band_name: Дмитрий Новокольский
+  band_token: dmitry-novokolsky
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57405
+  date: '2016-03-05'
+  time: '21:00'
+  band_name: Леван Ломидзе & Blues Cousins / Петрович
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+- id: 57406
+  date: '2016-03-05'
+  time: '20:00'
+  band_name: Лариса Брохман
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57407
+  date: '2016-03-05'
+  time: '19:00'
+  band_name: Tonica Rara
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57402
+  date: '2016-03-06'
+  time: '21:00'
+  band_id: 171
+  band_name: Moscow Ragtime Band
+  band_token: mrband
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57403
+  date: '2016-03-06'
+  time: '20:00'
+  band_name: Whyskey Dance
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57400
+  date: '2016-03-07'
+  time: '20:00'
+  band_name: Big City Jazz Show
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57401
+  date: '2016-03-07'
+  time: '20:00'
+  band_id: 96
+  band_name: Дмитрий Четвергов
+  band_token: chetvergov
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57398
+  date: '2016-03-08'
+  time: '21:00'
+  band_name: Mishouris orchestra
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57399
+  date: '2016-03-08'
+  time: '20:00'
+  band_name: Stone Shades / Rolling Stones covers
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57355
+  date: '2016-03-09'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57361
+  date: '2016-03-09'
+  time: '20:30'
+  band_name: BananaMan show
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 57363
   date: '2016-03-10'
   time: '20:00'
@@ -1271,188 +1248,38 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 57364
-  date: '2016-03-17'
-  time: '20:00'
-  band_name: Just Jazz moment
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57365
-  date: '2016-03-24'
-  time: '20:00'
-  band_name: Just Jazz moment
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57366
-  date: '2016-03-27'
-  time: '21:00'
-  band_id: 101
-  band_name: RawCats'88
-  band_token: raw-cats-88
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57367
-  date: '2016-03-27'
-  time: '20:00'
-  band_id: 125
-  band_name: Jazz Sisters
-  band_token: jazz-sisters
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57368
-  date: '2016-03-26'
+- id: 57393
+  date: '2016-03-11'
   time: '23:30'
-  band_id: 63
-  band_name: Вадим Иващенко и The Boneshakers
-  band_token: ivaschenko
+  band_name: LosAmigos
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 57369
-  date: '2016-03-26'
+- id: 57394
+  date: '2016-03-11'
   time: '21:00'
-  band_name: Леван Ломидзе и Blues Cousins
+  band_name: Квартет Олега Бутмана с программой "Джазовые портреты Стиви Вандера"
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-  extra_bands:
-  - id: 1
-    name: Blues Cousins
-    token: blues-cousins
-- id: 57370
-  date: '2016-03-26'
+- id: 57395
+  date: '2016-03-11'
   time: '20:00'
-  band_name: Руслан Силин
+  band_name: Rockit Moscow Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 57371
-  date: '2016-03-25'
-  time: '23:30'
-  band_name: Layna Shery
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57374
-  date: '2016-03-25'
+- id: 57396
+  date: '2016-03-11'
   time: '19:00'
-  band_name: AnAnswer
+  band_name: Juan Horlendis Banos & Cuba
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 57375
-  date: '2016-03-24'
-  time: '21:00'
-  band_name: Джанго
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57376
-  date: '2016-03-20'
-  time: '21:00'
-  band_id: 96
-  band_name: Дмитрий Четвергов
-  band_token: chetvergov
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57377
-  date: '2016-03-20'
-  time: '20:00'
-  band_name: Simple Riff
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57378
-  date: '2016-03-19'
-  time: '23:30'
-  band_name: Rock'n'Lora
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57379
-  date: '2016-03-19'
-  time: '21:00'
-  band_name: Леван Ломидзе & Blues Cousins, Chuck Register (вокал, США)
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 1
-    name: Blues Cousins
-    token: blues-cousins
-- id: 57380
-  date: '2016-03-19'
-  time: '20:00'
-  band_name: Квартет Ивана Юнаш
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57381
-  date: '2016-03-19'
+- id: 57397
+  date: '2016-03-11'
   time: '19:00'
-  band_id: 713
-  band_name: Сто Ватт
-  band_token: 100-watt
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57382
-  date: '2016-03-18'
-  time: '23:30'
-  band_id: 682
-  band_name: Cross-Eyed Cats
-  band_token: crosseyed-cats
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57383
-  date: '2016-03-18'
-  time: '21:00'
-  band_id: 7
-  band_name: Crossroadz
-  band_token: crossroadz
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57384
-  date: '2016-03-18'
-  time: '20:00'
-  band_name: Jolly Fish
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57385
-  date: '2016-03-18'
-  time: '19:00'
-  band_name: Трио Владимира Нестеренко
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57386
-  date: '2016-03-17'
-  time: '21:00'
-  band_id: 89
-  band_name: Кукуруза
-  band_token: kukuruza
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57387
-  date: '2016-03-13'
-  time: '19:00'
-  band_name: Команда11
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57388
-  date: '2016-03-13'
-  time: '20:00'
-  band_name: R-Band
+  band_name: Diamond Hand
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1492,100 +1319,112 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 57393
-  date: '2016-03-11'
-  time: '23:30'
-  band_name: LosAmigos
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57394
-  date: '2016-03-11'
-  time: '21:00'
-  band_name: Квартет Олега Бутмана с программой "Джазовые портреты Стиви Вандера"
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57395
-  date: '2016-03-11'
-  time: '20:00'
-  band_name: Rockit Moscow Band
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57396
-  date: '2016-03-11'
+- id: 57387
+  date: '2016-03-13'
   time: '19:00'
-  band_name: Juan Horlendis Banos & Cuba
+  band_name: Команда11
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 57397
-  date: '2016-03-11'
+- id: 57388
+  date: '2016-03-13'
+  time: '20:00'
+  band_name: R-Band
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 56825
+  date: '2016-03-14'
+  time: '21:00'
+  band_id: 19
+  band_name: Dr. Nick
+  band_token: dr-nick
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  price: бесплатный
+- id: 57348
+  date: '2016-03-15'
   time: '19:00'
-  band_name: Diamond Hand
+  band_name: Блюзовый джем
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 57398
-  date: '2016-03-08'
+- id: 57354
+  date: '2016-03-16'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57359
+  date: '2016-03-16'
+  time: '20:30'
+  band_name: BananaMan show
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57364
+  date: '2016-03-17'
+  time: '20:00'
+  band_name: Just Jazz moment
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57386
+  date: '2016-03-17'
   time: '21:00'
-  band_name: Mishouris orchestra
+  band_id: 89
+  band_name: Кукуруза
+  band_token: kukuruza
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 57399
-  date: '2016-03-08'
-  time: '20:00'
-  band_name: Stone Shades / Rolling Stones covers
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57400
-  date: '2016-03-07'
-  time: '20:00'
-  band_name: Big City Jazz Show
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57401
-  date: '2016-03-07'
-  time: '20:00'
-  band_id: 96
-  band_name: Дмитрий Четвергов
-  band_token: chetvergov
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57402
-  date: '2016-03-06'
-  time: '21:00'
-  band_id: 171
-  band_name: Moscow Ragtime Band
-  band_token: mrband
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57403
-  date: '2016-03-06'
-  time: '20:00'
-  band_name: Whyskey Dance
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57404
-  date: '2016-03-05'
+- id: 57382
+  date: '2016-03-18'
   time: '23:30'
-  band_id: 537
-  band_name: Дмитрий Новокольский
-  band_token: dmitry-novokolsky
+  band_id: 682
+  band_name: Cross-Eyed Cats
+  band_token: crosseyed-cats
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 57405
-  date: '2016-03-05'
+- id: 57383
+  date: '2016-03-18'
   time: '21:00'
-  band_name: Леван Ломидзе & Blues Cousins / Петрович
+  band_id: 7
+  band_name: Crossroadz
+  band_token: crossroadz
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57384
+  date: '2016-03-18'
+  time: '20:00'
+  band_name: Jolly Fish
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57385
+  date: '2016-03-18'
+  time: '19:00'
+  band_name: Трио Владимира Нестеренко
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57378
+  date: '2016-03-19'
+  time: '23:30'
+  band_name: Rock'n'Lora
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57379
+  date: '2016-03-19'
+  time: '21:00'
+  band_name: Леван Ломидзе & Blues Cousins, Chuck Register (вокал, США)
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1593,56 +1432,273 @@
   - id: 1
     name: Blues Cousins
     token: blues-cousins
-- id: 57406
-  date: '2016-03-05'
+- id: 57380
+  date: '2016-03-19'
   time: '20:00'
-  band_name: Лариса Брохман
+  band_name: Квартет Ивана Юнаш
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 57407
-  date: '2016-03-05'
+- id: 57381
+  date: '2016-03-19'
   time: '19:00'
-  band_name: Tonica Rara
+  band_id: 713
+  band_name: Сто Ватт
+  band_token: 100-watt
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 57408
-  date: '2016-03-04'
-  time: '23:30'
-  band_id: 470
-  band_name: Blues Gravity
-  band_token: blues-gravity
+- id: 57376
+  date: '2016-03-20'
+  time: '21:00'
+  band_id: 96
+  band_name: Дмитрий Четвергов
+  band_token: chetvergov
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 57409
-  date: '2016-03-01'
+- id: 57377
+  date: '2016-03-20'
+  time: '20:00'
+  band_name: Simple Riff
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 56826
+  date: '2016-03-21'
+  time: '21:00'
+  band_id: 19
+  band_name: Dr. Nick
+  band_token: dr-nick
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  price: бесплатный
+- id: 57347
+  date: '2016-03-22'
   time: '19:00'
   band_name: Блюзовый джем
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 57410
-  date: '2016-03-04'
-  time: '21:00'
-  band_id: 114
-  band_name: Gulishian Trio
-  band_token: hovikgulishian
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57411
-  date: '2016-03-04'
-  time: '20:00'
-  band_name: Time For Heroes
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 57412
-  date: '2016-03-03'
+- id: 57353
+  date: '2016-03-23'
   time: '20:30'
-  band_name: Саша Фрид & Funk Band
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57358
+  date: '2016-03-23'
+  time: '20:30'
+  band_name: BananaMan show
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57365
+  date: '2016-03-24'
+  time: '20:00'
+  band_name: Just Jazz moment
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57375
+  date: '2016-03-24'
+  time: '21:00'
+  band_name: Джанго
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57371
+  date: '2016-03-25'
+  time: '23:30'
+  band_name: Layna Shery
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57372
+  date: '2016-03-25'
+  time: '21:00'
+  band_name: Денис Мажуков
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 12
+    name: Денис Мажуков и Off Beat
+    token: offbeat
+- id: 57373
+  date: '2016-03-25'
+  time: '20:00'
+  band_id: 109
+  band_name: The Backstage
+  band_token: backstage
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57374
+  date: '2016-03-25'
+  time: '19:00'
+  band_name: AnAnswer
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57368
+  date: '2016-03-26'
+  time: '23:30'
+  band_id: 63
+  band_name: Вадим Иващенко и The Boneshakers
+  band_token: ivaschenko
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57369
+  date: '2016-03-26'
+  time: '21:00'
+  band_name: Леван Ломидзе и Blues Cousins
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+- id: 57370
+  date: '2016-03-26'
+  time: '20:00'
+  band_name: Руслан Силин
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57366
+  date: '2016-03-27'
+  time: '21:00'
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57367
+  date: '2016-03-27'
+  time: '20:00'
+  band_id: 125
+  band_name: Jazz Sisters
+  band_token: jazz-sisters
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 56827
+  date: '2016-03-28'
+  time: '21:00'
+  band_id: 19
+  band_name: Dr. Nick
+  band_token: dr-nick
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  price: бесплатный
+- id: 57346
+  date: '2016-03-29'
+  time: '19:00'
+  band_name: Блюзовый джем
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57352
+  date: '2016-03-30'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57357
+  date: '2016-03-30'
+  time: '20:30'
+  band_name: BananaMan show
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57351
+  date: '2016-03-31'
+  time: '21:00'
+  band_name: Дмитрий Хмелев
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58031
+  date: '2016-04-01'
+  time: '20:00'
+  band_id: 87
+  band_name: Мистер Твистер
+  band_token: mister-twister
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58032
+  date: '2016-04-01'
+  time: '21:00'
+  band_id: 318
+  band_name: Дмитрий Малолетов
+  band_token: maloletov
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58033
+  date: '2016-04-01'
+  time: '23:30'
+  band_id: 91
+  band_name: Dynamic James
+  band_token: dynamic-james
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58034
+  date: '2016-04-02'
+  time: '20:00'
+  band_id: 60
+  band_name: Петрович & Hot Rod Band
+  band_token: petrovich
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58035
+  date: '2016-04-02'
+  time: '21:00'
+  band_name: Л. Ломидзе & Blues Cousins / Н. Арутюнов
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+- id: 58036
+  date: '2016-04-02'
+  time: '23:30'
+  band_name: Борис Булкин
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 35
+    name: Борис Булкин Бэнд
+    token: boris-bulkin
+- id: 58037
+  date: '2016-04-03'
+  time: '15:00'
+  band_name: Отчетный концерт эстрадно-джазового вокала
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58038
+  date: '2016-04-03'
+  time: '20:00'
+  band_name: Big Sity Jazz Show
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1656,6 +1712,90 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+- id: 58039
+  date: '2016-04-05'
+  time: '19:00'
+  band_name: Блюзовый джем
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58043
+  date: '2016-04-06'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58044
+  date: '2016-04-07'
+  time: '21:00'
+  band_name: Михаил Кистанов. Презентация альбома "Over The Ocean"
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 164
+    name: Михаил Кистанов и Blues'n'Roads
+    token: blues-n-roads
+- id: 58045
+  date: '2016-04-08'
+  time: '20:00'
+  band_name: Гия Дзагнидзе & Modern Blues Band
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
+- id: 58046
+  date: '2016-04-08'
+  time: '21:00'
+  band_name: Вадим Иващенко & the Boneshakers
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
+- id: 58047
+  date: '2016-04-09'
+  time: '20:00'
+  band_name: Квартет Ивана Юнаш
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58048
+  date: '2016-04-09'
+  time: '21:00'
+  band_name: Леван Ломидзе & Blues Cousins / Вячеслав Горский
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 332
+    name: Вячеслав Горский
+    token: gorsky
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+- id: 58049
+  date: '2016-04-09'
+  time: '23:30'
+  band_name: ЗаведиЯ Майя Band
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58050
+  date: '2016-04-10'
+  time: '21:00'
+  band_name: The Kikipickles
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 57653
   date: '2016-04-11'
   time: '21:00'
@@ -1666,6 +1806,113 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+- id: 58040
+  date: '2016-04-12'
+  time: '19:00'
+  band_name: Блюзовый джем
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58051
+  date: '2016-04-13'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58054
+  date: '2016-04-14'
+  time: '20:00'
+  band_name: Marshmallows
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58055
+  date: '2016-04-15'
+  time: '19:00'
+  band_name: Orange Mafia
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58056
+  date: '2016-04-15'
+  time: '20:00'
+  band_id: 96
+  band_name: Дмитрий Четвергов
+  band_token: chetvergov
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58057
+  date: '2016-04-15'
+  time: '21:00'
+  band_id: 114
+  band_name: Gulishian Trio
+  band_token: hovikgulishian
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58058
+  date: '2016-04-15'
+  time: '23:30'
+  band_id: 537
+  band_name: Дмитрий Новокольский
+  band_token: dmitry-novokolsky
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58059
+  date: '2016-04-16'
+  time: '19:00'
+  band_id: 697
+  band_name: Heavy Lime
+  band_token: heavy-lime
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58060
+  date: '2016-04-16'
+  time: '20:00'
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58061
+  date: '2016-04-16'
+  time: '21:00'
+  band_name: Леван Ломидзе & Blues Cousins / Chuck Register (вокал)
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+- id: 58062
+  date: '2016-04-16'
+  time: '23:30'
+  band_name: Степан Юрлов и Live In
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57350
+  date: '2016-04-17'
+  time: '21:00'
+  band_name: Группа Стаса Намина "Цветы"
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58063
+  date: '2016-04-17'
+  time: '20:00'
+  band_name: Александра Черноусова & Friends
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 57654
   date: '2016-04-18'
   time: '21:00'
@@ -1676,6 +1923,88 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+- id: 58041
+  date: '2016-04-19'
+  time: '19:00'
+  band_name: Блюзовый джем
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58052
+  date: '2016-04-20'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58064
+  date: '2016-04-21'
+  time: '21:00'
+  band_name: Бенарес Экспресс
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58065
+  date: '2016-04-22'
+  time: '19:00'
+  band_name: Трио Владимира Нестеренко
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58066
+  date: '2016-04-22'
+  time: '21:00'
+  band_name: Денис Мажуков
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 12
+    name: Денис Мажуков и Off Beat
+    token: offbeat
+- id: 58067
+  date: '2016-04-22'
+  time: '23:30'
+  band_name: Layna Shery
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58229
+  date: '2016-04-22'
+  time: '23:00'
+  band_id: 715
+  band_name: Jo' Buddy
+  band_token: jo-buddy
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58068
+  date: '2016-04-23'
+  time: '19:00'
+  band_name: Delta Elephant
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58069
+  date: '2016-04-23'
+  time: '21:00'
+  band_name: Леван Ломидзе & Blues Cousins / Н. Липницкая
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+- id: 58070
+  date: '2016-04-23'
+  time: '23:30'
+  band_name: Клягин-Терешина Band
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 57655
   date: '2016-04-25'
   time: '21:00'
@@ -1686,31 +2015,88 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
-- id: 58628
-  date: '2016-05-13'
+- id: 58042
+  date: '2016-04-26'
   time: '19:00'
-  band_name: Juan Horlendis Banos & Amigos Cubanos
+  band_name: Блюзовый джем
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 58629
-  date: '2016-05-13'
+- id: 58053
+  date: '2016-04-27'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 57349
+  date: '2016-04-28'
+  time: '21:00'
+  band_id: 118
+  band_name: Константин Никольский
+  band_token: nikolsky
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58071
+  date: '2016-04-29'
   time: '20:00'
-  band_name: FolkLine
+  band_id: 46
+  band_name: The Jumping Cats
+  band_token: jumping-cats
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58072
+  date: '2016-04-29'
+  time: '21:00'
+  band_id: 7
+  band_name: Crossroadz
+  band_token: crossroadz
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58073
+  date: '2016-04-29'
+  time: '23:30'
+  band_name: Rock'n'Lora
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58074
+  date: '2016-04-30'
+  time: '19:00'
+  band_name: Андрей Барбашов & OK.Asion
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   extra_bands:
-  - id: 580
-    name: Folkline
-    token: folkline
-- id: 58631
-  date: '2016-05-13'
-  time: '23:30'
-  band_name: Dizzy Riders
+  - id: 604
+    name: OKASION / Андрей Барбашов
+    token: occasion
+- id: 58075
+  date: '2016-04-30'
+  time: '20:00'
+  band_name: Tina Lain & Live In
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 58076
+  date: '2016-04-30'
+  time: '21:00'
+  band_name: Леван Ломидзе & Blues Cousins / Дмитрий Малолетов
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 318
+    name: Дмитрий Малолетов
+    token: maloletov
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
 - id: 58601
   date: '2016-05-01'
   time: '20:00'
@@ -1732,6 +2118,27 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 58604
+  date: '2016-05-02'
+  time: '20:00'
+  band_name: Big City Jazz Show
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58605
+  date: '2016-05-03'
+  time: '19:00'
+  band_name: Блюзовый джем
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58606
+  date: '2016-05-03'
+  time: '20:00'
+  band_name: Passage to Virginia
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 58607
   date: '2016-05-04'
   time: '20:30'
@@ -1745,6 +2152,13 @@
   band_id: 486
   band_name: The Jazz Loft
   band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58609
+  date: '2016-05-05'
+  time: '20:00'
+  band_name: Free Ride jam
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1779,6 +2193,13 @@
   date: '2016-05-06'
   time: '21:00'
   band_name: После 11
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58614
+  date: '2016-05-06'
+  time: '19:00'
+  band_name: Rock'n'Lora
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1832,12 +2253,40 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 58621
+  date: '2016-05-09'
+  time: '20:00'
+  band_name: Bairro do Sol
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58623
+  date: '2016-05-10'
+  time: '19:00'
+  band_name: Блюзовый джем
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58624
+  date: '2016-05-11'
+  time: '20:30'
+  band_name: Rock'n'roll show
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 58625
   date: '2016-05-11'
   time: '20:30'
   band_id: 486
   band_name: The Jazz Loft
   band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58626
+  date: '2016-05-12'
+  time: '20:00'
+  band_name: Smitana Funk arty
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1848,12 +2297,37 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 58628
+  date: '2016-05-13'
+  time: '19:00'
+  band_name: Juan Horlendis Banos & Amigos Cubanos
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58629
+  date: '2016-05-13'
+  time: '20:00'
+  band_name: FolkLine
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 580
+    name: Folkline
+    token: folkline
 - id: 58630
   date: '2016-05-13'
   time: '21:00'
   band_id: 114
   band_name: Gulishian Trio
   band_token: hovikgulishian
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58631
+  date: '2016-05-13'
+  time: '23:30'
+  band_name: Dizzy Riders
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1939,99 +2413,6 @@
   - id: 150
     name: Трио Ивана Фармаковского
     token: farmakovsky
-- id: 58604
-  date: '2016-05-02'
-  time: '20:00'
-  band_name: Big City Jazz Show
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58605
-  date: '2016-05-03'
-  time: '19:00'
-  band_name: Блюзовый джем
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58606
-  date: '2016-05-03'
-  time: '20:00'
-  band_name: Passage to Virginia
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58609
-  date: '2016-05-05'
-  time: '20:00'
-  band_name: Free Ride jam
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58614
-  date: '2016-05-06'
-  time: '19:00'
-  band_name: Rock'n'Lora
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58621
-  date: '2016-05-09'
-  time: '20:00'
-  band_name: Bairro do Sol
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58623
-  date: '2016-05-10'
-  time: '19:00'
-  band_name: Блюзовый джем
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58624
-  date: '2016-05-11'
-  time: '20:30'
-  band_name: Rock'n'roll show
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58626
-  date: '2016-05-12'
-  time: '20:00'
-  band_name: Smitana Funk arty
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58646
-  date: '2016-05-21'
-  time: '19:00'
-  band_name: Неправильные пчелы - Funk Rock Party
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  price: 400 руб.
-  extra_bands:
-  - id: 540
-    name: Неправильные Пчелы
-    token: wrong-bees
-- id: 58653
-  date: '2016-05-25'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58663
-  date: '2016-05-26'
-  time: '20:30'
-  band_id: 112
-  band_name: Калинов мост
-  band_token: kalinov-most
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
 - id: 58643
   date: '2016-05-20'
   time: '20:00'
@@ -2061,6 +2442,18 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 58646
+  date: '2016-05-21'
+  time: '19:00'
+  band_name: Неправильные пчелы - Funk Rock Party
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  price: 400 руб.
+  extra_bands:
+  - id: 540
+    name: Неправильные Пчелы
+    token: wrong-bees
 - id: 58647
   date: '2016-05-21'
   time: '21:00'
@@ -2106,10 +2499,28 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 58653
+  date: '2016-05-25'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 58654
   date: '2016-05-25'
   time: '20:30'
   band_name: R-Band
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 58663
+  date: '2016-05-26'
+  time: '20:30'
+  band_id: 112
+  band_name: Калинов мост
+  band_token: kalinov-most
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2186,441 +2597,19 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 58031
-  date: '2016-04-01'
-  time: '20:00'
-  band_id: 87
-  band_name: Мистер Твистер
-  band_token: mister-twister
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58032
-  date: '2016-04-01'
-  time: '21:00'
-  band_id: 318
-  band_name: Дмитрий Малолетов
-  band_token: maloletov
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58033
-  date: '2016-04-01'
-  time: '23:30'
-  band_id: 91
-  band_name: Dynamic James
-  band_token: dynamic-james
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58034
-  date: '2016-04-02'
-  time: '20:00'
-  band_id: 60
-  band_name: Петрович & Hot Rod Band
-  band_token: petrovich
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58035
-  date: '2016-04-02'
-  time: '21:00'
-  band_name: Л. Ломидзе & Blues Cousins / Н. Арутюнов
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 1
-    name: Blues Cousins
-    token: blues-cousins
-- id: 58036
-  date: '2016-04-02'
-  time: '23:30'
-  band_name: Борис Булкин
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 35
-    name: Борис Булкин Бэнд
-    token: boris-bulkin
-- id: 58037
-  date: '2016-04-03'
-  time: '15:00'
-  band_name: Отчетный концерт эстрадно-джазового вокала
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58038
-  date: '2016-04-03'
-  time: '20:00'
-  band_name: Big Sity Jazz Show
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58039
-  date: '2016-04-05'
-  time: '19:00'
-  band_name: Блюзовый джем
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58040
-  date: '2016-04-12'
-  time: '19:00'
-  band_name: Блюзовый джем
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58041
-  date: '2016-04-19'
-  time: '19:00'
-  band_name: Блюзовый джем
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58042
-  date: '2016-04-26'
-  time: '19:00'
-  band_name: Блюзовый джем
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58043
-  date: '2016-04-06'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58044
-  date: '2016-04-07'
-  time: '21:00'
-  band_name: Михаил Кистанов. Презентация альбома "Over The Ocean"
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 164
-    name: Михаил Кистанов и Blues'n'Roads
-    token: blues-n-roads
-- id: 58045
-  date: '2016-04-08'
-  time: '20:00'
-  band_name: Гия Дзагнидзе & Modern Blues Band
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 15
-    name: Modern Blues Band
-    token: modern-blues-band
-- id: 58046
-  date: '2016-04-08'
-  time: '21:00'
-  band_name: Вадим Иващенко & the Boneshakers
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 63
-    name: Вадим Иващенко и The Boneshakers
-    token: ivaschenko
-- id: 58047
-  date: '2016-04-09'
-  time: '20:00'
-  band_name: Квартет Ивана Юнаш
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58048
-  date: '2016-04-09'
-  time: '21:00'
-  band_name: Леван Ломидзе & Blues Cousins / Вячеслав Горский
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 332
-    name: Вячеслав Горский
-    token: gorsky
-  - id: 1
-    name: Blues Cousins
-    token: blues-cousins
-- id: 58049
-  date: '2016-04-09'
-  time: '23:30'
-  band_name: ЗаведиЯ Майя Band
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58050
-  date: '2016-04-10'
-  time: '21:00'
-  band_name: The Kikipickles
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58051
-  date: '2016-04-13'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58052
-  date: '2016-04-20'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58053
-  date: '2016-04-27'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58054
-  date: '2016-04-14'
-  time: '20:00'
-  band_name: Marshmallows
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58055
-  date: '2016-04-15'
-  time: '19:00'
-  band_name: Orange Mafia
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58056
-  date: '2016-04-15'
-  time: '20:00'
-  band_id: 96
-  band_name: Дмитрий Четвергов
-  band_token: chetvergov
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58057
-  date: '2016-04-15'
-  time: '21:00'
-  band_id: 114
-  band_name: Gulishian Trio
-  band_token: hovikgulishian
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58058
-  date: '2016-04-15'
-  time: '23:30'
-  band_id: 537
-  band_name: Дмитрий Новокольский
-  band_token: dmitry-novokolsky
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58059
-  date: '2016-04-16'
-  time: '19:00'
-  band_id: 697
-  band_name: Heavy Lime
-  band_token: heavy-lime
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58060
-  date: '2016-04-16'
-  time: '20:00'
-  band_id: 101
-  band_name: RawCats'88
-  band_token: raw-cats-88
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58061
-  date: '2016-04-16'
-  time: '21:00'
-  band_name: Леван Ломидзе & Blues Cousins / Chuck Register (вокал)
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 1
-    name: Blues Cousins
-    token: blues-cousins
-- id: 58062
-  date: '2016-04-16'
-  time: '23:30'
-  band_name: Степан Юрлов и Live In
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58063
-  date: '2016-04-17'
-  time: '20:00'
-  band_name: Александра Черноусова & Friends
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58064
-  date: '2016-04-21'
-  time: '21:00'
-  band_name: Бенарес Экспресс
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58065
-  date: '2016-04-22'
-  time: '19:00'
-  band_name: Трио Владимира Нестеренко
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58066
-  date: '2016-04-22'
-  time: '21:00'
-  band_name: Денис Мажуков
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 12
-    name: Денис Мажуков и Off Beat
-    token: offbeat
-- id: 58067
-  date: '2016-04-22'
-  time: '23:30'
-  band_name: Layna Shery
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58068
-  date: '2016-04-23'
-  time: '19:00'
-  band_name: Delta Elephant
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58069
-  date: '2016-04-23'
-  time: '21:00'
-  band_name: Леван Ломидзе & Blues Cousins / Н. Липницкая
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 1
-    name: Blues Cousins
-    token: blues-cousins
-- id: 58070
-  date: '2016-04-23'
-  time: '23:30'
-  band_name: Клягин-Терешина Band
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58071
-  date: '2016-04-29'
-  time: '20:00'
-  band_id: 46
-  band_name: The Jumping Cats
-  band_token: jumping-cats
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58072
-  date: '2016-04-29'
-  time: '21:00'
-  band_id: 7
-  band_name: Crossroadz
-  band_token: crossroadz
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58073
-  date: '2016-04-29'
-  time: '23:30'
-  band_name: Rock'n'Lora
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58074
-  date: '2016-04-30'
-  time: '19:00'
-  band_name: Андрей Барбашов & OK.Asion
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 604
-    name: OKASION / Андрей Барбашов
-    token: occasion
-- id: 58075
-  date: '2016-04-30'
-  time: '20:00'
-  band_name: Tina Lain & Live In
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 58076
-  date: '2016-04-30'
-  time: '21:00'
-  band_name: Леван Ломидзе & Blues Cousins / Дмитрий Малолетов
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 318
-    name: Дмитрий Малолетов
-    token: maloletov
-  - id: 1
-    name: Blues Cousins
-    token: blues-cousins
-- id: 58229
-  date: '2016-04-22'
-  time: '23:00'
-  band_id: 715
-  band_name: Jo' Buddy
-  band_token: jo-buddy
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59324
-  date: '2016-06-29'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59327
-  date: '2016-06-08'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
 - id: 59328
   date: '2016-06-01'
   time: '20:30'
   band_id: 486
   band_name: The Jazz Loft
   band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59329
+  date: '2016-06-01'
+  time: '20:30'
+  band_name: Сашо Гачник "Сварогов", Миро Тодосовски, Омар Набер (Словения)
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2638,6 +2627,47 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 59332
+  date: '2016-06-03'
+  time: '21:00'
+  band_id: 7
+  band_name: Crossroadz
+  band_token: crossroadz
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59333
+  date: '2016-06-03'
+  time: '20:00'
+  band_name: Simple Riff
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59334
+  date: '2016-06-03'
+  time: '23:30'
+  band_name: Rezophonic (Италия)
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59335
+  date: '2016-06-04'
+  time: '19:00'
+  band_name: Ариэль Валерия Ярушина
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59336
+  date: '2016-06-04'
+  time: '20:00'
+  band_name: Гия Дзагнидзе & Modern Blues Band
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 59337
   date: '2016-06-04'
   time: '21:00'
@@ -2688,24 +2718,12 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 59343
-  date: '2016-06-28'
-  time: '19:00'
-  band_name: Блюзовый джем
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59344
-  date: '2016-06-21'
-  time: '19:00'
-  band_name: Блюзовый джем
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59345
-  date: '2016-06-14'
-  time: '19:00'
-  band_name: Блюзовый джем
+- id: 59327
+  date: '2016-06-08'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2746,72 +2764,6 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 59325
-  date: '2016-06-22'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59326
-  date: '2016-06-15'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59329
-  date: '2016-06-01'
-  time: '20:30'
-  band_name: Сашо Гачник "Сварогов", Миро Тодосовски, Омар Набер (Словения)
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59332
-  date: '2016-06-03'
-  time: '21:00'
-  band_id: 7
-  band_name: Crossroadz
-  band_token: crossroadz
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59333
-  date: '2016-06-03'
-  time: '20:00'
-  band_name: Simple Riff
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59334
-  date: '2016-06-03'
-  time: '23:30'
-  band_name: Rezophonic (Италия)
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59335
-  date: '2016-06-04'
-  time: '19:00'
-  band_name: Ариэль Валерия Ярушина
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59336
-  date: '2016-06-04'
-  time: '20:00'
-  band_name: Гия Дзагнидзе & Modern Blues Band
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 15
-    name: Modern Blues Band
-    token: modern-blues-band
 - id: 59351
   date: '2016-06-10'
   time: '23:30'
@@ -2871,6 +2823,22 @@
   date: '2016-06-13'
   time: '20:00'
   band_name: Big City Jazz Show
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59345
+  date: '2016-06-14'
+  time: '19:00'
+  band_name: Блюзовый джем
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59326
+  date: '2016-06-15'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2940,10 +2908,44 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 59366
+  date: '2016-06-19'
+  time: '20:00'
+  band_id: 697
+  band_name: Heavy Lime
+  band_token: heavy-lime
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 59367
   date: '2016-06-19'
   time: '21:00'
   band_name: Мураками - квартирник "Наедине"
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59368
+  date: '2016-06-20'
+  time: '21:00'
+  band_id: 682
+  band_name: Cross-Eyed Cats
+  band_token: crosseyed-cats
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59344
+  date: '2016-06-21'
+  time: '19:00'
+  band_name: Блюзовый джем
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59325
+  date: '2016-06-22'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2993,38 +2995,6 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 59377
-  date: '2016-06-25'
-  time: '23:30'
-  band_name: LosAmigos
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59379
-  date: '2016-06-27'
-  time: '21:00'
-  band_name: Клягин-Терешина Band
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59366
-  date: '2016-06-19'
-  time: '20:00'
-  band_id: 697
-  band_name: Heavy Lime
-  band_token: heavy-lime
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59368
-  date: '2016-06-20'
-  time: '21:00'
-  band_id: 682
-  band_name: Cross-Eyed Cats
-  band_token: crosseyed-cats
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
 - id: 59375
   date: '2016-06-25'
   time: '20:00'
@@ -3043,6 +3013,13 @@
   - id: 1
     name: Blues Cousins
     token: blues-cousins
+- id: 59377
+  date: '2016-06-25'
+  time: '23:30'
+  band_name: LosAmigos
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 59378
   date: '2016-06-26'
   time: '21:00'
@@ -3052,75 +3029,33 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 59379
+  date: '2016-06-27'
+  time: '21:00'
+  band_name: Клягин-Терешина Band
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59343
+  date: '2016-06-28'
+  time: '19:00'
+  band_name: Блюзовый джем
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59324
+  date: '2016-06-29'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 59380
   date: '2016-06-29'
   time: '20:30'
   band_name: Rock-n-Roll Show
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59769
-  date: '2016-07-17'
-  time: '20:00'
-  band_name: Big City Jazz Show
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59770
-  date: '2016-07-18'
-  time: '20:00'
-  band_name: Boogie Woogie Boom
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59771
-  date: '2016-07-20'
-  time: '20:30'
-  band_name: Rockabilly riot с Валерием "Индейцем" Сеткиным
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59777
-  date: '2016-07-23'
-  time: '21:00'
-  band_name: Леван Ломидзе & Blues Cousins / Дмитрий Малолетов
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 318
-    name: Дмитрий Малолетов
-    token: maloletov
-  - id: 1
-    name: Blues Cousins
-    token: blues-cousins
-- id: 59778
-  date: '2016-07-23'
-  time: '23:30'
-  band_name: Александра Черноусова & Friends
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59779
-  date: '2016-07-24'
-  time: '21:00'
-  band_name: R-Band
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59785
-  date: '2016-07-29'
-  time: '21:00'
-  band_id: 80
-  band_name: Lex & Team
-  band_token: lex-n-team
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59786
-  date: '2016-07-29'
-  time: '23:30'
-  band_name: The Stingers
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3158,6 +3093,17 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 59732
+  date: '2016-07-02'
+  time: '21:00'
+  band_name: Леван Ломидзе & Blues Cousins / Chuck Register (вокал)
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
 - id: 59733
   date: '2016-07-02'
   time: '23:30'
@@ -3199,54 +3145,6 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 59738
-  date: '2016-07-26'
-  time: '19:00'
-  band_name: Блюзовый джем
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59739
-  date: '2016-07-19'
-  time: '19:00'
-  band_name: Блюзовый джем
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59740
-  date: '2016-07-12'
-  time: '19:00'
-  band_name: Блюзовый джем
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59741
-  date: '2016-07-30'
-  time: '21:00'
-  band_name: Леван Ломидзе & Blues Cousins / Петрович
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 1
-    name: Blues Cousins
-    token: blues-cousins
-- id: 59742
-  date: '2016-07-30'
-  time: '23:00'
-  band_name: Layna Shery
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59743
-  date: '2016-07-30'
-  time: '20:00'
-  band_id: 86
-  band_name: Dans Ramblers
-  band_token: dans-ramblers
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
 - id: 59744
   date: '2016-07-06'
   time: '20:30'
@@ -3263,30 +3161,12 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 59746
-  date: '2016-07-13'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59747
-  date: '2016-07-20'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59748
-  date: '2016-07-27'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
+- id: 59749
+  date: '2016-07-07'
+  time: '20:00'
+  band_id: 261
+  band_name: Smitanaband
+  band_token: smitana-band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3301,6 +3181,15 @@
   date: '2016-07-08'
   time: '20:00'
   band_name: Simple Riff
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59752
+  date: '2016-07-08'
+  time: '21:00'
+  band_id: 18
+  band_name: MISHOURIS Blues
+  band_token: mishouris
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3322,6 +3211,31 @@
   - id: 15
     name: Modern Blues Band
     token: modern-blues-band
+- id: 59755
+  date: '2016-07-09'
+  time: '21:00'
+  band_name: Леван Ломидзе и Blues Cousins / Ксения Федулова
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+  - id: 438
+    name: Ксения Федулова
+    token: ksenia-fedulova
+- id: 59756
+  date: '2016-07-09'
+  time: '23:30'
+  band_name: Борис Булкин
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 35
+    name: Борис Булкин Бэнд
+    token: boris-bulkin
 - id: 59757
   date: '2016-07-10'
   time: '20:00'
@@ -3342,6 +3256,22 @@
   date: '2016-07-11'
   time: '21:00'
   band_name: Layna Shery
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59740
+  date: '2016-07-12'
+  time: '19:00'
+  band_name: Блюзовый джем
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59746
+  date: '2016-07-13'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3368,6 +3298,19 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 59888
+  date: '2016-07-14'
+  time: '20:00'
+  band_id: 713
+  band_name: Сто Ватт
+  band_token: 100-watt
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  price: 300 руб.
+  comments: "14 июля (четверг) группа \"Сто Ватт\" сыграет летний концерт в Ритм-Энд-Блюз\
+    \ Кафе! Начало в 20-00, малый зал, вход 300 р. Приходите выпить, потанцевать и\
+    \ послушать блюзы и рок-н-роллы!\r\nhttps://youtu.be/tUwQ5BEXhg8"
 - id: 59763
   date: '2016-07-15'
   time: '20:00'
@@ -3421,6 +3364,43 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 59769
+  date: '2016-07-17'
+  time: '20:00'
+  band_name: Big City Jazz Show
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59770
+  date: '2016-07-18'
+  time: '20:00'
+  band_name: Boogie Woogie Boom
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59739
+  date: '2016-07-19'
+  time: '19:00'
+  band_name: Блюзовый джем
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59747
+  date: '2016-07-20'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59771
+  date: '2016-07-20'
+  time: '20:30'
+  band_name: Rockabilly riot с Валерием "Индейцем" Сеткиным
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 59772
   date: '2016-07-21'
   time: '21:00'
@@ -3469,6 +3449,34 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 59777
+  date: '2016-07-23'
+  time: '21:00'
+  band_name: Леван Ломидзе & Blues Cousins / Дмитрий Малолетов
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 318
+    name: Дмитрий Малолетов
+    token: maloletov
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+- id: 59778
+  date: '2016-07-23'
+  time: '23:30'
+  band_name: Александра Черноусова & Friends
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59779
+  date: '2016-07-24'
+  time: '21:00'
+  band_name: R-Band
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 59780
   date: '2016-07-24'
   time: '20:00'
@@ -3482,6 +3490,22 @@
   date: '2016-07-25'
   time: '21:00'
   band_name: Степан Юрлов и Live In
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59738
+  date: '2016-07-26'
+  time: '19:00'
+  band_name: Блюзовый джем
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59748
+  date: '2016-07-27'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3510,135 +3534,60 @@
   - id: 15
     name: Modern Blues Band
     token: modern-blues-band
-- id: 59732
-  date: '2016-07-02'
+- id: 59785
+  date: '2016-07-29'
   time: '21:00'
-  band_name: Леван Ломидзе & Blues Cousins / Chuck Register (вокал)
+  band_id: 80
+  band_name: Lex & Team
+  band_token: lex-n-team
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-  extra_bands:
-  - id: 1
-    name: Blues Cousins
-    token: blues-cousins
-- id: 59749
-  date: '2016-07-07'
-  time: '20:00'
-  band_id: 261
-  band_name: Smitanaband
-  band_token: smitana-band
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59752
-  date: '2016-07-08'
-  time: '21:00'
-  band_id: 18
-  band_name: MISHOURIS Blues
-  band_token: mishouris
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 59755
-  date: '2016-07-09'
-  time: '21:00'
-  band_name: Леван Ломидзе и Blues Cousins / Ксения Федулова
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 1
-    name: Blues Cousins
-    token: blues-cousins
-  - id: 438
-    name: Ксения Федулова
-    token: ksenia-fedulova
-- id: 59756
-  date: '2016-07-09'
+- id: 59786
+  date: '2016-07-29'
   time: '23:30'
-  band_name: Борис Булкин
+  band_name: The Stingers
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59741
+  date: '2016-07-30'
+  time: '21:00'
+  band_name: Леван Ломидзе & Blues Cousins / Петрович
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   extra_bands:
-  - id: 35
-    name: Борис Булкин Бэнд
-    token: boris-bulkin
-- id: 59888
-  date: '2016-07-14'
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+- id: 59742
+  date: '2016-07-30'
+  time: '23:00'
+  band_name: Layna Shery
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 59743
+  date: '2016-07-30'
   time: '20:00'
-  band_id: 713
-  band_name: Сто Ватт
-  band_token: 100-watt
+  band_id: 86
+  band_name: Dans Ramblers
+  band_token: dans-ramblers
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-  price: 300 руб.
-  comments: "14 июля (четверг) группа \"Сто Ватт\" сыграет летний концерт в Ритм-Энд-Блюз\
-    \ Кафе! Начало в 20-00, малый зал, вход 300 р. Приходите выпить, потанцевать и\
-    \ послушать блюзы и рок-н-роллы!\r\nhttps://youtu.be/tUwQ5BEXhg8"
-- id: 60004
-  date: '2016-08-14'
-  time: '20:00'
-  band_id: 719
-  band_name: Big City Jazz Show
-  band_token: big-city-jazz-show
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  price: от 800
-  comments: "BIG CITY JAZZ SHOW - шоу, вдохновленное эпохой Великого Гэтсби, бродвейскими\
-    \ мюзиклами, танцами стиляг и искрометными джазовыми импровизациями!\r\n\r\nВ\
-    \ программе известные джазовые композиции, буги-вуги, соул, рок-н-ролл, джазовые\
-    \ интерпретации известных поп- и рок хитов.\r\n\r\nКонцерт самого яркого джаз-банда\
-    \ столицы BIG CITY JAZZ SHOW состоится в легендарном музыкальном клубе RHYTHM\
-    \ & BLUES CAFE!\r\nСбор гостей: в 20:00\r\nАдрес: ст. м. Александровский сад,\
-    \ Библиотека им. Ленина, Боровицкая, Староваганьковский пер., д. 19, стр. 2\r\n\
-    rhythm-blues-cafe.ru\r\nЗаказ столиков: +7(926) 555 14 15\r\n\r\nСсылка на видео\
-    \ BIG CITY JAZZ SHOW: \r\nhttps://www.youtube.com/watch?v=lKBf07GJGhw"
-- id: 60268
-  date: '2016-08-09'
+- id: 60267
+  date: '2016-08-02'
   time: '19:00'
   band_name: Блюзовый джем
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 60269
-  date: '2016-08-16'
-  time: '19:00'
-  band_name: Блюзовый джем
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60270
-  date: '2016-08-23'
-  time: '19:00'
-  band_name: Блюзовый джем
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60271
-  date: '2016-08-30'
-  time: '19:00'
-  band_name: Блюзовый джем
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60272
-  date: '2016-08-24'
+- id: 60276
+  date: '2016-08-02'
   time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60273
-  date: '2016-08-17'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
+  band_name: Rockabilly riot с Валерием Индейцем Сеткиным
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3648,22 +3597,6 @@
   band_id: 486
   band_name: The Jazz Loft
   band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60275
-  date: '2016-08-10'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60276
-  date: '2016-08-02'
-  time: '20:30'
-  band_name: Rockabilly riot с Валерием Индейцем Сеткиным
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3688,6 +3621,13 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 60280
+  date: '2016-08-05'
+  time: '23:30'
+  band_name: Майя ЗаведиЯ Band
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 60281
   date: '2016-08-06'
   time: '20:00'
@@ -3699,6 +3639,17 @@
   - id: 15
     name: Modern Blues Band
     token: modern-blues-band
+- id: 60282
+  date: '2016-08-06'
+  time: '21:00'
+  band_name: Леван Ломидзе & Blues Cousins / Наталья Липницкая
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
 - id: 60283
   date: '2016-08-06'
   time: '23:30'
@@ -3728,6 +3679,36 @@
   date: '2016-08-08'
   time: '21:00'
   band_name: Алексей Lex Блохин
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60268
+  date: '2016-08-09'
+  time: '19:00'
+  band_name: Блюзовый джем
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60275
+  date: '2016-08-10'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60287
+  date: '2016-08-10'
+  time: '20:30'
+  band_name: Rock-n-Roll Show
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60288
+  date: '2016-08-11'
+  time: '20:00'
+  band_name: Вечер творчества Чарли Паркера
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3763,6 +3744,62 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 60004
+  date: '2016-08-14'
+  time: '20:00'
+  band_id: 719
+  band_name: Big City Jazz Show
+  band_token: big-city-jazz-show
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  price: от 800
+  comments: "BIG CITY JAZZ SHOW - шоу, вдохновленное эпохой Великого Гэтсби, бродвейскими\
+    \ мюзиклами, танцами стиляг и искрометными джазовыми импровизациями!\r\n\r\nВ\
+    \ программе известные джазовые композиции, буги-вуги, соул, рок-н-ролл, джазовые\
+    \ интерпретации известных поп- и рок хитов.\r\n\r\nКонцерт самого яркого джаз-банда\
+    \ столицы BIG CITY JAZZ SHOW состоится в легендарном музыкальном клубе RHYTHM\
+    \ & BLUES CAFE!\r\nСбор гостей: в 20:00\r\nАдрес: ст. м. Александровский сад,\
+    \ Библиотека им. Ленина, Боровицкая, Староваганьковский пер., д. 19, стр. 2\r\n\
+    rhythm-blues-cafe.ru\r\nЗаказ столиков: +7(926) 555 14 15\r\n\r\nСсылка на видео\
+    \ BIG CITY JAZZ SHOW: \r\nhttps://www.youtube.com/watch?v=lKBf07GJGhw"
+- id: 60293
+  date: '2016-08-14'
+  time: '20:00'
+  band_name: дуэт Стереошейк
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60294
+  date: '2016-08-15'
+  time: '21:00'
+  band_name: Layna Shery
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60269
+  date: '2016-08-16'
+  time: '19:00'
+  band_name: Блюзовый джем
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60273
+  date: '2016-08-17'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60295
+  date: '2016-08-17'
+  time: '20:30'
+  band_name: Rockabilly riot с Валерием Индейцем Сеткиным
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 60296
   date: '2016-08-18'
   time: '20:00'
@@ -3770,6 +3807,17 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 60297
+  date: '2016-08-18'
+  time: '21:00'
+  band_name: Денис Мажуков
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 12
+    name: Денис Мажуков и Off Beat
+    token: offbeat
 - id: 60298
   date: '2016-08-19'
   time: '20:00'
@@ -3791,6 +3839,13 @@
   - id: 438
     name: Ксения Федулова
     token: ksenia-fedulova
+- id: 60300
+  date: '2016-08-19'
+  time: '23:00'
+  band_name: Good Sun Band
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 60301
   date: '2016-08-20'
   time: '21:00'
@@ -3819,10 +3874,35 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 60304
+  date: '2016-08-21'
+  time: '21:00'
+  band_id: 80
+  band_name: Lex & Team
+  band_token: lex-n-team
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 60305
   date: '2016-08-22'
   time: '21:00'
   band_name: Клягин-Терешина Band
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60270
+  date: '2016-08-23'
+  time: '19:00'
+  band_name: Блюзовый джем
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60272
+  date: '2016-08-24'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3837,6 +3917,13 @@
   date: '2016-08-25'
   time: '20:00'
   band_name: Child of Books
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60308
+  date: '2016-08-25'
+  time: '21:00'
+  band_name: The Kikipickles
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3858,6 +3945,13 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 60311
+  date: '2016-08-26'
+  time: '23:30'
+  band_name: LosAmigos
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 60312
   date: '2016-08-27'
   time: '21:00'
@@ -3873,89 +3967,6 @@
   date: '2016-08-27'
   time: '23:30'
   band_name: The Stingers
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60316
-  date: '2016-08-29'
-  time: '21:00'
-  band_name: Boogie Woogie Boom
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60287
-  date: '2016-08-10'
-  time: '20:30'
-  band_name: Rock-n-Roll Show
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60288
-  date: '2016-08-11'
-  time: '20:00'
-  band_name: Вечер творчества Чарли Паркера
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60293
-  date: '2016-08-14'
-  time: '20:00'
-  band_name: дуэт Стереошейк
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60294
-  date: '2016-08-15'
-  time: '21:00'
-  band_name: Layna Shery
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60295
-  date: '2016-08-17'
-  time: '20:30'
-  band_name: Rockabilly riot с Валерием Индейцем Сеткиным
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60297
-  date: '2016-08-18'
-  time: '21:00'
-  band_name: Денис Мажуков
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 12
-    name: Денис Мажуков и Off Beat
-    token: offbeat
-- id: 60300
-  date: '2016-08-19'
-  time: '23:00'
-  band_name: Good Sun Band
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60304
-  date: '2016-08-21'
-  time: '21:00'
-  band_id: 80
-  band_name: Lex & Team
-  band_token: lex-n-team
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60308
-  date: '2016-08-25'
-  time: '21:00'
-  band_name: The Kikipickles
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60311
-  date: '2016-08-26'
-  time: '23:30'
-  band_name: LosAmigos
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3977,31 +3988,34 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 60267
-  date: '2016-08-02'
+- id: 60316
+  date: '2016-08-29'
+  time: '21:00'
+  band_name: Boogie Woogie Boom
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60271
+  date: '2016-08-30'
   time: '19:00'
   band_name: Блюзовый джем
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 60280
-  date: '2016-08-05'
-  time: '23:30'
-  band_name: Майя ЗаведиЯ Band
+- id: 60748
+  date: '2016-09-01'
+  time: '20:00'
+  band_name: Extra Virgin
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 60282
-  date: '2016-08-06'
+- id: 60749
+  date: '2016-09-01'
   time: '21:00'
-  band_name: Леван Ломидзе & Blues Cousins / Наталья Липницкая
+  band_name: Stone Shades / Rolling Stones covers
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-  extra_bands:
-  - id: 1
-    name: Blues Cousins
-    token: blues-cousins
 - id: 60750
   date: '2016-09-02'
   time: '20:00'
@@ -4061,6 +4075,13 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 60757
+  date: '2016-09-04'
+  time: '21:00'
+  band_name: Mikhail Kistanov trio / B-Day party
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 60758
   date: '2016-09-05'
   time: '21:00'
@@ -4098,6 +4119,22 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 60763
+  date: '2016-09-08'
+  time: '21:00'
+  band_name: Soloviev Alex & Friends
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60764
+  date: '2016-09-09'
+  time: '20:00'
+  band_id: 86
+  band_name: Dans Ramblers
+  band_token: dans-ramblers
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 60765
   date: '2016-09-09'
   time: '21:00'
@@ -4107,111 +4144,24 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 60748
-  date: '2016-09-01'
-  time: '20:00'
-  band_name: Extra Virgin
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60749
-  date: '2016-09-01'
-  time: '21:00'
-  band_name: Stone Shades / Rolling Stones covers
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60757
-  date: '2016-09-04'
-  time: '21:00'
-  band_name: Mikhail Kistanov trio / B-Day party
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60788
-  date: '2016-09-21'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60789
-  date: '2016-09-22'
-  time: '20:00'
-  band_id: 540
-  band_name: Неправильные Пчелы
-  band_token: wrong-bees
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60790
-  date: '2016-09-22'
-  time: '21:00'
-  band_name: Soloviev Alex & Friends
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60793
-  date: '2016-09-23'
+- id: 60766
+  date: '2016-09-09'
   time: '23:30'
-  band_name: ЗаведиЯ Майя Band
+  band_name: Real Bodrit
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 60794
-  date: '2016-09-24'
-  time: '21:00'
-  band_name: Леван Ломидзе & Blues Cousins / Наталья Липницкая
+- id: 60767
+  date: '2016-09-10'
+  time: '20:00'
+  band_name: Гия Дзагнидзе & Modern Blues Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   extra_bands:
-  - id: 1
-    name: Blues Cousins
-    token: blues-cousins
-- id: 60795
-  date: '2016-09-24'
-  time: '23:30'
-  band_name: The Stingers
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60796
-  date: '2016-09-25'
-  time: '20:00'
-  band_name: М-Артель
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 694
-    name: М-АРТель
-    token: m-artel
-- id: 60798
-  date: '2016-09-27'
-  time: '21:00'
-  band_name: Степан Юрлов и Live In
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60801
-  date: '2016-09-28'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60805
-  date: '2016-09-30'
-  time: '21:00'
-  band_name: Mishouris XXL
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 60768
   date: '2016-09-10'
   time: '21:00'
@@ -4223,10 +4173,79 @@
   - id: 1
     name: Blues Cousins
     token: blues-cousins
+- id: 60769
+  date: '2016-09-10'
+  time: '23:30'
+  band_id: 63
+  band_name: Вадим Иващенко и The Boneshakers
+  band_token: ivaschenko
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60480
+  date: '2016-09-11'
+  time: '20:00'
+  band_id: 719
+  band_name: Big City Jazz Show
+  band_token: big-city-jazz-show
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  club_name_raw: Rhythm & Blues Cafe
+  city_id: 1
+  price: от 800 р.
+- id: 60770
+  date: '2016-09-11'
+  time: '20:00'
+  band_id: 537
+  band_name: Дмитрий Новокольский
+  band_token: dmitry-novokolsky
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60771
+  date: '2016-09-11'
+  time: '20:00'
+  band_id: 719
+  band_name: Big City Jazz Show
+  band_token: big-city-jazz-show
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60772
+  date: '2016-09-12'
+  time: '21:00'
+  band_name: Amy Winehouse cover party
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 60773
   date: '2016-09-13'
   time: '19:00'
   band_name: Блюзовый джем
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60774
+  date: '2016-09-14'
+  time: '20:30'
+  band_name: Rockabilly riot с Валерием Индейцем Сеткиным
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60775
+  date: '2016-09-14'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60776
+  date: '2016-09-15'
+  time: '20:00'
+  band_name: В.Манцев и группа Nik@Dim
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -4250,6 +4269,13 @@
   date: '2016-09-16'
   time: '21:00'
   band_name: John King
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60780
+  date: '2016-09-16'
+  time: '23:30'
+  band_name: LosAmigos
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -4313,6 +4339,31 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 60788
+  date: '2016-09-21'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60789
+  date: '2016-09-22'
+  time: '20:00'
+  band_id: 540
+  band_name: Неправильные Пчелы
+  band_token: wrong-bees
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60790
+  date: '2016-09-22'
+  time: '21:00'
+  band_name: Soloviev Alex & Friends
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 60791
   date: '2016-09-23'
   time: '20:00'
@@ -4327,6 +4378,42 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 60793
+  date: '2016-09-23'
+  time: '23:30'
+  band_name: ЗаведиЯ Майя Band
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60794
+  date: '2016-09-24'
+  time: '21:00'
+  band_name: Леван Ломидзе & Blues Cousins / Наталья Липницкая
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+- id: 60795
+  date: '2016-09-24'
+  time: '23:30'
+  band_name: The Stingers
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60796
+  date: '2016-09-25'
+  time: '20:00'
+  band_name: М-Артель
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 694
+    name: М-АРТель
+    token: m-artel
 - id: 60797
   date: '2016-09-25'
   time: '21:00'
@@ -4343,10 +4430,26 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 60798
+  date: '2016-09-27'
+  time: '21:00'
+  band_name: Степан Юрлов и Live In
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 60800
   date: '2016-09-27'
   time: '19:00'
   band_name: Блюзовый джем
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 60801
+  date: '2016-09-28'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -4375,6 +4478,13 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 60805
+  date: '2016-09-30'
+  time: '21:00'
+  band_name: Mishouris XXL
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 60806
   date: '2016-09-30'
   time: '23:30'
@@ -4384,113 +4494,15 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 60763
-  date: '2016-09-08'
-  time: '21:00'
-  band_name: Soloviev Alex & Friends
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60764
-  date: '2016-09-09'
-  time: '20:00'
-  band_id: 86
-  band_name: Dans Ramblers
-  band_token: dans-ramblers
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60767
-  date: '2016-09-10'
-  time: '20:00'
-  band_name: Гия Дзагнидзе & Modern Blues Band
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 15
-    name: Modern Blues Band
-    token: modern-blues-band
-- id: 60766
-  date: '2016-09-09'
-  time: '23:30'
-  band_name: Real Bodrit
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60769
-  date: '2016-09-10'
-  time: '23:30'
-  band_id: 63
-  band_name: Вадим Иващенко и The Boneshakers
-  band_token: ivaschenko
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60770
-  date: '2016-09-11'
-  time: '20:00'
-  band_id: 537
-  band_name: Дмитрий Новокольский
-  band_token: dmitry-novokolsky
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60771
-  date: '2016-09-11'
-  time: '20:00'
-  band_id: 719
-  band_name: Big City Jazz Show
-  band_token: big-city-jazz-show
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60772
-  date: '2016-09-12'
-  time: '21:00'
-  band_name: Amy Winehouse cover party
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60774
-  date: '2016-09-14'
-  time: '20:30'
-  band_name: Rockabilly riot с Валерием Индейцем Сеткиным
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60775
-  date: '2016-09-14'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60776
-  date: '2016-09-15'
-  time: '20:00'
-  band_name: В.Манцев и группа Nik@Dim
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 60780
-  date: '2016-09-16'
-  time: '23:30'
-  band_name: LosAmigos
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61274
-  date: '2016-10-18'
+- id: 61272
+  date: '2016-10-04'
   time: '20:00'
   band_name: Блюзовый джем
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 61280
-  date: '2016-10-26'
+- id: 61277
+  date: '2016-10-05'
   time: '20:30'
   band_id: 486
   band_name: The Jazz Loft
@@ -4587,6 +4599,20 @@
   - id: 1
     name: Blues Cousins
     token: blues-cousins
+- id: 61292
+  date: '2016-10-08'
+  time: '23:30'
+  band_name: Влад Листков
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 61293
+  date: '2016-10-09'
+  time: '21:00'
+  band_name: The Kikipickles
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 61294
   date: '2016-10-09'
   time: '20:00'
@@ -4596,6 +4622,40 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 61295
+  date: '2016-10-10'
+  time: '21:00'
+  band_name: Electriс Moonshine
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 61273
+  date: '2016-10-11'
+  time: '20:00'
+  band_name: Блюзовый джем
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 61278
+  date: '2016-10-12'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 61296
+  date: '2016-10-12'
+  time: '21:00'
+  band_name: 'Rockabilly Riot. Спец.гость: Вадим Иващенко'
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 61297
   date: '2016-10-13'
   time: '21:00'
@@ -4632,6 +4692,15 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 61301
+  date: '2016-10-14'
+  time: '23:30'
+  band_id: 18
+  band_name: MISHOURIS Blues
+  band_token: mishouris
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 61302
   date: '2016-10-15'
   time: '19:00'
@@ -4660,12 +4729,65 @@
   - id: 1
     name: Blues Cousins
     token: blues-cousins
+- id: 61305
+  date: '2016-10-15'
+  time: '23:30'
+  band_name: Борис Булкин & Stainless Blues Band
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 4
+    name: Stainless Blues Band
+    token: stainless
+  - id: 35
+    name: Борис Булкин Бэнд
+    token: boris-bulkin
+- id: 61306
+  date: '2016-10-16'
+  time: '21:00'
+  band_id: 634
+  band_name: Дмитрий Dr. Endo Казачков & Dreamteam
+  band_token: dr-endo
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 61307
   date: '2016-10-16'
   time: '20:00'
   band_id: 101
   band_name: RawCats'88
   band_token: raw-cats-88
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 61308
+  date: '2016-10-17'
+  time: '21:00'
+  band_name: Boogie Woogie Boom
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 61274
+  date: '2016-10-18'
+  time: '20:00'
+  band_name: Блюзовый джем
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 61279
+  date: '2016-10-19'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 61309
+  date: '2016-10-19'
+  time: '21:00'
+  band_name: 'Rock''n''Roll show. Спец.гость: Александр Пушной'
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -4687,6 +4809,22 @@
   date: '2016-10-21'
   time: '20:30'
   band_name: Алексей LEX Блохин
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 61313
+  date: '2016-10-21'
+  time: '21:00'
+  band_name: Николай Арутюнов & Funky Soul
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 61314
+  date: '2016-10-22'
+  time: '19:00'
+  band_id: 604
+  band_name: OKASION / Андрей Барбашов
+  band_token: occasion
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -4717,10 +4855,51 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 61445
+  date: '2016-10-23'
+  time: '20:00'
+  band_id: 719
+  band_name: Big City Jazz Show
+  band_token: big-city-jazz-show
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  price: от 800 руб.
+  comments: "Концерт большого джазового оркестра BIG CITY JAZZ SHOW\r\nв стильном\
+    \ джаз клубе Rhythm & Blues Cafe!\r\n23 ОКТЯБРЯ, сбор гостей в 20:00\r\n\r\nПроведите\
+    \ воскресный вечер вместе с самым ярким джаз-бендом столицы!\r\n\r\nBIG CITY JAZZ\
+    \ SHOW - шоу-оркестр, в чьем репертуаре воплотились мотивы эпохи Великого Гэтсби,\
+    \ драйв танцев стиляг, незабываемые постановки бродвейских мюзиклов и искрометные\
+    \ джазовые импровизации!\r\n\r\nМузыканты BIG CITY, собирающие от концерта к концерту\
+    \ полные залы, подготовили выступление, которое будет согревать Вас теплыми воспоминаниями!\r\
+    \n\r\nВ программе известные джазовые композиции, буги-вуги, соул, рок-н-ролл,\
+    \ джазовые интерпретации известных поп- и рок хитов. Головокружительный вихрь\
+    \ музыки, танцев, интерактива со зрителями, по традиции живое выступление артистов,\
+    \ стильная атмосфера RHYTHM & BLUES CAFE И ПОДАРКИ наполнят вас незабываемыми\
+    \ эмоциями!\r\n__________________\r\n\r\nНачало: в 20:00\r\nАдрес: м.Александровский\
+    \ сад, м. Боровицкая, м. Библиотека им. Ленина, Староваганьковский пер., 19, стр.\
+    \ 2\r\n\r\nrhythm-blues-cafe.ru\r\nБилеты и заказ столиков: +7 (926) 555 14 15\r\
+    \n\r\nСсылки на видео BIG CITY JAZZ SHOW: \r\nhttps://www.youtube.com/watch?v=lKBf07GJGhw"
 - id: 61319
   date: '2016-10-24'
   time: '21:00'
   band_name: Степан Юрлов и Live In
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 61275
+  date: '2016-10-25'
+  time: '20:30'
+  band_name: Блюзовый джем
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 61280
+  date: '2016-10-26'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -4794,6 +4973,17 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 61328
+  date: '2016-10-29'
+  time: '21:30'
+  band_name: Леван Ломидзе & Blues Cousins / Edwin Ziberg
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
 - id: 61329
   date: '2016-10-29'
   time: '23:30'
@@ -4810,24 +5000,19 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 61272
-  date: '2016-10-04'
+- id: 61446
+  date: '2016-10-30'
   time: '20:00'
-  band_name: Блюзовый джем
+  band_id: 77
+  band_name: Алехин & Salt Peanutz
+  band_token: salt-peanutz
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 61273
-  date: '2016-10-11'
-  time: '20:00'
-  band_name: Блюзовый джем
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61275
-  date: '2016-10-25'
-  time: '20:30'
-  band_name: Блюзовый джем
+- id: 61331
+  date: '2016-10-31'
+  time: '21:00'
+  band_name: Органавты
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -4835,33 +5020,6 @@
   date: '2016-11-01'
   time: '20:00'
   band_name: Блюзовый джем
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61277
-  date: '2016-10-05'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61278
-  date: '2016-10-12'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61279
-  date: '2016-10-19'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -4874,196 +5032,17 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 61292
-  date: '2016-10-08'
-  time: '23:30'
-  band_name: Влад Листков
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61293
-  date: '2016-10-09'
+- id: 61864
+  date: '2016-11-02'
   time: '21:00'
-  band_name: The Kikipickles
+  band_name: 'Rock-n-Roll show. Спец. гость: Marshmellows'
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 61295
-  date: '2016-10-10'
-  time: '21:00'
-  band_name: Electriс Moonshine
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61296
-  date: '2016-10-12'
-  time: '21:00'
-  band_name: 'Rockabilly Riot. Спец.гость: Вадим Иващенко'
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 63
-    name: Вадим Иващенко и The Boneshakers
-    token: ivaschenko
-- id: 61301
-  date: '2016-10-14'
-  time: '23:30'
-  band_id: 18
-  band_name: MISHOURIS Blues
-  band_token: mishouris
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61305
-  date: '2016-10-15'
-  time: '23:30'
-  band_name: Борис Булкин & Stainless Blues Band
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 4
-    name: Stainless Blues Band
-    token: stainless
-  - id: 35
-    name: Борис Булкин Бэнд
-    token: boris-bulkin
-- id: 61306
-  date: '2016-10-16'
-  time: '21:00'
-  band_id: 634
-  band_name: Дмитрий Dr. Endo Казачков & Dreamteam
-  band_token: dr-endo
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61308
-  date: '2016-10-17'
-  time: '21:00'
-  band_name: Boogie Woogie Boom
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61309
-  date: '2016-10-19'
-  time: '21:00'
-  band_name: 'Rock''n''Roll show. Спец.гость: Александр Пушной'
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61313
-  date: '2016-10-21'
-  time: '21:00'
-  band_name: Николай Арутюнов & Funky Soul
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61314
-  date: '2016-10-22'
-  time: '19:00'
-  band_id: 604
-  band_name: OKASION / Андрей Барбашов
-  band_token: occasion
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61328
-  date: '2016-10-29'
-  time: '21:30'
-  band_name: Леван Ломидзе & Blues Cousins / Edwin Ziberg
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 1
-    name: Blues Cousins
-    token: blues-cousins
-- id: 61331
-  date: '2016-10-31'
-  time: '21:00'
-  band_name: Органавты
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61446
-  date: '2016-10-30'
+- id: 61865
+  date: '2016-11-03'
   time: '20:00'
-  band_id: 77
-  band_name: Алехин & Salt Peanutz
-  band_token: salt-peanutz
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61445
-  date: '2016-10-23'
-  time: '20:00'
-  band_id: 719
-  band_name: Big City Jazz Show
-  band_token: big-city-jazz-show
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  price: от 800 руб.
-  comments: "Концерт большого джазового оркестра BIG CITY JAZZ SHOW\r\nв стильном\
-    \ джаз клубе Rhythm & Blues Cafe!\r\n23 ОКТЯБРЯ, сбор гостей в 20:00\r\n\r\nПроведите\
-    \ воскресный вечер вместе с самым ярким джаз-бендом столицы!\r\n\r\nBIG CITY JAZZ\
-    \ SHOW - шоу-оркестр, в чьем репертуаре воплотились мотивы эпохи Великого Гэтсби,\
-    \ драйв танцев стиляг, незабываемые постановки бродвейских мюзиклов и искрометные\
-    \ джазовые импровизации!\r\n\r\nМузыканты BIG CITY, собирающие от концерта к концерту\
-    \ полные залы, подготовили выступление, которое будет согревать Вас теплыми воспоминаниями!\r\
-    \n\r\nВ программе известные джазовые композиции, буги-вуги, соул, рок-н-ролл,\
-    \ джазовые интерпретации известных поп- и рок хитов. Головокружительный вихрь\
-    \ музыки, танцев, интерактива со зрителями, по традиции живое выступление артистов,\
-    \ стильная атмосфера RHYTHM & BLUES CAFE И ПОДАРКИ наполнят вас незабываемыми\
-    \ эмоциями!\r\n__________________\r\n\r\nНачало: в 20:00\r\nАдрес: м.Александровский\
-    \ сад, м. Боровицкая, м. Библиотека им. Ленина, Староваганьковский пер., 19, стр.\
-    \ 2\r\n\r\nrhythm-blues-cafe.ru\r\nБилеты и заказ столиков: +7 (926) 555 14 15\r\
-    \n\r\nСсылки на видео BIG CITY JAZZ SHOW: \r\nhttps://www.youtube.com/watch?v=lKBf07GJGhw"
-- id: 61516
-  date: '2016-11-04'
-  time: '20:30'
-  band_id: 643
-  band_name: Giles Robson
-  band_token: giles-robson
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  price: 1000 руб.
-- id: 61854
-  date: '2016-11-08'
-  time: '20:00'
-  band_name: Open Blues Jam Session
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61856
-  date: '2016-11-22'
-  time: '20:00'
-  band_name: Open Blues Jam Session
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61857
-  date: '2016-11-29'
-  time: '20:00'
-  band_name: Open Blues Jam Session
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61858
-  date: '2016-12-06'
-  time: '20:00'
-  band_name: Open Blues Jam Session
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61863
-  date: '2016-12-07'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
+  band_name: KooRaga
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -5074,6 +5053,16 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 61516
+  date: '2016-11-04'
+  time: '20:30'
+  band_id: 643
+  band_name: Giles Robson
+  band_token: giles-robson
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  price: 1000 руб.
 - id: 61867
   date: '2016-11-04'
   time: '19:00'
@@ -5081,6 +5070,17 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 61868
+  date: '2016-11-04'
+  time: '21:30'
+  band_name: Денис Мажуков
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 12
+    name: Денис Мажуков и Off Beat
+    token: offbeat
 - id: 61869
   date: '2016-11-04'
   time: '23:30'
@@ -5145,6 +5145,22 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 61854
+  date: '2016-11-08'
+  time: '20:00'
+  band_name: Open Blues Jam Session
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 61859
+  date: '2016-11-09'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 61877
   date: '2016-11-09'
   time: '21:00'
@@ -5166,6 +5182,13 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 61880
+  date: '2016-11-11'
+  time: '19:00'
+  band_name: Майя ЗаведиЯ Band
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 61881
   date: '2016-11-11'
   time: '20:30'
@@ -5181,81 +5204,6 @@
   date: '2016-11-11'
   time: '21:30'
   band_name: Honky Tonk. Презентация нового альбома
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61855
-  date: '2016-11-15'
-  time: '20:00'
-  band_name: Open Blues Jam Session
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61859
-  date: '2016-11-09'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61860
-  date: '2016-11-16'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61861
-  date: '2016-11-23'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61862
-  date: '2016-11-30'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61864
-  date: '2016-11-02'
-  time: '21:00'
-  band_name: 'Rock-n-Roll show. Спец. гость: Marshmellows'
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61865
-  date: '2016-11-03'
-  time: '20:00'
-  band_name: KooRaga
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 61868
-  date: '2016-11-04'
-  time: '21:30'
-  band_name: Денис Мажуков
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 12
-    name: Денис Мажуков и Off Beat
-    token: offbeat
-- id: 61880
-  date: '2016-11-11'
-  time: '19:00'
-  band_name: Майя ЗаведиЯ Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -5331,6 +5279,22 @@
   date: '2016-11-14'
   time: '21:00'
   band_name: Lady in Blues/Спец.гостья:С.Жаворонкова
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 61855
+  date: '2016-11-15'
+  time: '20:00'
+  band_name: Open Blues Jam Session
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 61860
+  date: '2016-11-16'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -5438,6 +5402,22 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 61856
+  date: '2016-11-22'
+  time: '20:00'
+  band_name: Open Blues Jam Session
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 61861
+  date: '2016-11-23'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 61903
   date: '2016-11-23'
   time: '21:00'
@@ -5528,6 +5508,16 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 61974
+  date: '2016-11-26'
+  time: '20:30'
+  band_id: 657
+  band_name: Will Johns
+  band_token: will-johns
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  price: 1000-1500
 - id: 61914
   date: '2016-11-27'
   time: '18:00'
@@ -5542,6 +5532,22 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 61857
+  date: '2016-11-29'
+  time: '20:00'
+  band_name: Open Blues Jam Session
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 61862
+  date: '2016-11-30'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 61916
   date: '2016-11-30'
   time: '21:00'
@@ -5549,16 +5555,6 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 61974
-  date: '2016-11-26'
-  time: '20:30'
-  band_id: 657
-  band_name: Will Johns
-  band_token: will-johns
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  price: 1000-1500
 - id: 62281
   date: '2016-12-01'
   time: '20:00'
@@ -5598,213 +5594,6 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 62294
-  date: '2016-12-07'
-  time: '21:00'
-  band_name: Rockabilly Riot с Валерием Сеткиным
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 62299
-  date: '2016-12-10'
-  time: '19:00'
-  band_name: Jolly Fish
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 62300
-  date: '2016-12-10'
-  time: '20:30'
-  band_name: Live Version
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 62301
-  date: '2016-12-10'
-  time: '21:30'
-  band_name: Леван Ломидзе & Blues Cousins / Дмитрий Четвергов
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 96
-    name: Дмитрий Четвергов
-    token: chetvergov
-  - id: 1
-    name: Blues Cousins
-    token: blues-cousins
-- id: 62302
-  date: '2016-12-10'
-  time: '23:30'
-  band_name: Jasper Lee
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 62304
-  date: '2016-12-12'
-  time: '21:00'
-  band_name: Свободный понедельник / Mishouris Blues Band
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 18
-    name: MISHOURIS Blues
-    token: mishouris
-- id: 62306
-  date: '2016-12-14'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 62308
-  date: '2016-12-21'
-  time: '20:30'
-  band_id: 486
-  band_name: The Jazz Loft
-  band_token: jazz-loft
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 62309
-  date: '2016-12-21'
-  time: '21:00'
-  band_name: Rockabilly Riot с Валерием Сеткиным
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 62310
-  date: '2016-12-20'
-  time: '20:00'
-  band_name: Open Blues Jam Session
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 62313
-  date: '2016-12-15'
-  time: '21:00'
-  band_id: 327
-  band_name: Софи Окран
-  band_token: sofi-okran
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 62314
-  date: '2016-12-16'
-  time: '19:00'
-  band_name: Гия Дзагнидзе & Modern Blues Band
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 15
-    name: Modern Blues Band
-    token: modern-blues-band
-- id: 62315
-  date: '2016-12-16'
-  time: '20:30'
-  band_name: Punky Lama
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 62321
-  date: '2016-12-17'
-  time: '23:30'
-  band_id: 4
-  band_name: Stainless Blues Band
-  band_token: stainless
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 62322
-  date: '2016-12-18'
-  time: '20:00'
-  band_name: R-Band
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 62323
-  date: '2016-12-18'
-  time: '20:00'
-  band_name: Stone Shades
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 62326
-  date: '2016-12-22'
-  time: '20:00'
-  band_id: 80
-  band_name: Lex & Team
-  band_token: lex-n-team
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 62327
-  date: '2016-12-22'
-  time: '20:00'
-  band_name: Guns N'Roses tribut show
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 62328
-  date: '2016-12-23'
-  time: '21:30'
-  band_id: 101
-  band_name: RawCats'88
-  band_token: raw-cats-88
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 62330
-  date: '2016-12-24'
-  time: '19:00'
-  band_name: М-Артель
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 694
-    name: М-АРТель
-    token: m-artel
-- id: 62331
-  date: '2016-12-24'
-  time: '21:30'
-  band_name: Леван Ломидзе & Blues Cousins / Р. Гоборов
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 1
-    name: Blues Cousins
-    token: blues-cousins
-- id: 62332
-  date: '2016-12-24'
-  time: '23:30'
-  band_name: Анна Март Band
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 62335
-  date: '2016-12-28'
-  time: '21:00'
-  band_name: 'Рок-н-ролл шоу с Д.Смагиным. Спец.гость: Шоу Дедов Морозов'
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-- id: 62341
-  date: '2016-12-31'
-  time: '23:00'
-  band_name: Квартирник XXL Mishouris Blues Band
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 18
-    name: MISHOURIS Blues
-    token: mishouris
 - id: 62286
   date: '2016-12-02'
   time: '23:30'
@@ -5876,6 +5665,29 @@
   - id: 18
     name: MISHOURIS Blues
     token: mishouris
+- id: 61858
+  date: '2016-12-06'
+  time: '20:00'
+  band_name: Open Blues Jam Session
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 61863
+  date: '2016-12-07'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 62294
+  date: '2016-12-07'
+  time: '21:00'
+  band_name: Rockabilly Riot с Валерием Сеткиным
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 62295
   date: '2016-12-08'
   time: '20:00'
@@ -5910,6 +5722,41 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 62299
+  date: '2016-12-10'
+  time: '19:00'
+  band_name: Jolly Fish
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 62300
+  date: '2016-12-10'
+  time: '20:30'
+  band_name: Live Version
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 62301
+  date: '2016-12-10'
+  time: '21:30'
+  band_name: Леван Ломидзе & Blues Cousins / Дмитрий Четвергов
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 96
+    name: Дмитрий Четвергов
+    token: chetvergov
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+- id: 62302
+  date: '2016-12-10'
+  time: '23:30'
+  band_name: Jasper Lee
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 62303
   date: '2016-12-11'
   time: '20:00'
@@ -5921,6 +5768,17 @@
   - id: 96
     name: Дмитрий Четвергов
     token: chetvergov
+- id: 62304
+  date: '2016-12-12'
+  time: '21:00'
+  band_name: Свободный понедельник / Mishouris Blues Band
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 18
+    name: MISHOURIS Blues
+    token: mishouris
 - id: 62305
   date: '2016-12-13'
   time: '20:00'
@@ -5928,21 +5786,12 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 62307
-  date: '2016-12-28'
+- id: 62306
+  date: '2016-12-14'
   time: '20:30'
-  band_name: 'The Jazz Loft. Спец.гость: Antti Sapila (Финляндия)'
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  extra_bands:
-  - id: 486
-    name: The Jazz Loft
-    token: jazz-loft
-- id: 62311
-  date: '2016-12-27'
-  time: '20:00'
-  band_name: Open Blues Jam Session
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -5950,6 +5799,33 @@
   date: '2016-12-14'
   time: '21:00'
   band_name: Рок-н-ролл шоу с Д.Смагиным
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 62313
+  date: '2016-12-15'
+  time: '21:00'
+  band_id: 327
+  band_name: Софи Окран
+  band_token: sofi-okran
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 62314
+  date: '2016-12-16'
+  time: '19:00'
+  band_name: Гия Дзагнидзе & Modern Blues Band
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
+- id: 62315
+  date: '2016-12-16'
+  time: '20:30'
+  band_name: Punky Lama
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -5996,6 +5872,29 @@
   - id: 1
     name: Blues Cousins
     token: blues-cousins
+- id: 62321
+  date: '2016-12-17'
+  time: '23:30'
+  band_id: 4
+  band_name: Stainless Blues Band
+  band_token: stainless
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 62322
+  date: '2016-12-18'
+  time: '20:00'
+  band_name: R-Band
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 62323
+  date: '2016-12-18'
+  time: '20:00'
+  band_name: Stone Shades
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 62324
   date: '2016-12-19'
   time: '21:00'
@@ -6007,6 +5906,13 @@
   - id: 18
     name: MISHOURIS Blues
     token: mishouris
+- id: 62310
+  date: '2016-12-20'
+  time: '20:00'
+  band_name: Open Blues Jam Session
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 62325
   date: '2016-12-20'
   time: '20:00'
@@ -6014,10 +5920,80 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 62308
+  date: '2016-12-21'
+  time: '20:30'
+  band_id: 486
+  band_name: The Jazz Loft
+  band_token: jazz-loft
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 62309
+  date: '2016-12-21'
+  time: '21:00'
+  band_name: Rockabilly Riot с Валерием Сеткиным
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 62326
+  date: '2016-12-22'
+  time: '20:00'
+  band_id: 80
+  band_name: Lex & Team
+  band_token: lex-n-team
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 62327
+  date: '2016-12-22'
+  time: '20:00'
+  band_name: Guns N'Roses tribut show
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 62328
+  date: '2016-12-23'
+  time: '21:30'
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
 - id: 62329
   date: '2016-12-23'
   time: '23:30'
   band_name: Layna Shary
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 62330
+  date: '2016-12-24'
+  time: '19:00'
+  band_name: М-Артель
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 694
+    name: М-АРТель
+    token: m-artel
+- id: 62331
+  date: '2016-12-24'
+  time: '21:30'
+  band_name: Леван Ломидзе & Blues Cousins / Р. Гоборов
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+- id: 62332
+  date: '2016-12-24'
+  time: '23:30'
+  band_name: Анна Март Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -6034,6 +6010,31 @@
   date: '2016-12-25'
   time: '17:00'
   band_name: Winter Fest
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 62311
+  date: '2016-12-27'
+  time: '20:00'
+  band_name: Open Blues Jam Session
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+- id: 62307
+  date: '2016-12-28'
+  time: '20:30'
+  band_name: 'The Jazz Loft. Спец.гость: Antti Sapila (Финляндия)'
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 486
+    name: The Jazz Loft
+    token: jazz-loft
+- id: 62335
+  date: '2016-12-28'
+  time: '21:00'
+  band_name: 'Рок-н-ролл шоу с Д.Смагиным. Спец.гость: Шоу Дедов Морозов'
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -6076,3 +6077,14 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+- id: 62341
+  date: '2016-12-31'
+  time: '23:00'
+  band_name: Квартирник XXL Mishouris Blues Band
+  club_id: 74
+  club_name: Ритм Блюз Кафе
+  club_token: rnb-cafe
+  extra_bands:
+  - id: 18
+    name: MISHOURIS Blues
+    token: mishouris

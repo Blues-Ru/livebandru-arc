@@ -1,3 +1,26 @@
+- id: 19810
+  date: '2011-05-27'
+  time: '19:00'
+  band_name: Тай Стефенс (USA) и Биг-бенд Игоря Бутмана
+  club_id: 500
+  club_name: Концертный Зал им. Чайковского
+  club_token: chaykovsky
+  club_name_raw: Концертный зал Чайковского
+  city_id: 1
+  extra_bands:
+  - id: 141
+    name: Игорь Бутман
+    token: igor-butman
+- id: 21689
+  date: '2011-09-13'
+  time: '19:00'
+  band_name: Российский Национальный Оркестр и трио Эльдара Джангирова (Eldar) - фортепиано,
+    США
+  club_id: 500
+  club_name: Концертный Зал им. Чайковского
+  club_token: chaykovsky
+  club_name_raw: Концертный зал им. П.И. Чайковского
+  city_id: 1
 - id: 21980
   date: '2011-10-15'
   time: '19:00'

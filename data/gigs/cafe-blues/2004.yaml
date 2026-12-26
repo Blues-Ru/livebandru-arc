@@ -1,3 +1,44 @@
+- id: 3556
+  date: '2004-07-03'
+  band_id: 27
+  band_name: Scolder Blues
+  band_token: scolder-blues
+  club_id: 81
+  club_name: Кафе Блюз
+  club_token: cafe-blues
+  club_name_raw: Кафе "Блюз" (Пролетарский пр-т, д.20, стр.1)
+  city_id: 1
+- id: 3599
+  date: '2004-07-17'
+  band_id: 27
+  band_name: Scolder Blues
+  band_token: scolder-blues
+  club_id: 81
+  club_name: Кафе Блюз
+  club_token: cafe-blues
+  club_name_raw: кафе Блюз (Пролетарский проспект, 20, стр.1)
+  city_id: 1
+- id: 3643
+  date: '2004-08-13'
+  band_id: 27
+  band_name: Scolder Blues
+  band_token: scolder-blues
+  club_id: 81
+  club_name: Кафе Блюз
+  club_token: cafe-blues
+  club_name_raw: Блюз (Пролетарский пр-т, 20)
+  city_id: 1
+  price: 150 руб.
+- id: 3733
+  date: '2004-10-02'
+  band_id: 27
+  band_name: Scolder Blues
+  band_token: scolder-blues
+  club_id: 81
+  club_name: Кафе Блюз
+  club_token: cafe-blues
+  club_name_raw: кафе Блюз (Пролетарский пр-т, 20)
+  city_id: 1
 - id: 3803
   date: '2004-10-07'
   band_id: 12
@@ -14,14 +55,6 @@
   club_id: 81
   club_name: Кафе Блюз
   club_token: cafe-blues
-- id: 3859
-  date: '2004-11-13'
-  band_id: 12
-  band_name: Денис Мажуков и Off Beat
-  band_token: offbeat
-  club_id: 81
-  club_name: Кафе Блюз
-  club_token: cafe-blues
 - id: 3871
   date: '2004-10-30'
   band_id: 27
@@ -30,11 +63,11 @@
   club_id: 81
   club_name: Кафе Блюз
   club_token: cafe-blues
-- id: 3875
-  date: '2004-11-26'
-  band_id: 27
-  band_name: Scolder Blues
-  band_token: scolder-blues
+- id: 3859
+  date: '2004-11-13'
+  band_id: 12
+  band_name: Денис Мажуков и Off Beat
+  band_token: offbeat
   club_id: 81
   club_name: Кафе Блюз
   club_token: cafe-blues
@@ -55,11 +88,28 @@
   club_name: Кафе Блюз
   club_token: cafe-blues
   price: 200 руб.
+- id: 3875
+  date: '2004-11-26'
+  band_id: 27
+  band_name: Scolder Blues
+  band_token: scolder-blues
+  club_id: 81
+  club_name: Кафе Блюз
+  club_token: cafe-blues
 - id: 3978
   date: '2004-11-27'
   band_id: 54
   band_name: Blues Hammer Band
   band_token: blues-hammer-band
+  club_id: 81
+  club_name: Кафе Блюз
+  club_token: cafe-blues
+  price: 200 руб.
+- id: 4009
+  date: '2004-12-03'
+  band_id: 12
+  band_name: Денис Мажуков и Off Beat
+  band_token: offbeat
   club_id: 81
   club_name: Кафе Блюз
   club_token: cafe-blues
@@ -96,15 +146,6 @@
   club_id: 81
   club_name: Кафе Блюз
   club_token: cafe-blues
-- id: 4009
-  date: '2004-12-03'
-  band_id: 12
-  band_name: Денис Мажуков и Off Beat
-  band_token: offbeat
-  club_id: 81
-  club_name: Кафе Блюз
-  club_token: cafe-blues
-  price: 200 руб.
 - id: 4010
   date: '2004-12-24'
   band_id: 54

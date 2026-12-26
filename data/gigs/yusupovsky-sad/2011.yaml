@@ -1,0 +1,42 @@
+- id: 20378
+  date: '2011-07-09'
+  time: '17:00'
+  band_name: Фестиваль "Дельта Невы", SOBO (IL, USA), Joakim Tinderholt (NO) & The
+    Jumping Cats, The Blues Gang (LV), Алексей Архиповский, Old Fashion, Юрий Новгородский,
+    Ольга Пономарева, Info, Digital Forks, Marat Dakota Band, Jungle Jam, Евгений
+    Ламба Трио, Кафе, Азагра
+  club_id: 1110
+  club_name: Юсуповский сад
+  club_token: yusupovsky-sad
+  city_id: 2
+  extra_bands:
+  - id: 501
+    name: Joakim Tinderholt
+    token: joakim-tinderholt
+  - id: 46
+    name: The Jumping Cats
+    token: jumping-cats
+  - id: 273
+    name: The Blues Gang
+    token: blues-gang
+  - id: 153
+    name: SOBO
+    token: sobo
+  - id: 493
+    name: Евгений Ламба Бэнд
+    token: lamba
+  - id: 109
+    name: The Backstage
+    token: backstage
+  - id: 169
+    name: Marat Dakota Band
+    token: marat-dakota
+  - id: 497
+    name: Ольга Пономарева
+    token: olga-ponomareva
+  - id: 74
+    name: Old Fashion Blues Project
+    token: old-fashion
+  - id: 495
+    name: Jungle Jam
+    token: jungle-jam

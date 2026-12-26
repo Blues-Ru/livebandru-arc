@@ -1,14 +1,15 @@
+- id: 13452
+  date: '2010-11-03'
+  time: '19:00'
+  band_name: Slade (Великобритания)
+  club_id: 342
+  club_name: БКЗ "Октябрьский"
+  club_token: oktyabrsky
+  city_id: 2
 - id: 13757
   date: '2010-11-08'
   time: '19:00'
   band_name: Garou (Канада)
-  club_id: 342
-  club_name: БКЗ "Октябрьский"
-  club_token: oktyabrsky
-- id: 14284
-  date: '2010-12-12'
-  time: '19:00'
-  band_name: Ванесса Мэй (Великобритания)
   club_id: 342
   club_name: БКЗ "Октябрьский"
   club_token: oktyabrsky
@@ -17,6 +18,13 @@
   time: '19:00'
   band_name: 'Asia: Carl Palmer (Emerson, Lake & Palmer, UK), Steve Howe (Yes, UK),
     Jonn Wetton (King Crimson, UK), Geoff Downes (The Buggles, UK)'
+  club_id: 342
+  club_name: БКЗ "Октябрьский"
+  club_token: oktyabrsky
+- id: 14284
+  date: '2010-12-12'
+  time: '19:00'
+  band_name: Ванесса Мэй (Великобритания)
   club_id: 342
   club_name: БКЗ "Октябрьский"
   club_token: oktyabrsky

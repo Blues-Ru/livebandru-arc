@@ -1,11 +1,3 @@
-- id: 5054
-  date: '2005-09-16'
-  band_id: 13
-  band_name: Черный Хлеб и д-р Аграновский
-  band_token: agranovsky
-  club_id: 92
-  club_name: Драйв-кафе Экспедиция
-  club_token: drajv-kafe-ekspeditsiya
 - id: 5067
   date: '2005-09-02'
   band_id: 28
@@ -35,6 +27,14 @@
   band_id: 46
   band_name: The Jumping Cats
   band_token: jumping-cats
+  club_id: 92
+  club_name: Драйв-кафе Экспедиция
+  club_token: drajv-kafe-ekspeditsiya
+- id: 5054
+  date: '2005-09-16'
+  band_id: 13
+  band_name: Черный Хлеб и д-р Аграновский
+  band_token: agranovsky
   club_id: 92
   club_name: Драйв-кафе Экспедиция
   club_token: drajv-kafe-ekspeditsiya
@@ -76,6 +76,14 @@
   club_id: 92
   club_name: Драйв-кафе Экспедиция
   club_token: drajv-kafe-ekspeditsiya
+- id: 5198
+  date: '2005-10-14'
+  band_id: 13
+  band_name: Черный Хлеб и д-р Аграновский
+  band_token: agranovsky
+  club_id: 92
+  club_name: Драйв-кафе Экспедиция
+  club_token: drajv-kafe-ekspeditsiya
 - id: 5121
   date: '2005-10-20'
   band_name: Ваня Жук и Gold-Rush Band
@@ -91,14 +99,15 @@
   club_id: 92
   club_name: Драйв-кафе Экспедиция
   club_token: drajv-kafe-ekspeditsiya
-- id: 5198
-  date: '2005-10-14'
-  band_id: 13
-  band_name: Черный Хлеб и д-р Аграновский
-  band_token: agranovsky
+- id: 5299
+  date: '2005-11-04'
+  band_id: 56
+  band_name: Svet Boogie Band
+  band_token: svet-boogie-band
   club_id: 92
   club_name: Драйв-кафе Экспедиция
   club_token: drajv-kafe-ekspeditsiya
+  city_id: 1
 - id: 5353
   date: '2005-11-11'
   band_id: 13
@@ -107,6 +116,16 @@
   club_id: 92
   club_name: Драйв-кафе Экспедиция
   club_token: drajv-kafe-ekspeditsiya
+- id: 5444
+  date: '2005-12-02'
+  band_id: 56
+  band_name: Svet Boogie Band
+  band_token: svet-boogie-band
+  club_id: 92
+  club_name: Драйв-кафе Экспедиция
+  club_token: drajv-kafe-ekspeditsiya
+  club_name_raw: Драйв-кафе "Экспедиция"
+  city_id: 1
 - id: 5485
   date: '2005-12-09'
   band_id: 13

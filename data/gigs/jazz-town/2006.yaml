@@ -6,19 +6,19 @@
   club_id: 95
   club_name: Jazz Town
   club_token: jazz-town
-- id: 5565
-  date: '2006-01-27'
-  band_id: 19
-  band_name: Dr. Nick
-  band_token: dr-nick
-  club_id: 95
-  club_name: Jazz Town
-  club_token: jazz-town
 - id: 5604
   date: '2006-01-17'
   band_id: 20
   band_name: Mishouris And His Orchestra
   band_token: mishouris-and-his-orchestra
+  club_id: 95
+  club_name: Jazz Town
+  club_token: jazz-town
+- id: 5565
+  date: '2006-01-27'
+  band_id: 19
+  band_name: Dr. Nick
+  band_token: dr-nick
   club_id: 95
   club_name: Jazz Town
   club_token: jazz-town
@@ -62,14 +62,15 @@
   club_id: 95
   club_name: Jazz Town
   club_token: jazz-town
-- id: 6121
-  date: '2006-06-11'
-  band_id: 4
-  band_name: Stainless Blues Band
-  band_token: stainless
+- id: 6110
+  date: '2006-05-19'
+  band_id: 56
+  band_name: Svet Boogie Band
+  band_token: svet-boogie-band
   club_id: 95
   club_name: Jazz Town
   club_token: jazz-town
+  city_id: 1
 - id: 6124
   date: '2006-05-24'
   band_id: 19
@@ -78,9 +79,11 @@
   club_id: 95
   club_name: Jazz Town
   club_token: jazz-town
-- id: 6215
-  date: '2006-07-01'
-  band_name: Kid Andersen & The Rock Awhile Band
+- id: 6121
+  date: '2006-06-11'
+  band_id: 4
+  band_name: Stainless Blues Band
+  band_token: stainless
   club_id: 95
   club_name: Jazz Town
   club_token: jazz-town
@@ -107,11 +110,25 @@
   club_id: 95
   club_name: Jazz Town
   club_token: jazz-town
+- id: 6215
+  date: '2006-07-01'
+  band_name: Kid Andersen & The Rock Awhile Band
+  club_id: 95
+  club_name: Jazz Town
+  club_token: jazz-town
 - id: 6306
   date: '2006-07-19'
   band_id: 19
   band_name: Dr. Nick
   band_token: dr-nick
+  club_id: 95
+  club_name: Jazz Town
+  club_token: jazz-town
+- id: 6372
+  date: '2006-07-29'
+  band_id: 56
+  band_name: Svet Boogie Band
+  band_token: svet-boogie-band
   club_id: 95
   club_name: Jazz Town
   club_token: jazz-town
@@ -131,11 +148,11 @@
   club_id: 95
   club_name: Jazz Town
   club_token: jazz-town
-- id: 6372
-  date: '2006-07-29'
-  band_id: 56
-  band_name: Svet Boogie Band
-  band_token: svet-boogie-band
+- id: 6497
+  date: '2006-08-30'
+  band_id: 19
+  band_name: Dr. Nick
+  band_token: dr-nick
   club_id: 95
   club_name: Jazz Town
   club_token: jazz-town
@@ -152,14 +169,6 @@
   band_id: 60
   band_name: Петрович & Hot Rod Band
   band_token: petrovich
-  club_id: 95
-  club_name: Jazz Town
-  club_token: jazz-town
-- id: 6497
-  date: '2006-08-30'
-  band_id: 19
-  band_name: Dr. Nick
-  band_token: dr-nick
   club_id: 95
   club_name: Jazz Town
   club_token: jazz-town
@@ -204,17 +213,17 @@
   club_name: Jazz Town
   club_token: jazz-town
   price: 300 руб.
+- id: 6703
+  date: '2006-10-27'
+  band_name: Wolf Mail (USA) и Арсен Шомахов
+  club_id: 95
+  club_name: Jazz Town
+  club_token: jazz-town
 - id: 6701
   date: '2006-11-04'
   band_id: 60
   band_name: Петрович & Hot Rod Band
   band_token: petrovich
-  club_id: 95
-  club_name: Jazz Town
-  club_token: jazz-town
-- id: 6703
-  date: '2006-10-27'
-  band_name: Wolf Mail (USA) и Арсен Шомахов
   club_id: 95
   club_name: Jazz Town
   club_token: jazz-town

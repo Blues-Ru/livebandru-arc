@@ -35,6 +35,25 @@
   - id: 422
     name: Slow Roll
     token: slow-roll
+- id: 21751
+  date: '2011-09-11'
+  time: '19:00'
+  band_name: Animals' Session, Crossfire, Sauce Boogie, Ivan Blues, Сергей Курек (Беларусь),
+    Григорий Махно, Александр Кузнецов, Max Tavrichesky и многие другие.
+  club_id: 458
+  club_name: Портер
+  club_token: porter
+  club_name_raw: Портер,м.Контрактовая пл.,ул.Константиновская 2а, porter.com.ua
+  city_id: 16
+  price: 30 грн.
+  comments: "Большой блюз джем\r\nblues-ukraine.livejournal.com"
+  extra_bands:
+  - id: 167
+    name: Макс Таврический
+    token: max-tavrichesky
+  - id: 291
+    name: Ivan Блюz
+    token: ivan-blyuz
 - id: 23341
   date: '2011-11-27'
   time: '19:00'

@@ -1,0 +1,40 @@
+- id: 3301
+  date: '2004-04-10'
+  band_id: 19
+  band_name: Dr. Nick
+  band_token: dr-nick
+  club_id: 1039
+  club_name: Мир приключений
+  club_token: mir-priklyuchenii
+  club_name_raw: '"Мир приключений" (Старый Арбат 20)'
+  city_id: 1
+- id: 3533
+  date: '2004-06-17'
+  band_name: Второе дыхание
+  club_id: 1039
+  club_name: Мир приключений
+  club_token: mir-priklyuchenii
+  club_name_raw: Мир Приключений (Старый Арбат, 20)
+  city_id: 1
+- id: 3632
+  date: '2004-08-01'
+  band_id: 19
+  band_name: Dr. Nick
+  band_token: dr-nick
+  club_id: 1039
+  club_name: Мир приключений
+  club_token: mir-priklyuchenii
+  club_name_raw: Мир Приключений (Арбат, 20)
+  city_id: 1
+  price: 250 р
+- id: 3744
+  date: '2004-10-07'
+  band_id: 55
+  band_name: Life-n-Joy Оксаны Кочубей
+  band_token: life-n-joy-oksany-kochubej
+  club_id: 1039
+  club_name: Мир приключений
+  club_token: mir-priklyuchenii
+  club_name_raw: '"Мир приключений"'
+  city_id: 1
+  price: 150 руб.

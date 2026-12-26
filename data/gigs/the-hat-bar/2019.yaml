@@ -1,19 +1,26 @@
-- id: 76373
-  date: '2019-01-10'
-  time: '21:00'
-  band_name: Jazz Jam. New Age Generation
+- id: 76371
+  date: '2019-01-02'
+  time: '22:00'
+  band_name: Jazz Jam
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
-- id: 76374
-  date: '2019-01-17'
-  time: '21:00'
-  band_name: Jazz Jam. New Age Generation
+- id: 76372
+  date: '2019-01-03'
+  time: '22:00'
+  band_name: Jazz Jam
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
 - id: 76377
   date: '2019-01-04'
+  time: '22:00'
+  band_name: Jazz Jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 76378
+  date: '2019-01-05'
   time: '22:00'
   band_name: Jazz Jam
   club_id: 852
@@ -47,8 +54,22 @@
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
+- id: 76373
+  date: '2019-01-10'
+  time: '21:00'
+  band_name: Jazz Jam. New Age Generation
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
 - id: 76383
   date: '2019-01-11'
+  time: '22:00'
+  band_name: Jazz Jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 76384
+  date: '2019-01-12'
   time: '22:00'
   band_name: Jazz Jam
   club_id: 852
@@ -79,6 +100,13 @@
   date: '2019-01-16'
   time: '22:00'
   band_name: Jazz Jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 76374
+  date: '2019-01-17'
+  time: '21:00'
+  band_name: Jazz Jam. New Age Generation
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
@@ -124,6 +152,13 @@
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
+- id: 76375
+  date: '2019-01-24'
+  time: '21:00'
+  band_name: Jazz Jam. New Age Generation
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
 - id: 76395
   date: '2019-01-25'
   time: '22:00'
@@ -166,34 +201,6 @@
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
-- id: 76401
-  date: '2019-02-01'
-  time: '22:00'
-  band_name: Jazz Jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 76372
-  date: '2019-01-03'
-  time: '22:00'
-  band_name: Jazz Jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 76371
-  date: '2019-01-02'
-  time: '22:00'
-  band_name: Jazz Jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 76375
-  date: '2019-01-24'
-  time: '21:00'
-  band_name: Jazz Jam. New Age Generation
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
 - id: 76376
   date: '2019-01-31'
   time: '21:00'
@@ -201,53 +208,13 @@
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
-- id: 76378
-  date: '2019-01-05'
+- id: 76401
+  date: '2019-02-01'
   time: '22:00'
   band_name: Jazz Jam
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
-- id: 76384
-  date: '2019-01-12'
-  time: '22:00'
-  band_name: Jazz Jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 76990
-  date: '2019-02-14'
-  time: '21:00'
-  band_name: Jazz Jam @ Шляпа. New Age Generation
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-  extra_bands:
-  - id: 773
-    name: Jazz Jam @ Шляпа
-    token: the-hat-jazz-jam
-- id: 76991
-  date: '2019-02-21'
-  time: '21:00'
-  band_name: Jazz Jam @ Шляпа. New Age Generation
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-  extra_bands:
-  - id: 773
-    name: Jazz Jam @ Шляпа
-    token: the-hat-jazz-jam
-- id: 76992
-  date: '2019-02-28'
-  time: '21:00'
-  band_name: Jazz Jam @ Шляпа. New Age Generation
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-  extra_bands:
-  - id: 773
-    name: Jazz Jam @ Шляпа
-    token: the-hat-jazz-jam
 - id: 76993
   date: '2019-02-02'
   time: '22:00'
@@ -273,6 +240,35 @@
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
+- id: 76996
+  date: '2019-02-05'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 76997
+  date: '2019-02-06'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 76989
+  date: '2019-02-07'
+  time: '21:00'
+  band_name: Jazz Jam @ Шляпа. New Age Generation
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  extra_bands:
+  - id: 773
+    name: Jazz Jam @ Шляпа
+    token: the-hat-jazz-jam
 - id: 76998
   date: '2019-02-08'
   time: '22:00'
@@ -327,44 +323,8 @@
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
-- id: 77004
-  date: '2019-02-15'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 77012
-  date: '2019-02-24'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 77015
-  date: '2019-02-27'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 77016
-  date: '2019-03-01'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 76989
-  date: '2019-02-07'
+- id: 76990
+  date: '2019-02-14'
   time: '21:00'
   band_name: Jazz Jam @ Шляпа. New Age Generation
   club_id: 852
@@ -374,17 +334,8 @@
   - id: 773
     name: Jazz Jam @ Шляпа
     token: the-hat-jazz-jam
-- id: 76996
-  date: '2019-02-05'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 76997
-  date: '2019-02-06'
+- id: 77004
+  date: '2019-02-15'
   time: '22:00'
   band_id: 773
   band_name: Jazz Jam @ Шляпа
@@ -437,6 +388,17 @@
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
+- id: 76991
+  date: '2019-02-21'
+  time: '21:00'
+  band_name: Jazz Jam @ Шляпа. New Age Generation
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  extra_bands:
+  - id: 773
+    name: Jazz Jam @ Шляпа
+    token: the-hat-jazz-jam
 - id: 77010
   date: '2019-02-22'
   time: '22:00'
@@ -448,6 +410,15 @@
   club_token: the-hat-bar
 - id: 77011
   date: '2019-02-23'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 77012
+  date: '2019-02-24'
   time: '22:00'
   band_id: 773
   band_name: Jazz Jam @ Шляпа
@@ -473,6 +444,1038 @@
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
+- id: 77015
+  date: '2019-02-27'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 76992
+  date: '2019-02-28'
+  time: '21:00'
+  band_name: Jazz Jam @ Шляпа. New Age Generation
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  extra_bands:
+  - id: 773
+    name: Jazz Jam @ Шляпа
+    token: the-hat-jazz-jam
+- id: 77016
+  date: '2019-03-01'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 77541
+  date: '2019-03-02'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77542
+  date: '2019-03-03'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77543
+  date: '2019-03-04'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77544
+  date: '2019-03-05'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77545
+  date: '2019-03-06'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77546
+  date: '2019-03-07'
+  time: '21:00'
+  band_name: Jazz Jam @ Шляпа. New Age Generation
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+  extra_bands:
+  - id: 773
+    name: Jazz Jam @ Шляпа
+    token: the-hat-jazz-jam
+- id: 77547
+  date: '2019-03-08'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77548
+  date: '2019-03-09'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77549
+  date: '2019-03-10'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77550
+  date: '2019-03-11'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77551
+  date: '2019-03-12'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77552
+  date: '2019-03-13'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77553
+  date: '2019-03-14'
+  time: '21:00'
+  band_name: Jazz Jam @ Шляпа. New Age Generation
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+  extra_bands:
+  - id: 773
+    name: Jazz Jam @ Шляпа
+    token: the-hat-jazz-jam
+- id: 77554
+  date: '2019-03-15'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77555
+  date: '2019-03-16'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77556
+  date: '2019-03-17'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77557
+  date: '2019-03-18'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77558
+  date: '2019-03-19'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77559
+  date: '2019-03-20'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77560
+  date: '2019-03-21'
+  time: '21:00'
+  band_name: Jazz Jam @ Шляпа. New Age Generation
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+  extra_bands:
+  - id: 773
+    name: Jazz Jam @ Шляпа
+    token: the-hat-jazz-jam
+- id: 77561
+  date: '2019-03-22'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77562
+  date: '2019-03-23'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77563
+  date: '2019-03-24'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77564
+  date: '2019-03-25'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77565
+  date: '2019-03-26'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77566
+  date: '2019-03-27'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77567
+  date: '2019-03-28'
+  time: '21:00'
+  band_name: Jazz Jam @ Шляпа. New Age Generation
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+  extra_bands:
+  - id: 773
+    name: Jazz Jam @ Шляпа
+    token: the-hat-jazz-jam
+- id: 77568
+  date: '2019-03-29'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77569
+  date: '2019-03-30'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 77570
+  date: '2019-03-31'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78128
+  date: '2019-04-01'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78129
+  date: '2019-04-02'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78130
+  date: '2019-04-03'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78131
+  date: '2019-04-04'
+  time: '21:00'
+  band_name: Jazz Jam @ Шляпа. New Age Generation
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+  extra_bands:
+  - id: 773
+    name: Jazz Jam @ Шляпа
+    token: the-hat-jazz-jam
+- id: 78132
+  date: '2019-04-05'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78133
+  date: '2019-04-06'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78134
+  date: '2019-04-07'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78135
+  date: '2019-04-08'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78136
+  date: '2019-04-09'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78137
+  date: '2019-04-10'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78138
+  date: '2019-04-11'
+  time: '21:00'
+  band_name: Jazz Jam @ Шляпа. New Age Generation
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+  extra_bands:
+  - id: 773
+    name: Jazz Jam @ Шляпа
+    token: the-hat-jazz-jam
+- id: 78139
+  date: '2019-04-12'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78140
+  date: '2019-04-13'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78141
+  date: '2019-04-14'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78142
+  date: '2019-04-15'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78143
+  date: '2019-04-16'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78144
+  date: '2019-04-17'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78145
+  date: '2019-04-18'
+  time: '21:00'
+  band_name: Jazz Jam @ Шляпа. New Age Generation
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+  extra_bands:
+  - id: 773
+    name: Jazz Jam @ Шляпа
+    token: the-hat-jazz-jam
+- id: 78146
+  date: '2019-04-19'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78147
+  date: '2019-04-20'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78148
+  date: '2019-04-21'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78149
+  date: '2019-04-22'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78150
+  date: '2019-04-23'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78151
+  date: '2019-04-24'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78152
+  date: '2019-04-25'
+  time: '21:00'
+  band_name: Jazz Jam @ Шляпа. New Age Generation
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+  extra_bands:
+  - id: 773
+    name: Jazz Jam @ Шляпа
+    token: the-hat-jazz-jam
+- id: 78153
+  date: '2019-04-26'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78154
+  date: '2019-04-27'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78155
+  date: '2019-04-28'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78156
+  date: '2019-04-29'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78157
+  date: '2019-04-30'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78745
+  date: '2019-05-01'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78746
+  date: '2019-05-02'
+  time: '21:00'
+  band_name: Jazz Jam @ Шляпа. New Age Generation
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+  extra_bands:
+  - id: 773
+    name: Jazz Jam @ Шляпа
+    token: the-hat-jazz-jam
+- id: 78747
+  date: '2019-05-03'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78748
+  date: '2019-05-04'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78749
+  date: '2019-05-05'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78750
+  date: '2019-05-06'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78751
+  date: '2019-05-07'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78752
+  date: '2019-05-08'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78753
+  date: '2019-05-09'
+  time: '21:00'
+  band_name: Jazz Jam @ Шляпа. New Age Generation
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+  extra_bands:
+  - id: 773
+    name: Jazz Jam @ Шляпа
+    token: the-hat-jazz-jam
+- id: 78754
+  date: '2019-05-10'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78755
+  date: '2019-05-11'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78756
+  date: '2019-05-12'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78757
+  date: '2019-05-13'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78758
+  date: '2019-05-14'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78759
+  date: '2019-05-15'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78760
+  date: '2019-05-16'
+  time: '21:00'
+  band_name: Jazz Jam @ Шляпа. New Age Generation
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+  extra_bands:
+  - id: 773
+    name: Jazz Jam @ Шляпа
+    token: the-hat-jazz-jam
+- id: 78761
+  date: '2019-05-17'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78762
+  date: '2019-05-18'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78763
+  date: '2019-05-19'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78764
+  date: '2019-05-20'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78765
+  date: '2019-05-21'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78766
+  date: '2019-05-22'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78767
+  date: '2019-05-23'
+  time: '21:00'
+  band_name: Jazz Jam @ Шляпа. New Age Generation
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+  extra_bands:
+  - id: 773
+    name: Jazz Jam @ Шляпа
+    token: the-hat-jazz-jam
+- id: 78768
+  date: '2019-05-24'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78769
+  date: '2019-05-25'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78770
+  date: '2019-05-26'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78771
+  date: '2019-05-27'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78772
+  date: '2019-05-28'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
+- id: 78773
+  date: '2019-05-29'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  club_name_raw: The Hat
+  city_id: 2
 - id: 78774
   date: '2019-05-30'
   time: '21:00'
@@ -486,107 +1489,6 @@
     token: the-hat-jazz-jam
 - id: 78775
   date: '2019-05-31'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 79850
-  date: '2019-07-21'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 79246
-  date: '2019-06-21'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 79247
-  date: '2019-06-22'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 79248
-  date: '2019-06-23'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 79249
-  date: '2019-06-24'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 79250
-  date: '2019-06-25'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 79251
-  date: '2019-06-26'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 79252
-  date: '2019-06-27'
-  time: '21:00'
-  band_name: Jazz Jam @ Шляпа. New Age Generation
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-  extra_bands:
-  - id: 773
-    name: Jazz Jam @ Шляпа
-    token: the-hat-jazz-jam
-- id: 79253
-  date: '2019-06-28'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 79254
-  date: '2019-06-29'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 79255
-  date: '2019-06-30'
   time: '22:00'
   band_id: 773
   band_name: Jazz Jam @ Шляпа
@@ -780,6 +1682,98 @@
   - id: 773
     name: Jazz Jam @ Шляпа
     token: the-hat-jazz-jam
+- id: 79246
+  date: '2019-06-21'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 79247
+  date: '2019-06-22'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 79248
+  date: '2019-06-23'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 79249
+  date: '2019-06-24'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 79250
+  date: '2019-06-25'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 79251
+  date: '2019-06-26'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 79252
+  date: '2019-06-27'
+  time: '21:00'
+  band_name: Jazz Jam @ Шляпа. New Age Generation
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  extra_bands:
+  - id: 773
+    name: Jazz Jam @ Шляпа
+    token: the-hat-jazz-jam
+- id: 79253
+  date: '2019-06-28'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 79254
+  date: '2019-06-29'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 79255
+  date: '2019-06-30'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
 - id: 79829
   date: '2019-07-01'
   time: '22:00'
@@ -959,6 +1953,15 @@
   club_token: the-hat-bar
 - id: 79848
   date: '2019-07-20'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 79850
+  date: '2019-07-21'
   time: '22:00'
   band_id: 773
   band_name: Jazz Jam @ Шляпа
@@ -1347,98 +2350,6 @@
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
-- id: 80991
-  date: '2019-09-21'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 80992
-  date: '2019-09-22'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 80993
-  date: '2019-09-23'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 80994
-  date: '2019-09-24'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 80995
-  date: '2019-09-25'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 80996
-  date: '2019-09-26'
-  time: '21:00'
-  band_name: Jazz Jam @ Шляпа. New Age Generation
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-  extra_bands:
-  - id: 773
-    name: Jazz Jam @ Шляпа
-    token: the-hat-jazz-jam
-- id: 80997
-  date: '2019-09-27'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 80998
-  date: '2019-09-28'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 80999
-  date: '2019-09-29'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 81000
-  date: '2019-09-30'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
 - id: 80971
   date: '2019-09-01'
   time: '22:00'
@@ -1625,8 +2536,8 @@
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
-- id: 81654
-  date: '2019-10-08'
+- id: 80991
+  date: '2019-09-21'
   time: '22:00'
   band_id: 773
   band_name: Jazz Jam @ Шляпа
@@ -1634,8 +2545,8 @@
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
-- id: 81656
-  date: '2019-10-09'
+- id: 80992
+  date: '2019-09-22'
   time: '22:00'
   band_id: 773
   band_name: Jazz Jam @ Шляпа
@@ -1643,8 +2554,35 @@
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
-- id: 81658
-  date: '2019-10-10'
+- id: 80993
+  date: '2019-09-23'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 80994
+  date: '2019-09-24'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 80995
+  date: '2019-09-25'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 80996
+  date: '2019-09-26'
   time: '21:00'
   band_name: Jazz Jam @ Шляпа. New Age Generation
   club_id: 852
@@ -1654,8 +2592,8 @@
   - id: 773
     name: Jazz Jam @ Шляпа
     token: the-hat-jazz-jam
-- id: 81660
-  date: '2019-10-11'
+- id: 80997
+  date: '2019-09-27'
   time: '22:00'
   band_id: 773
   band_name: Jazz Jam @ Шляпа
@@ -1663,8 +2601,8 @@
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
-- id: 81662
-  date: '2019-10-12'
+- id: 80998
+  date: '2019-09-28'
   time: '22:00'
   band_id: 773
   band_name: Jazz Jam @ Шляпа
@@ -1672,8 +2610,8 @@
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
-- id: 81663
-  date: '2019-10-13'
+- id: 80999
+  date: '2019-09-29'
   time: '22:00'
   band_id: 773
   band_name: Jazz Jam @ Шляпа
@@ -1681,17 +2619,8 @@
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
-- id: 81664
-  date: '2019-10-14'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 81670
-  date: '2019-10-20'
+- id: 81000
+  date: '2019-09-30'
   time: '22:00'
   band_id: 773
   band_name: Jazz Jam @ Шляпа
@@ -1764,6 +2693,71 @@
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
+- id: 81654
+  date: '2019-10-08'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 81656
+  date: '2019-10-09'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 81658
+  date: '2019-10-10'
+  time: '21:00'
+  band_name: Jazz Jam @ Шляпа. New Age Generation
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+  extra_bands:
+  - id: 773
+    name: Jazz Jam @ Шляпа
+    token: the-hat-jazz-jam
+- id: 81660
+  date: '2019-10-11'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 81662
+  date: '2019-10-12'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 81663
+  date: '2019-10-13'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 81664
+  date: '2019-10-14'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
 - id: 81665
   date: '2019-10-15'
   time: '22:00'
@@ -1804,6 +2798,15 @@
   club_token: the-hat-bar
 - id: 81669
   date: '2019-10-19'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 81670
+  date: '2019-10-20'
   time: '22:00'
   band_id: 773
   band_name: Jazz Jam @ Шляпа
@@ -1959,6 +2962,15 @@
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
+- id: 82169
+  date: '2019-11-06'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
 - id: 82170
   date: '2019-11-07'
   time: '21:00'
@@ -2089,15 +3101,6 @@
   club_id: 852
   club_name: The Hat Bar
   club_token: the-hat-bar
-- id: 82169
-  date: '2019-11-06'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
 - id: 82184
   date: '2019-11-21'
   time: '21:00'
@@ -2185,15 +3188,6 @@
   club_token: the-hat-bar
 - id: 82193
   date: '2019-11-30'
-  time: '22:00'
-  band_id: 773
-  band_name: Jazz Jam @ Шляпа
-  band_token: the-hat-jazz-jam
-  club_id: 852
-  club_name: The Hat Bar
-  club_token: the-hat-bar
-- id: 82686
-  date: '2019-12-28'
   time: '22:00'
   band_id: 773
   band_name: Jazz Jam @ Шляпа
@@ -2445,6 +3439,15 @@
     token: the-hat-jazz-jam
 - id: 82685
   date: '2019-12-27'
+  time: '22:00'
+  band_id: 773
+  band_name: Jazz Jam @ Шляпа
+  band_token: the-hat-jazz-jam
+  club_id: 852
+  club_name: The Hat Bar
+  club_token: the-hat-bar
+- id: 82686
+  date: '2019-12-28'
   time: '22:00'
   band_id: 773
   band_name: Jazz Jam @ Шляпа

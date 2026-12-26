@@ -1,3 +1,21 @@
+- id: 3127
+  date: '2004-02-05'
+  band_id: 50
+  band_name: USB
+  band_token: usb
+  club_id: 78
+  club_name: Паровоз
+  club_token: parovoz
+  city_id: 1
+- id: 3128
+  date: '2004-02-12'
+  band_id: 13
+  band_name: Черный Хлеб и д-р Аграновский
+  band_token: agranovsky
+  club_id: 78
+  club_name: Паровоз
+  club_token: parovoz
+  city_id: 1
 - id: 3153
   date: '2004-02-12'
   band_id: 26
@@ -6,6 +24,22 @@
   club_id: 78
   club_name: Паровоз
   club_token: parovoz
+- id: 3129
+  date: '2004-02-19'
+  band_id: 28
+  band_name: Станция Мир
+  band_token: st-mir
+  club_id: 78
+  club_name: Паровоз
+  club_token: parovoz
+  city_id: 1
+- id: 3130
+  date: '2004-02-26'
+  band_name: Blues Hummer Band Николая Садикова.
+  club_id: 78
+  club_name: Паровоз
+  club_token: parovoz
+  city_id: 1
 - id: 3205
   date: '2004-03-25'
   band_id: 54

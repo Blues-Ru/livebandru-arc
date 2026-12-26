@@ -1,3 +1,35 @@
+- id: 15651
+  date: '2011-02-22'
+  time: '21:00'
+  band_name: Пикник
+  club_id: 411
+  club_name: А2
+  club_token: a2
+  city_id: 1
+- id: 16051
+  date: '2011-03-04'
+  time: '21:00'
+  band_name: Браво
+  club_id: 411
+  club_name: А2
+  club_token: a2
+  city_id: 1
+- id: 16090
+  date: '2011-03-06'
+  time: '19:00'
+  band_name: Shantel (Германия)
+  club_id: 411
+  club_name: А2
+  club_token: a2
+  city_id: 1
+- id: 16116
+  date: '2011-03-07'
+  time: '21:00'
+  band_name: Мельница
+  club_id: 411
+  club_name: А2
+  club_token: a2
+  city_id: 1
 - id: 16130
   date: '2011-03-08'
   time: '21:00'
@@ -14,22 +46,15 @@
   club_id: 411
   club_name: А2
   club_token: a2
-- id: 16724
-  date: '2011-03-23'
+- id: 16713
+  date: '2011-03-22'
   time: '21:00'
   band_name: Ленинград
   club_id: 411
   club_name: А2
   club_token: a2
-- id: 16808
-  date: '2011-03-26'
-  time: '21:00'
-  band_name: Interpol (США)
-  club_id: 411
-  club_name: А2
-  club_token: a2
-- id: 16713
-  date: '2011-03-22'
+- id: 16724
+  date: '2011-03-23'
   time: '21:00'
   band_name: Ленинград
   club_id: 411
@@ -39,6 +64,13 @@
   date: '2011-03-25'
   time: '21:00'
   band_name: Машина времени
+  club_id: 411
+  club_name: А2
+  club_token: a2
+- id: 16808
+  date: '2011-03-26'
+  time: '21:00'
+  band_name: Interpol (США)
   club_id: 411
   club_name: А2
   club_token: a2

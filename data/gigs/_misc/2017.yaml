@@ -1,11 +1,3 @@
-- id: 64661
-  date: '2017-04-16'
-  time: '18:00'
-  band_id: 120
-  band_name: Wolf Mail
-  band_token: wolf-mail
-  club_name: ДК Алюминщик
-  city_id: 55
 - id: 64648
   date: '2017-04-22'
   time: '20:00'
@@ -41,36 +33,6 @@
   band_name: Трио Леонид Винцкевич - Стив Кершоу - Николай Винцкевич (Россия-Великобритания)
   club_name: Студия авторской обуви Coddex Hand Made
   city_id: 54
-- id: 63147
-  date: '2017-02-04'
-  band_name: Dr. Nick, винилка Doobie Brothers
-  club_name: shamrock Королев
-  city_id: 1
-  price: бесплатный
-  extra_bands:
-  - id: 19
-    name: Dr. Nick
-    token: dr-nick
-- id: 63154
-  date: '2017-02-18'
-  band_name: Dr. Nick, винилка Doors
-  club_name: Shamrock Королев
-  city_id: 1
-  price: бесплатный
-  extra_bands:
-  - id: 19
-    name: Dr. Nick
-    token: dr-nick
-- id: 63157
-  date: '2017-02-24'
-  band_name: Dr. Nick, винилка Black Sabbath
-  club_name: Shamrock Королев
-  city_id: 1
-  price: бесплатный
-  extra_bands:
-  - id: 19
-    name: Dr. Nick
-    token: dr-nick
 - id: 63094
   date: '2017-01-26'
   time: '19:30'
@@ -92,25 +54,6 @@
   band_name: Трио Леонид Винцкевич - Стив Кершоу - Николай Винцкевич (Россия-Великобритания)
   club_name: Дом Балтрушайтиса (культурный центр Литовской Республики)
   city_id: 1
-- id: 63150
-  date: '2017-02-11'
-  band_name: Dr. Nick, винилка Rolling Stones
-  club_name: Shamrock Королев
-  city_id: 1
-  price: бесплатный
-  extra_bands:
-  - id: 19
-    name: Dr. Nick
-    token: dr-nick
-- id: 63597
-  date: '2017-02-22'
-  time: '22:00'
-  band_id: 415
-  band_name: The Sound Trail
-  band_token: the-sound-trail
-  club_name: Connolly Station Irish Pub
-  city_id: 1
-  price: бесплатный
 - id: 63826
   date: '2017-03-25'
   time: '19:00'
@@ -150,40 +93,6 @@
   band_token: wolf-mail
   club_name: КЗ Сибирь
   city_id: 40
-- id: 65253
-  date: '2017-05-19'
-  time: '19:00'
-  band_name: 'Квартет Ильи Филиппова (фортепиано): Павел Орлов (контрабас), Юрий Сабитов
-    (труба), Леонид Ольховский (барабаны)'
-  club_name: Муниципальный концертный зал органной и камерной музыки
-  city_id: 28
-- id: 65379
-  date: '2017-05-05'
-  time: '22:00'
-  band_id: 415
-  band_name: The Sound Trail
-  band_token: the-sound-trail
-  club_name: Connolly station pub
-  city_id: 1
-  price: бесплатный
-- id: 65562
-  date: '2017-06-08'
-  time: '20:00'
-  band_id: 727
-  band_name: Reflections Duo
-  band_token: reflections-duo
-  club_name: Emporio Cafe
-  city_id: 1
-  comments: Финал Мультиформатного фестиваля "Emporio Music Fest"
-- id: 66057
-  date: '2017-06-10'
-  time: '22:30'
-  band_id: 415
-  band_name: The Sound Trail
-  band_token: the-sound-trail
-  club_name: Connolly station pub
-  city_id: 1
-  price: бесплатный
 - id: 66283
   date: '2017-07-06'
   time: '19:00'
@@ -289,15 +198,6 @@
   - id: 145
     name: Felix Lahuti & Funky Land
     token: felix-lahuti
-- id: 67772
-  date: '2017-09-20'
-  time: '20:00'
-  band_id: 390
-  band_name: Cross B Band
-  band_token: cross-b-band
-  club_name: TNT Rock club Революционная, 9
-  city_id: 17
-  price: бесплатный
 - id: 67774
   date: '2017-09-30'
   time: '20:00'
@@ -366,46 +266,3 @@
   - id: 478
     name: Трио Олега Бутмана
     token: o-butman-trio
-- id: 69212
-  date: '2017-11-29'
-  time: '20:00'
-  band_id: 390
-  band_name: Cross B Band
-  band_token: cross-b-band
-  club_name: Tnt Rock club Революционная, 9
-  city_id: 17
-  price: бесплатный
-- id: 69787
-  date: '2017-12-17'
-  time: '18:00'
-  band_name: Bee Celtic, Вэлладей. "Хулиганские конкурсы и новогодние подарки"
-  club_name: Байконур
-  city_id: 2
-- id: 69765
-  date: '2017-12-09'
-  time: '21:00'
-  band_name: 'ZebraWood Blues Band, Адрес клуба: 4-ая Красноармейская, 12'
-  club_name: Husky Bar
-  city_id: 2
-  price: бесплатный
-  extra_bands:
-  - id: 730
-    name: ZebraWood Blues Band
-    token: zebrawood
-- id: 69806
-  date: '2017-12-13'
-  time: '20:00'
-  band_id: 390
-  band_name: Cross B Band
-  band_token: cross-b-band
-  club_name: Tnt rock club Революционная, 9
-  city_id: 17
-  price: бесплатный
-- id: 69807
-  date: '2017-12-15'
-  time: '20:00'
-  band_name: '"Любовь и рок-н-ролл" (Ольга Коваленко и Анна Штейн - вокал, Геннадий
-    Выборов - гитара). Каверы'
-  club_name: Заводные яйца
-  city_id: 2
-  price: Шляпный сбор по желанию

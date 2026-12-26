@@ -1,3 +1,14 @@
+- id: 34762
+  date: '2013-03-15'
+  time: '21:00'
+  band_id: 63
+  band_name: Вадим Иващенко и The Boneshakers
+  band_token: ivaschenko
+  club_id: 687
+  club_name: Leroy
+  club_token: leroy
+  club_name_raw: Leroy (Одинцово)
+  city_id: 1
 - id: 35401
   date: '2013-04-19'
   time: '21:00'
@@ -12,6 +23,15 @@
   band_id: 599
   band_name: Blues Company
   band_token: blues-company
+  club_id: 687
+  club_name: Leroy
+  club_token: leroy
+- id: 39126
+  date: '2013-10-11'
+  time: '20:00'
+  band_id: 167
+  band_name: Макс Таврический
+  band_token: max-tavrichesky
   club_id: 687
   club_name: Leroy
   club_token: leroy
@@ -34,15 +54,6 @@
   band_id: 607
   band_name: Franck Ash
   band_token: franck-ash
-  club_id: 687
-  club_name: Leroy
-  club_token: leroy
-- id: 39126
-  date: '2013-10-11'
-  time: '20:00'
-  band_id: 167
-  band_name: Макс Таврический
-  band_token: max-tavrichesky
   club_id: 687
   club_name: Leroy
   club_token: leroy

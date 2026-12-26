@@ -1,7 +1,41 @@
+- id: 18974
+  date: '2011-05-12'
+  time: '20:00'
+  band_id: 190
+  band_name: Azagra Blues Band
+  band_token: azagra-blues
+  club_id: 449
+  club_name: Glastonberry Pub
+  club_token: glastonberry
+  club_name_raw: Glastonberry
+  city_id: 1
+- id: 18975
+  date: '2011-05-12'
+  time: '22:00'
+  band_name: Jimi
+  club_id: 449
+  club_name: Glastonberry Pub
+  club_token: glastonberry
+  club_name_raw: Glastonberry
+  city_id: 1
+- id: 19303
+  date: '2011-05-18'
+  time: '20:00'
+  band_name: Bingo Paprika
+  club_id: 449
+  club_name: Glastonberry Pub
+  club_token: glastonberry
 - id: 19315
   date: '2011-05-20'
   time: '19:00'
   band_name: Rain Drops
+  club_id: 449
+  club_name: Glastonberry Pub
+  club_token: glastonberry
+- id: 19320
+  date: '2011-05-20'
+  time: '21:00'
+  band_name: Тайм-аут
   club_id: 449
   club_name: Glastonberry Pub
   club_token: glastonberry
@@ -19,6 +53,16 @@
   club_id: 449
   club_name: Glastonberry Pub
   club_token: glastonberry
+- id: 19415
+  date: '2011-05-26'
+  time: '20:00'
+  band_id: 255
+  band_name: Ирина Сурина
+  band_token: irina-surina
+  club_id: 449
+  club_name: Glastonberry Pub
+  club_token: glastonberry
+  price: 300 руб.
 - id: 19417
   date: '2011-05-27'
   time: '19:00'
@@ -39,26 +83,12 @@
   club_name: Glastonberry Pub
   club_token: glastonberry
   price: 300 руб.
-- id: 19303
-  date: '2011-05-18'
-  time: '20:00'
-  band_name: Bingo Paprika
-  club_id: 449
-  club_name: Glastonberry Pub
-  club_token: glastonberry
-- id: 19320
-  date: '2011-05-20'
+- id: 20612
+  date: '2011-06-30'
   time: '21:00'
-  band_name: Тайм-аут
-  club_id: 449
-  club_name: Glastonberry Pub
-  club_token: glastonberry
-- id: 19415
-  date: '2011-05-26'
-  time: '20:00'
-  band_id: 255
-  band_name: Ирина Сурина
-  band_token: irina-surina
+  band_id: 405
+  band_name: White Hound Blues Band
+  band_token: whbb
   club_id: 449
   club_name: Glastonberry Pub
   club_token: glastonberry
@@ -73,35 +103,6 @@
   club_name: Glastonberry Pub
   club_token: glastonberry
   price: бесплатный
-- id: 20381
-  date: '2011-07-22'
-  time: '21:00'
-  band_id: 107
-  band_name: The Soul Voyager
-  band_token: thesoulvoyager
-  club_id: 449
-  club_name: Glastonberry Pub
-  club_token: glastonberry
-  price: 250 руб.
-- id: 21453
-  date: '2011-09-23'
-  time: '20:00'
-  band_id: 420
-  band_name: Санчилло / Братецкий. Секретная Лаборатория
-  band_token: secret-lab
-  club_id: 449
-  club_name: Glastonberry Pub
-  club_token: glastonberry
-- id: 20612
-  date: '2011-06-30'
-  time: '21:00'
-  band_id: 405
-  band_name: White Hound Blues Band
-  band_token: whbb
-  club_id: 449
-  club_name: Glastonberry Pub
-  club_token: glastonberry
-  price: 300 руб.
 - id: 20624
   date: '2011-07-21'
   time: '21:00'
@@ -112,12 +113,33 @@
   club_name: Glastonberry Pub
   club_token: glastonberry
   price: бесплатный
-- id: 21715
-  date: '2011-09-27'
+- id: 20381
+  date: '2011-07-22'
+  time: '21:00'
+  band_id: 107
+  band_name: The Soul Voyager
+  band_token: thesoulvoyager
+  club_id: 449
+  club_name: Glastonberry Pub
+  club_token: glastonberry
+  price: 250 руб.
+- id: 21119
+  date: '2011-08-11'
+  time: '21:00'
+  band_id: 12
+  band_name: Денис Мажуков и Off Beat
+  band_token: offbeat
+  club_id: 449
+  club_name: Glastonberry Pub
+  club_token: glastonberry
+  club_name_raw: Gastonberry
+  city_id: 1
+- id: 21453
+  date: '2011-09-23'
   time: '20:00'
-  band_id: 77
-  band_name: Алехин & Salt Peanutz
-  band_token: salt-peanutz
+  band_id: 420
+  band_name: Санчилло / Братецкий. Секретная Лаборатория
+  band_token: secret-lab
   club_id: 449
   club_name: Glastonberry Pub
   club_token: glastonberry
@@ -131,6 +153,15 @@
   club_name: Glastonberry Pub
   club_token: glastonberry
   price: Вход бесплатный
+- id: 21715
+  date: '2011-09-27'
+  time: '20:00'
+  band_id: 77
+  band_name: Алехин & Salt Peanutz
+  band_token: salt-peanutz
+  club_id: 449
+  club_name: Glastonberry Pub
+  club_token: glastonberry
 - id: 22047
   date: '2011-10-12'
   time: '20:00'

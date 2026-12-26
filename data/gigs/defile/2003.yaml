@@ -1,5 +1,55 @@
-- id: 2380
-  date: '2003-05-27'
+- id: 2212
+  date: '2003-02-20'
+  band_id: 4
+  band_name: Stainless Blues Band
+  band_token: stainless
+  club_id: 68
+  club_name: Дефиле
+  club_token: defile
+  city_id: 1
+- id: 2269
+  date: '2003-03-20'
+  band_id: 7
+  band_name: Crossroadz
+  band_token: crossroadz
+  club_id: 68
+  club_name: Дефиле
+  club_token: defile
+  club_name_raw: Дефиле (бывший Супер-Пупер)
+  city_id: 1
+- id: 2274
+  date: '2003-03-25'
+  band_name: 'Джем  Home Band - "Banderas Blues Band" "Funk You" Каверкин ,Михеева
+    ,Цыганков ,Ефремова и др. '
+  club_id: 68
+  club_name: Дефиле
+  club_token: defile
+  club_name_raw: Дефиле (D.F)
+  city_id: 1
+  price: 100 руб.
+- id: 2284
+  date: '2003-03-25'
+  band_name: Блюз-Фанковый Джем с участием "Banderas Blues Band" "Funk You" Юрия Каверкина
+    Т.Михеевой А .Цыганкова и др.
+  club_id: 68
+  club_name: Дефиле
+  club_token: defile
+  club_name_raw: '"ДеФиле" Страстной б-р д.5'
+  city_id: 1
+  price: 100 руб.
+- id: 2350
+  date: '2003-04-22'
+  band_id: 39
+  band_name: Banderas Blues Band
+  band_token: banderas
+  club_id: 68
+  club_name: Дефиле
+  club_token: defile
+  club_name_raw: ДеФиле
+  city_id: 1
+  price: 200 руб.
+- id: 2381
+  date: '2003-05-13'
   band_id: 39
   band_name: Banderas Blues Band
   band_token: banderas
@@ -7,8 +57,8 @@
   club_name: Дефиле
   club_token: defile
   price: 150 руб.
-- id: 2381
-  date: '2003-05-13'
+- id: 2380
+  date: '2003-05-27'
   band_id: 39
   band_name: Banderas Blues Band
   band_token: banderas

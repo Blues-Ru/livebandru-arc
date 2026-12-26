@@ -1,10 +1,67 @@
-- id: 15852
-  date: '2011-02-26'
+- id: 15518
+  date: '2011-02-12'
   time: '20:00'
-  band_name: Птичкин лес, Тени на площади
+  band_name: Mealady
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
+  city_id: 2
+- id: 15547
+  date: '2011-02-13'
+  time: '20:00'
+  band_name: Каперусита Роха
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+  city_id: 2
+- id: 15551
+  date: '2011-02-14'
+  time: '20:00'
+  band_name: Диапозитив
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+  city_id: 2
+- id: 15557
+  date: '2011-02-15'
+  time: '19:00'
+  band_name: Sutrama, The Silver Cord
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+  city_id: 2
+- id: 15761
+  date: '2011-02-20'
+  time: '20:00'
+  band_name: Эстер Китс
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+  city_id: 2
+- id: 15773
+  date: '2011-02-21'
+  time: '20:00'
+  band_name: Хельга
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+  city_id: 2
+- id: 15788
+  date: '2011-02-22'
+  time: '19:00'
+  band_name: A.T.M.O.M.
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+  city_id: 2
+- id: 15792
+  date: '2011-02-22'
+  time: '20:00'
+  band_name: Табу на каприз, Двойная сплошная
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+  city_id: 2
 - id: 15798
   date: '2011-02-23'
   time: '20:00'
@@ -16,6 +73,60 @@
   date: '2011-02-24'
   time: '20:00'
   band_name: Джек Лондон бэнд
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+- id: 15832
+  date: '2011-02-25'
+  time: '20:00'
+  band_name: Метанойя
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+  city_id: 2
+- id: 15852
+  date: '2011-02-26'
+  time: '20:00'
+  band_name: Птичкин лес, Тени на площади
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+- id: 15865
+  date: '2011-02-27'
+  time: '20:00'
+  band_name: Джанк
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+  city_id: 2
+- id: 15877
+  date: '2011-02-28'
+  time: '20:00'
+  band_name: Yokи Tokи
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+  city_id: 2
+- id: 15882
+  date: '2011-03-01'
+  time: '20:00'
+  band_name: Опа!
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+  city_id: 2
+- id: 15890
+  date: '2011-03-02'
+  time: '20:00'
+  band_name: Inga fon Grot Jazz
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+  city_id: 2
+- id: 16144
+  date: '2011-03-03'
+  time: '20:00'
+  band_name: Питер's Guitar Jam
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
@@ -40,10 +151,10 @@
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
-- id: 16144
-  date: '2011-03-03'
+- id: 16462
+  date: '2011-03-09'
   time: '20:00'
-  band_name: Питер's Guitar Jam
+  band_name: '1:1'
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
@@ -54,6 +165,13 @@
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
+- id: 16497
+  date: '2011-03-11'
+  time: '20:00'
+  band_name: Случайный выстрел
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
 - id: 16506
   date: '2011-03-12'
   time: '20:00'
@@ -61,17 +179,17 @@
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
+- id: 16519
+  date: '2011-03-13'
+  time: '20:00'
+  band_name: Утопия N и Ольга Счастливая, Настройщики Землетрясений
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
 - id: 16533
   date: '2011-03-14'
   time: '20:00'
   band_name: 'Sound Lovers Sessions: winter edition'
-  club_id: 398
-  club_name: Summer Bar
-  club_token: summer-bar
-- id: 16462
-  date: '2011-03-09'
-  time: '20:00'
-  band_name: '1:1'
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
@@ -89,34 +207,6 @@
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
-- id: 16591
-  date: '2011-03-19'
-  time: '20:00'
-  band_name: Red Square
-  club_id: 398
-  club_name: Summer Bar
-  club_token: summer-bar
-- id: 16497
-  date: '2011-03-11'
-  time: '20:00'
-  band_name: Случайный выстрел
-  club_id: 398
-  club_name: Summer Bar
-  club_token: summer-bar
-- id: 16519
-  date: '2011-03-13'
-  time: '20:00'
-  band_name: Утопия N и Ольга Счастливая, Настройщики Землетрясений
-  club_id: 398
-  club_name: Summer Bar
-  club_token: summer-bar
-- id: 16612
-  date: '2011-03-20'
-  time: '20:00'
-  band_name: Metsur Volde
-  club_id: 398
-  club_name: Summer Bar
-  club_token: summer-bar
 - id: 16568
   date: '2011-03-18'
   time: '20:00'
@@ -124,17 +214,17 @@
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
-- id: 17022
-  date: '2011-03-30'
+- id: 16591
+  date: '2011-03-19'
   time: '20:00'
-  band_name: Система Безопасности
+  band_name: Red Square
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
-- id: 17050
-  date: '2011-04-03'
+- id: 16612
+  date: '2011-03-20'
   time: '20:00'
-  band_name: Батискаф 14
+  band_name: Metsur Volde
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
@@ -166,6 +256,13 @@
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
+- id: 17022
+  date: '2011-03-30'
+  time: '20:00'
+  band_name: Система Безопасности
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
 - id: 17047
   date: '2011-04-02'
   time: '20:00'
@@ -173,17 +270,17 @@
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
+- id: 17050
+  date: '2011-04-03'
+  time: '20:00'
+  band_name: Батискаф 14
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
 - id: 17315
   date: '2011-04-04'
   time: '20:00'
   band_name: Dizzi Heads
-  club_id: 398
-  club_name: Summer Bar
-  club_token: summer-bar
-- id: 17360
-  date: '2011-04-08'
-  time: '20:00'
-  band_name: Легартис
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
@@ -198,6 +295,13 @@
   date: '2011-04-07'
   time: '20:00'
   band_name: КлючЪ
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+- id: 17360
+  date: '2011-04-08'
+  time: '20:00'
+  band_name: Легартис
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
@@ -243,17 +347,17 @@
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
-- id: 17718
-  date: '2011-04-17'
-  time: '20:00'
-  band_name: Женева, Наглосаксы
-  club_id: 398
-  club_name: Summer Bar
-  club_token: summer-bar
 - id: 17693
   date: '2011-04-16'
   time: '20:00'
   band_name: Коктейль
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+- id: 17718
+  date: '2011-04-17'
+  time: '20:00'
+  band_name: Женева, Наглосаксы
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
@@ -303,27 +407,6 @@
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
-- id: 18285
-  date: '2011-04-29'
-  time: '20:00'
-  band_name: Аттракционы Припяти, Kobra Klap
-  club_id: 398
-  club_name: Summer Bar
-  club_token: summer-bar
-- id: 18288
-  date: '2011-04-29'
-  time: '20:00'
-  band_name: Summer Radio
-  club_id: 398
-  club_name: Summer Bar
-  club_token: summer-bar
-- id: 18280
-  date: '2011-04-28'
-  time: '20:00'
-  band_name: Header Place
-  club_id: 398
-  club_name: Summer Bar
-  club_token: summer-bar
 - id: 18255
   date: '2011-04-26'
   time: '20:00'
@@ -338,10 +421,38 @@
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
+- id: 18280
+  date: '2011-04-28'
+  time: '20:00'
+  band_name: Header Place
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+- id: 18285
+  date: '2011-04-29'
+  time: '20:00'
+  band_name: Аттракционы Припяти, Kobra Klap
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+- id: 18288
+  date: '2011-04-29'
+  time: '20:00'
+  band_name: Summer Radio
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
 - id: 18758
   date: '2011-05-05'
   time: '21:00'
   band_name: Дети холода
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+- id: 18765
+  date: '2011-05-05'
+  time: '20:00'
+  band_name: Владимир Порохняк и Антон Запалов
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
@@ -387,10 +498,17 @@
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
-- id: 18765
-  date: '2011-05-05'
+- id: 19196
+  date: '2011-05-16'
   time: '20:00'
-  band_name: Владимир Порохняк и Антон Запалов
+  band_name: Дорогая Венди
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+- id: 19228
+  date: '2011-05-20'
+  time: '20:00'
+  band_name: Electric Holidays
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
@@ -408,38 +526,10 @@
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
-- id: 19196
-  date: '2011-05-16'
-  time: '20:00'
-  band_name: Дорогая Венди
-  club_id: 398
-  club_name: Summer Bar
-  club_token: summer-bar
-- id: 19228
-  date: '2011-05-20'
-  time: '20:00'
-  band_name: Electric Holidays
-  club_id: 398
-  club_name: Summer Bar
-  club_token: summer-bar
 - id: 19624
   date: '2011-05-24'
   time: '20:00'
   band_name: The Dizzy Heads
-  club_id: 398
-  club_name: Summer Bar
-  club_token: summer-bar
-- id: 19731
-  date: '2011-06-04'
-  time: '20:00'
-  band_name: Борисевич и Комп
-  club_id: 398
-  club_name: Summer Bar
-  club_token: summer-bar
-- id: 19742
-  date: '2011-06-05'
-  time: '20:00'
-  band_name: Jeeves
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
@@ -478,17 +568,24 @@
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
+- id: 19731
+  date: '2011-06-04'
+  time: '20:00'
+  band_name: Борисевич и Комп
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+- id: 19742
+  date: '2011-06-05'
+  time: '20:00'
+  band_name: Jeeves
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
 - id: 20224
   date: '2011-06-08'
   time: '20:00'
   band_name: Работтяга, Затворник, Дёк
-  club_id: 398
-  club_name: Summer Bar
-  club_token: summer-bar
-- id: 20279
-  date: '2011-06-12'
-  time: '20:00'
-  band_name: Индивидуальные разносторонности
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
@@ -506,6 +603,42 @@
   club_id: 398
   club_name: Summer Bar
   club_token: summer-bar
+- id: 20279
+  date: '2011-06-12'
+  time: '20:00'
+  band_name: Индивидуальные разносторонности
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+- id: 21346
+  date: '2011-08-18'
+  time: '20:00'
+  band_name: Sound Lovers session
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+  club_name_raw: Summer
+  city_id: 2
+- id: 21717
+  date: '2011-09-06'
+  time: '20:00'
+  band_id: 380
+  band_name: Pessimist Band
+  band_token: pessimist-band
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+  club_name_raw: Summer
+  city_id: 2
+- id: 21723
+  date: '2011-09-07'
+  time: '20:00'
+  band_name: Wonderville
+  club_id: 398
+  club_name: Summer Bar
+  club_token: summer-bar
+  club_name_raw: Summer
+  city_id: 2
 - id: 23965
   date: '2011-12-07'
   time: '20:00'

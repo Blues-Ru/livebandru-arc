@@ -1,0 +1,175 @@
+- id: 40944
+  date: '2014-01-02'
+  time: '21:00'
+  band_id: 390
+  band_name: Cross B Band
+  band_token: cross-b-band
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  club_name_raw: TNT rock club
+  city_id: 17
+  price: бесплатный
+- id: 41416
+  date: '2014-02-05'
+  time: '21:00'
+  band_id: 390
+  band_name: Cross B Band
+  band_token: cross-b-band
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  club_name_raw: Tnt rock club революционная, 9
+  city_id: 17
+- id: 42604
+  date: '2014-03-05'
+  time: '20:00'
+  band_id: 400
+  band_name: The Road Dogs
+  band_token: road-dogs
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  city_id: 17
+  price: бесплатный
+- id: 42771
+  date: '2014-03-19'
+  time: '21:00'
+  band_id: 390
+  band_name: Cross B Band
+  band_token: cross-b-band
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  club_name_raw: TNT rock club
+  city_id: 17
+  price: бесплатный
+- id: 42854
+  date: '2014-04-02'
+  time: '21:00'
+  band_name: Cross B Band, Денис Балахонов, Erdemo (Россия, Турция)
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  club_name_raw: Tnt rock club
+  city_id: 17
+  extra_bands:
+  - id: 390
+    name: Cross B Band
+    token: cross-b-band
+- id: 43549
+  date: '2014-04-29'
+  time: '21:00'
+  band_id: 400
+  band_name: The Road Dogs
+  band_token: road-dogs
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  city_id: 17
+- id: 44063
+  date: '2014-05-14'
+  time: '21:00'
+  band_id: 400
+  band_name: The Road Dogs
+  band_token: road-dogs
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  city_id: 17
+  price: бесплатный
+- id: 43417
+  date: '2014-05-21'
+  time: '21:00'
+  band_id: 390
+  band_name: Cross B Band
+  band_token: cross-b-band
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  club_name_raw: Tnt rock club
+  city_id: 17
+- id: 44765
+  date: '2014-06-02'
+  time: '22:00'
+  band_id: 390
+  band_name: Cross B Band
+  band_token: cross-b-band
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  club_name_raw: Tnt rock club
+  city_id: 17
+- id: 44766
+  date: '2014-07-02'
+  time: '22:00'
+  band_id: 390
+  band_name: Cross B Band
+  band_token: cross-b-band
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  club_name_raw: Tnt rock club
+  city_id: 17
+- id: 45205
+  date: '2014-07-16'
+  time: '21:00'
+  band_name: блюз рок от The Road Dogs
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  city_id: 17
+  price: бесплатный
+  extra_bands:
+  - id: 400
+    name: The Road Dogs
+    token: road-dogs
+- id: 46352
+  date: '2014-09-17'
+  time: '21:00'
+  band_id: 400
+  band_name: The Road Dogs
+  band_token: road-dogs
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  city_id: 17
+  price: бесплатный
+  comments: "TNT Rock Club\r\nhttp://tntrock.by/afisha/road-dogs-concert/\r\nАдрес:\
+    \ Революционная ул., Минск, Беларусь\r\nТелефон:+375 29 655-55-55\r\nВремя работы:\
+    \ Часы работы сегодня · 12:00-0:00"
+- id: 46348
+  date: '2014-09-24'
+  time: '21:00'
+  band_id: 390
+  band_name: Cross B Band
+  band_token: cross-b-band
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  club_name_raw: Tnt Rock club
+  city_id: 17
+- id: 46508
+  date: '2014-10-15'
+  time: '21:00'
+  band_id: 390
+  band_name: Cross B Band
+  band_token: cross-b-band
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  club_name_raw: Tnt rock club
+  city_id: 17
+  price: бесплатный
+- id: 47252
+  date: '2014-11-12'
+  time: '21:00'
+  band_id: 390
+  band_name: Cross B Band
+  band_token: cross-b-band
+  club_id: 1096
+  club_name: TNT Rock Club
+  club_token: tnt-rock-club
+  club_name_raw: Tnt rock club
+  city_id: 17
+  price: бесплатный
