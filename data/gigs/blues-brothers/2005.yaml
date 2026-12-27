@@ -100,6 +100,13 @@
   club_id: 82
   club_name: Blues Brothers
   club_token: blues-brothers
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 4439
   date: '2005-03-26'
   band_id: 1
@@ -189,3 +196,4 @@
   club_name: Blues Brothers
   club_token: blues-brothers
   price: бесплатный
+  verified: false

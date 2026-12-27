@@ -28,6 +28,10 @@
   club_id: 133
   club_name: FM-Club
   club_token: fm-club
+  extra_bands:
+  - id: 101
+    name: RawCats'88
+    token: raw-cats-88
 - id: 15434
   date: '2011-02-13'
   time: '20:00'

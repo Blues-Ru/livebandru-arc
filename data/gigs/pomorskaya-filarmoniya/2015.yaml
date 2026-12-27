@@ -23,6 +23,10 @@
   club_id: 793
   club_name: Поморская Филармония
   club_token: pomorskaya-filarmoniya
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 52149
   date: '2015-06-16'
   time: '18:30'

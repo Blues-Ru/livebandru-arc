@@ -68,7 +68,10 @@
   club_token: music-town-dm
 - id: 8529
   date: '2008-02-03'
-  band_name: Bossa Brava Club
+  band_id: 98
+  band_name: Bossa Bravo Club
+  band_token: bossa-bravo
+  band_name_raw: Bossa Brava Club
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -80,7 +83,10 @@
   club_token: music-town-dm
 - id: 8531
   date: '2008-02-05'
-  band_name: Raw Cats
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: Raw Cats
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -234,6 +240,7 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  verified: false
 - id: 9110
   date: '2008-06-08'
   band_id: 19
@@ -276,13 +283,10 @@
   club_token: music-town-dm
 - id: 9213
   date: '2008-07-16'
+  band_id: 90
   band_name: The Aftermath
-  club_id: 102
-  club_name: Music Town (Дмитровка)
-  club_token: music-town-dm
-- id: 9214
-  date: '2008-07-16'
-  band_name: The Aftermath
+  band_token: aftermath
+  band_name_raw: The Aftermath
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -355,6 +359,13 @@
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
   price: 250 руб.
+  extra_bands:
+  - id: 501
+    name: Joakim Tinderholt
+    token: joakim-tinderholt
+  - id: 46
+    name: The Jumping Cats
+    token: jumping-cats
 - id: 9463
   date: '2008-10-25'
   band_id: 12
@@ -379,7 +390,10 @@
   club_token: music-town-dm
 - id: 9479
   date: '2008-10-09'
-  band_name: 'Николай Арутюнов & «Funky Soul» '
+  band_id: 65
+  band_name: Николай Арутюнов и Funky Soul
+  band_token: nikolaj-arutyunov-i-funky-soul
+  band_name_raw: 'Николай Арутюнов & «Funky Soul» '
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -391,7 +405,10 @@
   club_token: music-town-dm
 - id: 9481
   date: '2008-10-10'
-  band_name: '«Lex&Team» '
+  band_id: 80
+  band_name: Lex & Team
+  band_token: lex-n-team
+  band_name_raw: '«Lex&Team» '
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -415,13 +432,19 @@
   club_token: music-town-dm
 - id: 9486
   date: '2008-10-13'
-  band_name: '«Bossa Brava Club» '
+  band_id: 98
+  band_name: Bossa Bravo Club
+  band_token: bossa-bravo
+  band_name_raw: '«Bossa Brava Club» '
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
 - id: 9487
   date: '2008-10-14'
-  band_name: '«Raw Cats»     '
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: '«Raw Cats»     '
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -443,7 +466,10 @@
   club_token: music-town-dm
 - id: 9491
   date: '2008-10-17'
-  band_name: '«Lex&Team»  '
+  band_id: 80
+  band_name: Lex & Team
+  band_token: lex-n-team
+  band_name_raw: '«Lex&Team»  '
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -509,6 +535,13 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 108
+    name: Денис Мажуков и Алексей Блохин - "Два Рояля"
+    token: mazhukov-blokhin
+  - id: 12
+    name: Денис Мажуков и Off Beat
+    token: offbeat
 - id: 9504
   date: '2008-10-28'
   band_name: 'Косякова и Оркестр         '
@@ -575,7 +608,10 @@
   club_token: music-town-dm
 - id: 9626
   date: '2008-11-07'
-  band_name: Lex &Team
+  band_id: 80
+  band_name: Lex & Team
+  band_token: lex-n-team
+  band_name_raw: Lex &Team
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -629,7 +665,10 @@
   club_token: music-town-dm
 - id: 9635
   date: '2008-11-14'
-  band_name: Lex&Team
+  band_id: 80
+  band_name: Lex & Team
+  band_token: lex-n-team
+  band_name_raw: Lex&Team
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -639,6 +678,10 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 43
+    name: Алексей "White" Белов и Удачное Приобретение
+    token: white
 - id: 9637
   date: '2008-11-15'
   band_name: Prime Time
@@ -662,7 +705,10 @@
   club_token: music-town-dm
 - id: 9639
   date: '2008-11-17'
+  band_id: 285
   band_name: Richie's Blues Band
+  band_token: richies-blues-band
+  band_name_raw: Richie's Blues Band
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -682,7 +728,10 @@
   club_token: music-town-dm
 - id: 9642
   date: '2008-11-21'
-  band_name: Lex &Team
+  band_id: 80
+  band_name: Lex & Team
+  band_token: lex-n-team
+  band_name_raw: Lex &Team
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -702,13 +751,19 @@
   club_token: music-town-dm
 - id: 9645
   date: '2008-11-24'
-  band_name: Raw Cats 88
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: Raw Cats 88
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
 - id: 9646
   date: '2008-11-25'
-  band_name: Hula Hoop
+  band_id: 158
+  band_name: HulaHoop
+  band_token: hula-hoop
+  band_name_raw: Hula Hoop
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -812,7 +867,10 @@
   club_token: music-town-dm
 - id: 9747
   date: '2008-12-12'
-  band_name: Lex&Team
+  band_id: 80
+  band_name: Lex & Team
+  band_token: lex-n-team
+  band_name_raw: Lex&Team
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -823,6 +881,10 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 84
+    name: X-Team
+    token: x-team
 - id: 9749
   date: '2008-12-15'
   time: '21:00'
@@ -884,3 +946,7 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 84
+    name: X-Team
+    token: x-team

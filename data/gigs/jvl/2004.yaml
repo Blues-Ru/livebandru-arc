@@ -37,6 +37,19 @@
   club_id: 66
   club_name: JVL
   club_token: jvl
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+  - id: 65
+    name: Николай Арутюнов и Funky Soul
+    token: nikolaj-arutyunov-i-funky-soul
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
+  - id: 43
+    name: Алексей "White" Белов и Удачное Приобретение
+    token: white
 - id: 3084
   date: '2004-02-28'
   band_id: 52
@@ -354,7 +367,10 @@
   club_token: jvl
 - id: 3543
   date: '2004-07-10'
+  band_id: 56
   band_name: Svet Boogie Band
+  band_token: svet-boogie-band
+  band_name_raw: Svet Boogie Band
   club_id: 66
   club_name: JVL
   club_token: jvl
@@ -392,7 +408,10 @@
   club_token: jvl
 - id: 3648
   date: '2004-08-14'
+  band_id: 56
   band_name: Svet Boogie Band
+  band_token: svet-boogie-band
+  band_name_raw: Svet Boogie Band
   club_id: 66
   club_name: JVL
   club_token: jvl

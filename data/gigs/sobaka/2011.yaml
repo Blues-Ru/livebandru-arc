@@ -154,6 +154,10 @@
   club_token: sobaka
   price: 200 руб.
   comments: Блюз-фест "Родная речь. Часть 1"
+  extra_bands:
+  - id: 717
+    name: Мыс доброй надежды
+    token: mysdn
 - id: 21456
   date: '2011-08-16'
   time: '20:00'

@@ -692,7 +692,10 @@
   price: бесплатный
 - id: 5093
   date: '2005-09-23'
+  band_id: 785
   band_name: John Primer
+  band_token: john-primer
+  band_name_raw: John Primer
   club_id: 64
   club_name: Рнбкафе
   club_token: rnbkafe

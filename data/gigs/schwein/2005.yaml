@@ -53,3 +53,8 @@
   club_name: Швайн
   club_token: schwein
   price: бесплатный
+  extra_bands:
+  - id: 109
+    name: The Backstage
+    token: backstage
+  verified: false

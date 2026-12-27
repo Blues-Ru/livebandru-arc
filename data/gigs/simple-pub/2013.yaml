@@ -105,7 +105,10 @@
 - id: 34556
   date: '2013-03-01'
   time: '21:00'
-  band_name: Raw Cats'88
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: Raw Cats'88
   club_id: 587
   club_name: Simple Pub
   club_token: simple-pub

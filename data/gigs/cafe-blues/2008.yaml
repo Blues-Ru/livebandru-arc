@@ -164,6 +164,7 @@
   club_name: Кафе Блюз
   club_token: cafe-blues
   price: 200 руб.
+  verified: false
 - id: 9007
   date: '2008-05-25'
   band_id: 27
@@ -173,6 +174,7 @@
   club_name: Кафе Блюз
   club_token: cafe-blues
   price: бесплатный
+  verified: false
 - id: 9032
   date: '2008-06-07'
   band_id: 63

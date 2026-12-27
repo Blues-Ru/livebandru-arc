@@ -5,6 +5,10 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
+  extra_bands:
+  - id: 681
+    name: Септет Вячеслава Ипатова
+    token: ipatov-septet
 - id: 41288
   date: '2014-01-31'
   time: '23:30'
@@ -367,6 +371,10 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
+  extra_bands:
+  - id: 681
+    name: Септет Вячеслава Ипатова
+    token: ipatov-septet
 - id: 41997
   date: '2014-02-16'
   time: '21:00'
@@ -483,6 +491,10 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 42695
   date: '2014-03-07'
   time: '21:00'
@@ -625,6 +637,10 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 42690
   date: '2014-03-30'
   time: '23:30'
@@ -909,6 +925,10 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 43196
   date: '2014-04-17'
   time: '21:00'
@@ -1142,6 +1162,10 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
+  extra_bands:
+  - id: 97
+    name: Alex Soloviev
+    token: alex-soloviev
 - id: 43786
   date: '2014-05-26'
   time: '21:15'
@@ -1316,6 +1340,10 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
+  extra_bands:
+  - id: 97
+    name: Alex Soloviev
+    token: alex-soloviev
 - id: 44473
   date: '2014-06-10'
   time: '21:00'
@@ -1418,6 +1446,10 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 44466
   date: '2014-06-05'
   time: '21:00'
@@ -1460,6 +1492,10 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 44472
   date: '2014-06-09'
   time: '21:00'
@@ -2059,13 +2095,6 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
-- id: 45689
-  date: '2014-08-31'
-  time: '21:15'
-  band_name: Вечер Босса Новы С Натальей Мазуриной
-  club_id: 678
-  club_name: Джаз-бар Дом 7
-  club_token: dzhaz-bar-dom-7
 - id: 47030
   date: '2014-10-25'
   time: '21:15'
@@ -2266,6 +2295,10 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
+  extra_bands:
+  - id: 97
+    name: Alex Soloviev
+    token: alex-soloviev
 - id: 47018
   date: '2014-10-13'
   time: '21:15'
@@ -2568,6 +2601,10 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
+  extra_bands:
+  - id: 97
+    name: Alex Soloviev
+    token: alex-soloviev
 - id: 47790
   date: '2014-11-24'
   time: '21:15'
@@ -2732,6 +2769,10 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
+  extra_bands:
+  - id: 97
+    name: Alex Soloviev
+    token: alex-soloviev
 - id: 48375
   date: '2014-12-13'
   time: '21:15'
@@ -2790,6 +2831,10 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 48383
   date: '2014-12-21'
   time: '21:15'

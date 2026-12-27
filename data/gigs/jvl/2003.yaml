@@ -28,7 +28,10 @@
   club_name_raw: JVL ( 978-23-64 )
 - id: 2257
   date: '2003-03-23'
+  band_id: 41
   band_name: Lonesome Blues Band
+  band_token: lonesome-blues-band
+  band_name_raw: Lonesome Blues Band
   club_id: 66
   club_name: JVL
   club_token: jvl
@@ -46,6 +49,10 @@
   club_id: 66
   club_name: JVL
   club_token: jvl
+  extra_bands:
+  - id: 515
+    name: Blues Mobile Band
+    token: blues-mobile
 - id: 2306
   date: '2003-04-07'
   band_id: 13
@@ -117,31 +124,6 @@
   club_name: JVL
   club_token: jvl
   price: 200 руб.
-- id: 2827
-  date: '2003-10-16'
-  band_id: 15
-  band_name: Modern Blues Band
-  band_token: modern-blues-band
-  club_id: 66
-  club_name: JVL
-  club_token: jvl
-  price: 200 руб.
-- id: 2828
-  date: '2003-10-16'
-  band_id: 15
-  band_name: Modern Blues Band
-  band_token: modern-blues-band
-  club_id: 66
-  club_name: JVL
-  club_token: jvl
-- id: 2829
-  date: '2003-10-16'
-  band_id: 15
-  band_name: Modern Blues Band
-  band_token: modern-blues-band
-  club_id: 66
-  club_name: JVL
-  club_token: jvl
 - id: 2831
   date: '2003-10-16'
   band_id: 12
@@ -158,14 +140,6 @@
   club_id: 66
   club_name: JVL
   club_token: jvl
-- id: 2640
-  date: '2003-10-18'
-  band_id: 7
-  band_name: Crossroadz
-  band_token: crossroadz
-  club_id: 66
-  club_name: JVL
-  club_token: jvl
 - id: 2633
   date: '2003-10-19'
   band_id: 15
@@ -175,14 +149,6 @@
   club_name: JVL
   club_token: jvl
 - id: 2761
-  date: '2003-10-21'
-  band_id: 1
-  band_name: Blues Cousins
-  band_token: blues-cousins
-  club_id: 66
-  club_name: JVL
-  club_token: jvl
-- id: 2762
   date: '2003-10-21'
   band_id: 1
   band_name: Blues Cousins

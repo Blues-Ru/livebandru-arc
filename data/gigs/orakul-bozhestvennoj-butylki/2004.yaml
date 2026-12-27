@@ -20,6 +20,10 @@
   club_id: 32
   club_name: Оракул божественной бутылки
   club_token: orakul-bozhestvennoj-butylki
+  extra_bands:
+  - id: 45
+    name: Greyhound
+    token: greyhound
 - id: 3137
   date: '2004-02-27'
   band_id: 4

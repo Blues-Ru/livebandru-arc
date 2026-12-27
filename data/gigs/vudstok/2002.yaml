@@ -80,7 +80,10 @@
   club_token: vudstok
 - id: 1867
   date: '2002-08-23'
+  band_id: 41
   band_name: Lonesome Blues Band
+  band_token: lonesome-blues-band
+  band_name_raw: Lonesome Blues Band
   club_id: 19
   club_name: Вудсток
   club_token: vudstok
@@ -126,10 +129,14 @@
   club_token: vudstok
 - id: 2021
   date: '2002-10-11'
+  band_id: 41
   band_name: Lonesome Blues Band
+  band_token: lonesome-blues-band
+  band_name_raw: Lonesome Blues Band
   club_id: 19
   club_name: Вудсток
   club_token: vudstok
+  verified: false
 - id: 2079
   date: '2002-11-14'
   band_id: 26
@@ -138,6 +145,7 @@
   club_id: 19
   club_name: Вудсток
   club_token: vudstok
+  verified: false
 - id: 2080
   date: '2002-11-28'
   band_id: 26
@@ -156,13 +164,19 @@
   club_token: vudstok
 - id: 2107
   date: '2002-12-13'
+  band_id: 41
   band_name: Lonesome Blues Band
+  band_token: lonesome-blues-band
+  band_name_raw: Lonesome Blues Band
   club_id: 19
   club_name: Вудсток
   club_token: vudstok
 - id: 2111
   date: '2002-12-20'
-  band_name: Петрович & Blues Makers
+  band_id: 42
+  band_name: Петрович & The Bluesmakers
+  band_token: bluesmakers
+  band_name_raw: Петрович & Blues Makers
   club_id: 19
   club_name: Вудсток
   club_token: vudstok

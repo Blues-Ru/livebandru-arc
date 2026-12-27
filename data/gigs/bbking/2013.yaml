@@ -198,15 +198,6 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
-- id: 32899
-  date: '2013-01-11'
-  time: '20:30'
-  band_id: 15
-  band_name: Modern Blues Band
-  band_token: modern-blues-band
-  club_id: 5
-  club_name: B.B.King
-  club_token: bbking
 - id: 32900
   date: '2013-01-12'
   time: '20:30'
@@ -336,6 +327,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 634
+    name: Дмитрий Dr. Endo Казачков & Dreamteam
+    token: dr-endo
 - id: 33561
   date: '2013-02-02'
   time: '20:30'
@@ -698,15 +693,6 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
-- id: 34506
-  date: '2013-02-03'
-  time: '20:30'
-  band_id: 164
-  band_name: Михаил Кистанов и Blues'n'Roads
-  band_token: blues-n-roads
-  club_id: 5
-  club_name: B.B.King
-  club_token: bbking
 - id: 34507
   date: '2013-03-03'
   time: '20:30'
@@ -1051,6 +1037,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 634
+    name: Дмитрий Dr. Endo Казачков & Dreamteam
+    token: dr-endo
 - id: 35231
   date: '2013-04-21'
   time: '20:30'
@@ -1180,6 +1170,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 164
+    name: Михаил Кистанов и Blues'n'Roads
+    token: blues-n-roads
 - id: 35640
   date: '2013-05-06'
   time: '20:30'
@@ -1223,6 +1217,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 634
+    name: Дмитрий Dr. Endo Казачков & Dreamteam
+    token: dr-endo
 - id: 35645
   date: '2013-05-11'
   time: '20:30'
@@ -1487,6 +1485,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 634
+    name: Дмитрий Dr. Endo Казачков & Dreamteam
+    token: dr-endo
 - id: 36451
   date: '2013-06-08'
   time: '20:30'
@@ -1859,6 +1861,9 @@
   - id: 63
     name: Вадим Иващенко и The Boneshakers
     token: ivaschenko
+  - id: 634
+    name: Дмитрий Dr. Endo Казачков & Dreamteam
+    token: dr-endo
 - id: 36965
   date: '2013-07-20'
   time: '20:30'
@@ -1903,7 +1908,10 @@
 - id: 36969
   date: '2013-07-24'
   time: '20:30'
-  band_name: Raw Cats'88
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: Raw Cats'88
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -2171,6 +2179,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 595
+    name: Ольга Олейникова
+    token: olga-oleynikova
 - id: 37514
   date: '2013-08-31'
   time: '20:30'
@@ -2615,7 +2627,10 @@
 - id: 38686
   date: '2013-10-12'
   time: '20:30'
-  band_name: Raw Cats'88
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: Raw Cats'88
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -2759,6 +2774,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 38704
   date: '2013-10-31'
   time: '20:30'
@@ -2790,6 +2809,9 @@
   - id: 628
     name: Jimmy Burns
     token: jimmy-burns
+  - id: 88
+    name: Omar Itcovici & The Kingsize
+    token: omar
 - id: 38690
   date: '2013-10-16'
   time: '20:30'
@@ -2797,6 +2819,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 39229
   date: '2013-11-14'
   time: '20:30'
@@ -2985,15 +3011,6 @@
   date: '2013-11-27'
   time: '20:30'
   band_name: Boogie Woogie Party c Денисом Мажуковым.Гость Наталья Липницкая
-  club_id: 5
-  club_name: B.B.King
-  club_token: bbking
-- id: 39298
-  date: '2013-11-14'
-  time: '20:30'
-  band_id: 537
-  band_name: Дмитрий Новокольский
-  band_token: dmitry-novokolsky
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -3254,15 +3271,6 @@
   band_id: 68
   band_name: Эд Губайдуллин
   band_token: edison
-  club_id: 5
-  club_name: B.B.King
-  club_token: bbking
-- id: 40407
-  date: '2013-12-19'
-  time: '20:30'
-  band_id: 89
-  band_name: Кукуруза
-  band_token: kukuruza
   club_id: 5
   club_name: B.B.King
   club_token: bbking

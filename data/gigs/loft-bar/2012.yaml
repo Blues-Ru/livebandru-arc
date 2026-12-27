@@ -126,6 +126,10 @@
   club_id: 527
   club_name: Loft Bar
   club_token: loft-bar
+  extra_bands:
+  - id: 627
+    name: J.C. Smith
+    token: j-c-smith
 - id: 27090
   date: '2012-04-20'
   time: '21:00'

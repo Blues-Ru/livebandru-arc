@@ -249,10 +249,15 @@
   price: 300 руб.
 - id: 6014
   date: '2006-05-20'
-  band_name: Rockin'Dad
+  band_id: 70
+  band_name: Rockin' Dad
+  band_token: rockindad
+  band_name_raw: Rockin'Dad
   club_id: 66
   club_name: JVL
   club_token: jvl
+  price: 200 руб.
+  verified: false
 - id: 6043
   date: '2006-05-06'
   band_id: 64
@@ -298,37 +303,6 @@
   club_name: JVL
   club_token: jvl
   price: 200 руб.
-- id: 6060
-  date: '2006-05-20'
-  band_name: Rockin'Dad
-  club_id: 66
-  club_name: JVL
-  club_token: jvl
-- id: 6061
-  date: '2006-05-20'
-  band_name: Rockin'Dad
-  club_id: 66
-  club_name: JVL
-  club_token: jvl
-- id: 6081
-  date: '2006-05-20'
-  band_name: Rockin'Dad
-  club_id: 66
-  club_name: JVL
-  club_token: jvl
-- id: 6085
-  date: '2006-05-20'
-  band_name: Rockin'Dad
-  club_id: 66
-  club_name: JVL
-  club_token: jvl
-- id: 6105
-  date: '2006-05-20'
-  band_name: Rockin'Dad
-  club_id: 66
-  club_name: JVL
-  club_token: jvl
-  price: 200 руб.
 - id: 6113
   date: '2006-05-26'
   band_id: 12
@@ -345,6 +319,7 @@
   club_id: 66
   club_name: JVL
   club_token: jvl
+  price: 300 руб.
 - id: 6163
   date: '2006-05-27'
   band_name: 'The Beatles глазами звезд московского блюза: "Modern Blues Band",  Леван
@@ -354,6 +329,19 @@
   club_name: JVL
   club_token: jvl
   price: 500 руб
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 6164
   date: '2006-05-28'
   band_id: 15
@@ -381,15 +369,6 @@
   club_name: JVL
   club_token: jvl
   price: 200 руб.
-- id: 6167
-  date: '2006-06-11'
-  band_id: 15
-  band_name: Modern Blues Band
-  band_token: modern-blues-band
-  club_id: 66
-  club_name: JVL
-  club_token: jvl
-  price: 200 руб.
 - id: 6168
   date: '2006-06-25'
   band_id: 15
@@ -404,15 +383,6 @@
   band_id: 65
   band_name: Николай Арутюнов и Funky Soul
   band_token: nikolaj-arutyunov-i-funky-soul
-  club_id: 66
-  club_name: JVL
-  club_token: jvl
-  price: 300 руб.
-- id: 6170
-  date: '2006-06-03'
-  band_id: 4
-  band_name: Stainless Blues Band
-  band_token: stainless
   club_id: 66
   club_name: JVL
   club_token: jvl
@@ -577,6 +547,13 @@
   club_name: JVL
   club_token: jvl
   price: 500 руб
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 6408
   date: '2006-08-20'
   band_id: 15
@@ -648,6 +625,19 @@
   club_name: JVL
   club_token: jvl
   price: 500 руб
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 6451
   date: '2006-09-10'
   band_id: 15
@@ -743,6 +733,13 @@
   club_id: 66
   club_name: JVL
   club_token: jvl
+  extra_bands:
+  - id: 71
+    name: Арсен Шомахов
+    token: arsen-shomakhov
+  - id: 120
+    name: Wolf Mail
+    token: wolf-mail
 - id: 6707
   date: '2006-10-29'
   band_id: 15
@@ -766,6 +763,10 @@
   club_name: JVL
   club_token: jvl
   price: '300'
+  extra_bands:
+  - id: 12
+    name: Денис Мажуков и Off Beat
+    token: offbeat
 - id: 6724
   date: '2006-11-04'
   band_id: 7

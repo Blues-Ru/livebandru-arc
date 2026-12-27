@@ -126,6 +126,10 @@
   club_id: 272
   club_name: Колесо
   club_token: koleso
+  extra_bands:
+  - id: 233
+    name: Трио Ильича и Co
+    token: trio-ilicha-co
 - id: 33690
   date: '2013-02-10'
   band_name: Yesterday Now (Архангельск)

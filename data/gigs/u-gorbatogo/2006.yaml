@@ -91,7 +91,10 @@
   price: 200 руб.
 - id: 5674
   date: '2006-02-16'
+  band_id: 64
   band_name: Gadjes Band
+  band_token: gadjes-band
+  band_name_raw: Gadjes Band
   club_id: 91
   club_name: У Горбатого
   club_token: u-gorbatogo
@@ -103,6 +106,19 @@
   club_id: 91
   club_name: У Горбатого
   club_token: u-gorbatogo
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
+  - id: 818
+    name: Keith Dunn
+    token: keith-dunn
 - id: 5676
   date: '2006-02-23'
   band_id: 20
@@ -136,6 +152,10 @@
   club_id: 91
   club_name: У Горбатого
   club_token: u-gorbatogo
+  extra_bands:
+  - id: 65
+    name: Николай Арутюнов и Funky Soul
+    token: nikolaj-arutyunov-i-funky-soul
 - id: 5812
   date: '2006-03-08'
   band_id: 1
@@ -197,6 +217,13 @@
   club_name: У Горбатого
   club_token: u-gorbatogo
   price: 200 руб.
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+  - id: 232
+    name: Петрович Бэнд
+    token: petrovich-band
 - id: 5816
   date: '2006-03-22'
   band_name: 'Шестой фестиваль блюза в   «Горбатом». Участники: Леван Ломидзе и “Blues
@@ -205,6 +232,16 @@
   club_id: 91
   club_name: У Горбатого
   club_token: u-gorbatogo
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+  - id: 28
+    name: Станция Мир
+    token: st-mir
 - id: 5894
   date: '2006-04-05'
   band_id: 1
@@ -232,9 +269,22 @@
   club_name: У Горбатого
   club_token: u-gorbatogo
   price: '400'
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 81
+    name: Rattlesnakes
+    token: rattlesnakes
 - id: 5897
   date: '2006-04-13'
+  band_id: 64
   band_name: Gadjes Band
+  band_token: gadjes-band
+  band_name_raw: Gadjes Band
   club_id: 91
   club_name: У Горбатого
   club_token: u-gorbatogo
@@ -331,6 +381,19 @@
   club_name: У Горбатого
   club_token: u-gorbatogo
   price: '400'
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 6054
   date: '2006-05-24'
   band_id: 1
@@ -372,15 +435,6 @@
   club_token: u-gorbatogo
   price: 200 руб.
 - id: 6546
-  date: '2006-09-20'
-  band_id: 1
-  band_name: Blues Cousins
-  band_token: blues-cousins
-  club_id: 91
-  club_name: У Горбатого
-  club_token: u-gorbatogo
-  price: 200 руб.
-- id: 6547
   date: '2006-09-20'
   band_id: 1
   band_name: Blues Cousins
@@ -486,6 +540,19 @@
   club_name: У Горбатого
   club_token: u-gorbatogo
   price: '400'
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 6708
   date: '2006-10-27'
   band_name: Владимир Кожекин и "Станция Мир" открытый гамошечный джем
@@ -493,6 +560,10 @@
   club_name: У Горбатого
   club_token: u-gorbatogo
   price: бесплатный
+  extra_bands:
+  - id: 28
+    name: Станция Мир
+    token: st-mir
 - id: 6709
   date: '2006-11-01'
   band_id: 1
@@ -519,6 +590,16 @@
   club_name: У Горбатого
   club_token: u-gorbatogo
   price: '400'
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 6712
   date: '2006-11-22'
   band_id: 1
@@ -569,6 +650,10 @@
   club_name: У Горбатого
   club_token: u-gorbatogo
   price: бесплатный
+  extra_bands:
+  - id: 28
+    name: Станция Мир
+    token: st-mir
 - id: 6797
   date: '2006-11-17'
   band_name: S.U.B. (Stephan`s Universal  Band)  Джаз, фанк

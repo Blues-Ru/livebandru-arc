@@ -21,3 +21,22 @@
   club_id: 73
   club_name: ЦДХ
   club_token: cha
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+  - id: 35
+    name: Борис Булкин Бэнд
+    token: boris-bulkin
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 65
+    name: Николай Арутюнов и Funky Soul
+    token: nikolaj-arutyunov-i-funky-soul
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
+  - id: 43
+    name: Алексей "White" Белов и Удачное Приобретение
+    token: white

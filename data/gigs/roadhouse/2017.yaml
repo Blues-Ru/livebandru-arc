@@ -171,7 +171,10 @@
 - id: 64166
   date: '2017-03-15'
   time: '20:30'
+  band_id: 682
   band_name: Cross-Eyed Cats
+  band_token: crosseyed-cats
+  band_name_raw: Cross-Eyed Cats
   club_id: 725
   club_name: Дом у Дороги
   club_token: roadhouse
@@ -179,7 +182,10 @@
 - id: 64232
   date: '2017-03-17'
   time: '23:30'
-  band_name: the Junkbusters
+  band_id: 726
+  band_name: The Junkbusters
+  band_token: junkbusters
+  band_name_raw: the Junkbusters
   club_id: 725
   club_name: Дом у Дороги
   club_token: roadhouse
@@ -241,7 +247,10 @@
 - id: 64167
   date: '2017-03-16'
   time: '20:30'
+  band_id: 727
   band_name: Reflections Duo
+  band_token: reflections-duo
+  band_name_raw: Reflections Duo
   club_id: 725
   club_name: Дом у Дороги
   club_token: roadhouse
@@ -349,7 +358,10 @@
 - id: 64740
   date: '2017-04-22'
   time: '23:30'
-  band_name: the Junkbusters
+  band_id: 726
+  band_name: The Junkbusters
+  band_token: junkbusters
+  band_name_raw: the Junkbusters
   club_id: 725
   club_name: Дом у Дороги
   club_token: roadhouse
@@ -445,7 +457,10 @@
 - id: 64346
   date: '2017-04-06'
   time: '20:30'
-  band_name: the Junkbusters
+  band_id: 726
+  band_name: The Junkbusters
+  band_token: junkbusters
+  band_name_raw: the Junkbusters
   club_id: 725
   club_name: Дом у Дороги
   club_token: roadhouse
@@ -468,6 +483,10 @@
   club_name: Дом у Дороги
   club_token: roadhouse
   price: плати за концерт, сколько можешь
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 64301
   date: '2017-04-04'
   time: '20:30'
@@ -514,7 +533,10 @@
 - id: 64651
   date: '2017-04-13'
   time: '20:30'
-  band_name: Бэнд Михаила Владимирова (БМВ)
+  band_id: 728
+  band_name: Бэнд Михаила Владимирова
+  band_token: bmv
+  band_name_raw: Бэнд Михаила Владимирова (БМВ)
   club_id: 725
   club_name: Дом у Дороги
   club_token: roadhouse
@@ -546,6 +568,9 @@
   - id: 243
     name: Наеховичи
     token: nayekhovichi
+  - id: 62
+    name: Ваня Жук & The Juke Band
+    token: vanya-zhuk-the-juke-band
 - id: 64655
   date: '2017-04-15'
   time: '20:30'
@@ -645,7 +670,10 @@
 - id: 64818
   date: '2017-04-26'
   time: '20:30'
-  band_name: cross-eyed cats
+  band_id: 682
+  band_name: Cross-Eyed Cats
+  band_token: crosseyed-cats
+  band_name_raw: cross-eyed cats
   club_id: 725
   club_name: Дом у Дороги
   club_token: roadhouse
@@ -678,6 +706,9 @@
   - id: 164
     name: Михаил Кистанов и Blues'n'Roads
     token: blues-n-roads
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 64826
   date: '2017-05-02'
   time: '20:30'
@@ -689,7 +720,10 @@
 - id: 64829
   date: '2017-05-05'
   time: '20:30'
+  band_id: 728
   band_name: Бэнд Михаила Владимирова
+  band_token: bmv
+  band_name_raw: Бэнд Михаила Владимирова
   club_id: 725
   club_name: Дом у Дороги
   club_token: roadhouse
@@ -889,6 +923,9 @@
   - id: 561
     name: Jose Luis Pardo
     token: jose-luis-pardo
+  - id: 779
+    name: Kenny "Blues Boss" Wayne
+    token: kenny-blues-boss-wayne
 - id: 65391
   date: '2017-05-26'
   time: '20:30'
@@ -1027,6 +1064,9 @@
   - id: 164
     name: Михаил Кистанов и Blues'n'Roads
     token: blues-n-roads
+  - id: 385
+    name: Александр Паклин & Boogie Mix
+    token: boogie-mix
 - id: 65564
   date: '2017-05-30'
   time: '20:30'
@@ -1090,6 +1130,9 @@
   - id: 164
     name: Михаил Кистанов и Blues'n'Roads
     token: blues-n-roads
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 66046
   date: '2017-06-15'
   time: '20:30'
@@ -1621,6 +1664,9 @@
   - id: 164
     name: Михаил Кистанов и Blues'n'Roads
     token: blues-n-roads
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 67194
   date: '2017-08-08'
   time: '20:30'
@@ -2133,6 +2179,9 @@
   - id: 164
     name: Михаил Кистанов и Blues'n'Roads
     token: blues-n-roads
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 67848
   date: '2017-09-26'
   time: '20:30'
@@ -2521,3 +2570,6 @@
   - id: 164
     name: Михаил Кистанов и Blues'n'Roads
     token: blues-n-roads
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry

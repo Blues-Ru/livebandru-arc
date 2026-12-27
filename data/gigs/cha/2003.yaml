@@ -25,9 +25,32 @@
   club_id: 73
   club_name: ЦДХ
   club_token: cha
+  extra_bands:
+  - id: 52
+    name: Blues Doctors
+    token: blues-doctors
+  - id: 42
+    name: Петрович & The Bluesmakers
+    token: bluesmakers
+  - id: 728
+    name: Бэнд Михаила Владимирова
+    token: bmv
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
+  - id: 28
+    name: Станция Мир
+    token: st-mir
 - id: 2705
   date: '2003-11-08'
   band_name: Scott Henderson - мастер-класс
   club_id: 73
   club_name: ЦДХ
   club_token: cha
+  extra_bands:
+  - id: 805
+    name: Scott Henderson
+    token: scott-henderson

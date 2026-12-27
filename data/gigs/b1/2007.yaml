@@ -6,11 +6,8 @@
   club_token: b1
   club_name_raw: B1 MAXIMUM -www.b1club.ru
   price: '1200'
-- id: 7413
-  date: '2007-04-21'
-  band_name: Tito & Tarantula (USA)& Hula Hoop
-  club_id: 131
-  club_name: Б1 Maximum
-  club_token: b1
-  club_name_raw: B1 MAXIMUM -www.b1club.ru
-  price: '1200'
+  extra_bands:
+  - id: 158
+    name: HulaHoop
+    token: hula-hoop
+  verified: false

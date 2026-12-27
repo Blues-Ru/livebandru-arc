@@ -32,7 +32,10 @@
   club_token: orakul-bozhestvennoj-butylki
 - id: 4339
   date: '2005-03-12'
-  band_name: 'Soulmate '
+  band_id: 53
+  band_name: Soul Mate
+  band_token: soulmate
+  band_name_raw: 'Soulmate '
   club_id: 32
   club_name: Оракул божественной бутылки
   club_token: orakul-bozhestvennoj-butylki
@@ -51,6 +54,7 @@
   club_name: Оракул божественной бутылки
   club_token: orakul-bozhestvennoj-butylki
   price: 100 руб.
+  verified: false
 - id: 4710
   date: '2005-05-19'
   band_id: 46

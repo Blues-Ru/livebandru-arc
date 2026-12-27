@@ -23,6 +23,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 706
+    name: Марракеш блюз бэнд
+    token: marrakesh
 - id: 65010
   date: '2017-05-22'
   time: '21:00'
@@ -258,6 +262,9 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 62937
   date: '2017-01-21'
   time: '20:30'
@@ -278,6 +285,9 @@
   - id: 1
     name: Blues Cousins
     token: blues-cousins
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 62939
   date: '2017-01-21'
   time: '23:30'
@@ -346,6 +356,9 @@
   - id: 1
     name: Blues Cousins
     token: blues-cousins
+  - id: 438
+    name: Ксения Федулова
+    token: ksenia-fedulova
 - id: 62894
   date: '2017-01-02'
   time: '19:00'
@@ -594,24 +607,6 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 63143
-  date: '2017-02-04'
-  time: '19:30'
-  band_id: 720
-  band_name: Mr. KingBee
-  band_token: mr-kingbee
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  price: 500 руб.
-  comments: '"Mr. KingBee" - это: - старый добрый блюз с новым звучанием - музыка,
-    которая однажды сломала расовые предрассудки - душераздирающий плач губной гармоники
-    и чувственный вокал - рев струн и пронзающие насквозь гитарные соло - жгучая смесь
-    мощного грува барабанно-басовой секции Благодаря этому мы способны выступать в
-    разных концертных условиях: Большие сцены на многотысячных фестивалях, где ноги
-    перестанут вас слушаться под Мадди Уотерса; маленькие заведения и анти-кафе, где
-    нужно играть так тихо, что сам Сонни Бой Вильямсон II захочет прийти и сказать:
-    - "One more time" (с).'
 - id: 63155
   date: '2017-02-20'
   time: '21:00'
@@ -897,15 +892,6 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 63389
-  date: '2017-02-12'
-  time: '20:00'
-  band_id: 719
-  band_name: Big City Jazz Show
-  band_token: big-city-jazz-show
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
 - id: 63390
   date: '2017-02-12'
   time: '20:00'
@@ -1002,6 +988,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 63361
   date: '2017-02-15'
   time: '21:00'
@@ -1027,6 +1017,9 @@
   - id: 4
     name: Stainless Blues Band
     token: stainless
+  - id: 35
+    name: Борис Булкин Бэнд
+    token: boris-bulkin
 - id: 63364
   date: '2017-02-25'
   time: '21:30'
@@ -1038,6 +1031,9 @@
   - id: 1
     name: Blues Cousins
     token: blues-cousins
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 63365
   date: '2017-02-25'
   time: '20:30'
@@ -1184,6 +1180,19 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 720
+    name: Mr. KingBee
+    token: mr-kingbee
+  price: 500 руб.
+  comments: '"Mr. KingBee" - это: - старый добрый блюз с новым звучанием - музыка,
+    которая однажды сломала расовые предрассудки - душераздирающий плач губной гармоники
+    и чувственный вокал - рев струн и пронзающие насквозь гитарные соло - жгучая смесь
+    мощного грува барабанно-басовой секции Благодаря этому мы способны выступать в
+    разных концертных условиях: Большие сцены на многотысячных фестивалях, где ноги
+    перестанут вас слушаться под Мадди Уотерса; маленькие заведения и анти-кафе, где
+    нужно играть так тихо, что сам Сонни Бой Вильямсон II захочет прийти и сказать:
+    - "One more time" (с).'
 - id: 63406
   date: '2017-02-04'
   time: '19:00'
@@ -1194,7 +1203,10 @@
 - id: 63408
   date: '2017-02-03'
   time: '21:30'
-  band_name: Николай Арутюнов & Funky Soul
+  band_id: 65
+  band_name: Николай Арутюнов и Funky Soul
+  band_token: nikolaj-arutyunov-i-funky-soul
+  band_name_raw: Николай Арутюнов & Funky Soul
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1214,16 +1226,6 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 63593
-  date: '2017-03-25'
-  time: '21:00'
-  band_id: 664
-  band_name: Ben Poole
-  band_token: ben-poole
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  price: 1000 руб.
 - id: 63960
   date: '2017-04-12'
   time: '20:30'
@@ -1363,6 +1365,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 63990
   date: '2017-03-05'
   time: '20:00'
@@ -1416,6 +1422,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 64000
   date: '2017-03-10'
   time: '19:00'
@@ -1493,6 +1503,9 @@
   - id: 4
     name: Stainless Blues Band
     token: stainless
+  - id: 35
+    name: Борис Булкин Бэнд
+    token: boris-bulkin
 - id: 64008
   date: '2017-03-12'
   time: '20:00'
@@ -1786,6 +1799,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 64058
   date: '2017-04-07'
   time: '23:30'
@@ -1793,6 +1810,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 64060
   date: '2017-04-08'
   time: '23:30'
@@ -2288,6 +2309,9 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 64043
   date: '2017-03-25'
   time: '20:30'
@@ -2295,6 +2319,11 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 664
+    name: Ben Poole
+    token: ben-poole
+  price: 1000 руб.
 - id: 64074
   date: '2017-04-21'
   time: '20:30'
@@ -2500,6 +2529,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 64975
   date: '2017-05-06'
   time: '19:00'
@@ -2549,6 +2582,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 64981
   date: '2017-05-08'
   time: '20:00'
@@ -2947,18 +2984,9 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
-- id: 66036
-  date: '2017-06-09'
-  time: '21:00'
-  band_name: 26 HerZ
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  price: 800 руб.
-  extra_bands:
-  - id: 61
-    name: 26 Герц
-    token: 26herz
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 66040
   date: '2017-06-10'
   time: '23:30'
@@ -2983,6 +3011,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 66038
   date: '2017-06-10'
   time: '19:00'
@@ -3106,6 +3138,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 66489
   date: '2017-07-15'
   time: '21:00'
@@ -3243,6 +3279,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 66476
   date: '2017-07-08'
   time: '23:30'
@@ -3293,6 +3333,9 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 66488
   date: '2017-07-15'
   time: '21:00'
@@ -3311,6 +3354,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 66496
   date: '2017-07-21'
   time: '21:00'
@@ -3792,6 +3839,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 67004
   date: '2017-08-04'
   time: '23:30'
@@ -3847,6 +3898,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 67029
   date: '2017-08-19'
   time: '19:00'
@@ -4005,6 +4060,9 @@
   - id: 1
     name: Blues Cousins
     token: blues-cousins
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 67008
   date: '2017-08-05'
   time: '23:30'
@@ -4149,6 +4207,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 682
+    name: Cross-Eyed Cats
+    token: crosseyed-cats
 - id: 67653
   date: '2017-09-05'
   time: '20:00'
@@ -4221,7 +4283,10 @@
 - id: 67667
   date: '2017-09-08'
   time: '19:00'
-  band_name: Lofty Band
+  band_id: 228
+  band_name: LoftyBand
+  band_token: loftyband
+  band_name_raw: Lofty Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -4252,15 +4317,9 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
-- id: 67672
-  date: '2017-09-09'
-  time: '20:30'
-  band_id: 653
-  band_name: Julian Burdock
-  band_token: julian-burdock
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 67673
   date: '2017-09-09'
   time: '21:30'
@@ -4329,6 +4388,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 67681
   date: '2017-09-15'
   time: '19:00'
@@ -4626,6 +4689,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 67698
   date: '2017-09-23'
   time: '21:30'
@@ -5231,6 +5298,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 68345
   date: '2017-10-29'
   time: '20:00'
@@ -5305,10 +5376,17 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 69015
   date: '2017-11-04'
   time: '19:00'
-  band_name: Николай Арутюнов & Funky Soul
+  band_id: 65
+  band_name: Николай Арутюнов и Funky Soul
+  band_token: nikolaj-arutyunov-i-funky-soul
+  band_name_raw: Николай Арутюнов & Funky Soul
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -5704,6 +5782,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 69054
   date: '2017-11-24'
   time: '21:30'
@@ -6037,6 +6119,9 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 69574
   date: '2017-12-22'
   time: '20:30'
@@ -6075,6 +6160,9 @@
   - id: 1
     name: Blues Cousins
     token: blues-cousins
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 69578
   date: '2017-12-23'
   time: '23:30'
@@ -6082,6 +6170,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 69579
   date: '2017-12-24'
   time: '20:00'
@@ -6173,7 +6265,10 @@
 - id: 69556
   date: '2017-12-09'
   time: '19:00'
-  band_name: Николай Арутюнов & Funky Soul
+  band_id: 65
+  band_name: Николай Арутюнов и Funky Soul
+  band_token: nikolaj-arutyunov-i-funky-soul
+  band_name_raw: Николай Арутюнов & Funky Soul
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe

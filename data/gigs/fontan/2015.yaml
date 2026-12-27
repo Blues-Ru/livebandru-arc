@@ -115,6 +115,10 @@
   club_id: 389
   club_name: Фонтан
   club_token: fontan
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 51377
   date: '2015-05-13'
   time: '19:00'

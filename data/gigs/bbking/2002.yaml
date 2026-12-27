@@ -8,10 +8,14 @@
   club_token: bbking
 - id: 1358
   date: '2002-01-10'
+  band_id: 35
   band_name: Борис Булкин Бэнд
+  band_token: boris-bulkin
+  band_name_raw: Борис Булкин Бэнд
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  verified: false
 - id: 1367
   date: '2002-01-01'
   band_id: 11
@@ -92,7 +96,10 @@
   club_token: bbking
 - id: 1410
   date: '2002-01-17'
+  band_id: 81
   band_name: Rattlesnakes
+  band_token: rattlesnakes
+  band_name_raw: Rattlesnakes
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -138,6 +145,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 87
+    name: Мистер Твистер
+    token: mister-twister
 - id: 1432
   date: '2002-02-09'
   band_name: Blast
@@ -166,6 +177,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 43
+    name: Алексей "White" Белов и Удачное Приобретение
+    token: white
 - id: 1451
   date: '2002-02-21'
   band_id: 22
@@ -176,7 +191,10 @@
   club_token: bbking
 - id: 1464
   date: '2002-02-08'
-  band_name: The BLUES RHYTHM SECTION
+  band_id: 36
+  band_name: Blues Rhythm Section
+  band_token: blues-rhythm-section
+  band_name_raw: The BLUES RHYTHM SECTION
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -212,7 +230,10 @@
   club_token: bbking
 - id: 1545
   date: '2002-03-01'
-  band_name: Мистер-Твистер
+  band_id: 87
+  band_name: Мистер Твистер
+  band_token: mister-twister
+  band_name_raw: Мистер-Твистер
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -241,13 +262,19 @@
   club_token: bbking
 - id: 1549
   date: '2002-03-08'
+  band_id: 57
   band_name: No Problem
+  band_token: no-problem
+  band_name_raw: No Problem
   club_id: 5
   club_name: B.B.King
   club_token: bbking
 - id: 1550
   date: '2002-03-09'
-  band_name: Старая гвардия (снова в бою)
+  band_id: 85
+  band_name: Старая Гвардия
+  band_token: staraya-guardia
+  band_name_raw: Старая гвардия (снова в бою)
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -277,7 +304,10 @@
   club_token: bbking
 - id: 1610
   date: '2002-03-29'
+  band_id: 57
   band_name: No Problem
+  band_token: no-problem
+  band_name_raw: No Problem
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -325,7 +355,10 @@
   club_token: bbking
 - id: 1669
   date: '2002-04-13'
+  band_id: 43
   band_name: Алексей "White" Белов и Удачное Приобретение
+  band_token: white
+  band_name_raw: Алексей "White" Белов и Удачное Приобретение
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -432,7 +465,10 @@
   club_token: bbking
 - id: 1729
   date: '2002-05-10'
+  band_id: 57
   band_name: No Problem
+  band_token: no-problem
+  band_name_raw: No Problem
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -452,14 +488,20 @@
   club_token: bbking
 - id: 1758
   date: '2002-05-27'
-  band_name: Vidar Busk (вечеринка для своих)
+  band_id: 798
+  band_name: Vidar Busk
+  band_token: vidar-busk
+  band_name_raw: Vidar Busk (вечеринка для своих)
   club_id: 5
   club_name: B.B.King
   club_token: bbking
   price: 200р.
 - id: 1759
   date: '2002-05-23'
+  band_id: 38
   band_name: Серебряный Рубль
+  band_token: serebryanyj-rubl
+  band_name_raw: Серебряный Рубль
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -531,7 +573,10 @@
   club_token: bbking
 - id: 1820
   date: '2002-06-21'
+  band_id: 86
   band_name: Dans Ramblers
+  band_token: dans-ramblers
+  band_name_raw: Dans Ramblers
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -575,6 +620,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 1839
   date: '2002-07-24'
   band_id: 19
@@ -593,10 +642,14 @@
   club_token: bbking
 - id: 1849
   date: '2002-07-26'
+  band_id: 87
   band_name: Мистер Твистер
+  band_token: mister-twister
+  band_name_raw: Мистер Твистер
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  verified: false
 - id: 1850
   date: '2002-07-27'
   band_name: Николай Арутюнов и "Чер-та"
@@ -635,6 +688,7 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  verified: false
 - id: 1906
   date: '2002-09-05'
   band_id: 20
@@ -645,7 +699,10 @@
   club_token: bbking
 - id: 1910
   date: '2002-09-11'
+  band_id: 41
   band_name: Lonesome Blues Band
+  band_token: lonesome-blues-band
+  band_name_raw: Lonesome Blues Band
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -705,7 +762,10 @@
   club_token: bbking
 - id: 1956
   date: '2002-10-05'
-  band_name: Ваня Жук & Juke Band
+  band_id: 62
+  band_name: Ваня Жук & The Juke Band
+  band_token: vanya-zhuk-the-juke-band
+  band_name_raw: Ваня Жук & Juke Band
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -723,6 +783,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 57
+    name: No Problem
+    token: no-problem
 - id: 2019
   date: '2002-10-12'
   band_id: 7
@@ -737,6 +801,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 43
+    name: Алексей "White" Белов и Удачное Приобретение
+    token: white
 - id: 2033
   date: '2002-10-31'
   band_id: 33
@@ -777,6 +845,7 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  verified: false
 - id: 2086
   date: '2002-12-01'
   band_name: Супер-предложение! Джем с Juk Band
@@ -793,13 +862,19 @@
   club_token: bbking
 - id: 2101
   date: '2002-12-11'
+  band_id: 41
   band_name: Lonesome Blues Band
+  band_token: lonesome-blues-band
+  band_name_raw: Lonesome Blues Band
   club_id: 5
   club_name: B.B.King
   club_token: bbking
 - id: 2102
   date: '2002-12-12'
+  band_id: 7
   band_name: Crossroadz
+  band_token: crossroadz
+  band_name_raw: Crossroadz
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -809,6 +884,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 86
+    name: Dans Ramblers
+    token: dans-ramblers
 - id: 2119
   date: '2002-12-19'
   band_id: 40

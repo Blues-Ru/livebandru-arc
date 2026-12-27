@@ -14,6 +14,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 9765
   date: '2009-01-01'
   time: '20:30'
@@ -54,6 +58,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 90
+    name: The Aftermath
+    token: aftermath
 - id: 9772
   date: '2009-01-04'
   time: '18:00'
@@ -100,6 +108,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 400 руб.
+  extra_bands:
+  - id: 101
+    name: RawCats'88
+    token: raw-cats-88
 - id: 9779
   date: '2009-01-12'
   time: '21:00'
@@ -159,6 +171,19 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
+  - id: 595
+    name: Ольга Олейникова
+    token: olga-oleynikova
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 9843
   date: '2009-01-15'
   time: '21:00'
@@ -312,10 +337,23 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 9860
   date: '2009-01-29'
   time: '21:00'
-  band_name: the Rattle Snakes
+  band_id: 81
+  band_name: Rattlesnakes
+  band_token: rattlesnakes
+  band_name_raw: the Rattle Snakes
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -323,7 +361,10 @@
 - id: 9861
   date: '2009-01-30'
   time: '21:00'
-  band_name: Omar Itcovici & the KingSize
+  band_id: 88
+  band_name: Omar Itcovici & The Kingsize
+  band_token: omar
+  band_name_raw: Omar Itcovici & the KingSize
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -417,7 +458,10 @@
 - id: 9897
   date: '2009-02-07'
   time: '21:00'
+  band_id: 101
   band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: RawCats'88
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -469,10 +513,26 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
+  - id: 122
+    name: Алена Иванова и MC-Band
+    token: mc-band
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 9903
   date: '2009-02-12'
   time: '20:30'
-  band_name: '***Mama''s Bad Boys***'
+  band_id: 203
+  band_name: Mama's Bad Boys
+  band_token: mamas-bad-boys
+  band_name_raw: '***Mama''s Bad Boys***'
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -648,6 +708,16 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 9998
   date: '2009-02-26'
   time: '21:00'
@@ -681,7 +751,10 @@
 - id: 10001
   date: '2009-02-28'
   time: '21:00'
+  band_id: 85
   band_name: Старая Гвардия
+  band_token: staraya-guardia
+  band_name_raw: Старая Гвардия
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -837,6 +910,19 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
+  - id: 595
+    name: Ольга Олейникова
+    token: olga-oleynikova
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 10064
   date: '2009-03-12'
   time: '19:00'
@@ -845,6 +931,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 400 руб.
+  extra_bands:
+  - id: 81
+    name: Rattlesnakes
+    token: rattlesnakes
+  - id: 101
+    name: RawCats'88
+    token: raw-cats-88
 - id: 10065
   date: '2009-03-13'
   time: '21:00'
@@ -942,6 +1035,16 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 10130
   date: '2009-03-26'
   time: '21:00'
@@ -955,7 +1058,10 @@
 - id: 10131
   date: '2009-03-27'
   time: '21:00'
+  band_id: 61
   band_name: 26 Герц
+  band_token: 26herz
+  band_name_raw: 26 Герц
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1132,6 +1238,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 600 руб.
+  extra_bands:
+  - id: 809
+    name: Tad Robinson
+    token: tad-robinson
 - id: 10174
   date: '2009-04-09'
   time: '21:00'
@@ -1145,7 +1255,10 @@
 - id: 10175
   date: '2009-04-10'
   time: '21:00'
+  band_id: 85
   band_name: Старая Гвардия
+  band_token: staraya-guardia
+  band_name_raw: Старая Гвардия
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1153,7 +1266,10 @@
 - id: 10177
   date: '2009-04-11'
   time: '21:00'
-  band_name: Omar Itcovici & the King Size
+  band_id: 88
+  band_name: Omar Itcovici & The Kingsize
+  band_token: omar
+  band_name_raw: Omar Itcovici & the King Size
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1237,6 +1353,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 164
+    name: Михаил Кистанов и Blues'n'Roads
+    token: blues-n-roads
 - id: 10074
   date: '2009-03-20'
   time: '21:00'
@@ -1255,6 +1375,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 10180
   date: '2009-04-13'
   time: '21:00'
@@ -1449,7 +1573,10 @@
 - id: 10263
   date: '2009-05-07'
   time: '21:00'
+  band_id: 101
   band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: RawCats'88
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1535,7 +1662,10 @@
 - id: 10300
   date: '2009-05-13'
   time: '21:00'
-  band_name: Юрий Каверкин & Nothing personal
+  band_id: 58
+  band_name: Юрий Каверкин и Nothing Personal
+  band_token: kaverkin
+  band_name_raw: Юрий Каверкин & Nothing personal
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1553,7 +1683,10 @@
 - id: 10303
   date: '2009-05-16'
   time: '21:00'
-  band_name: '*** Листья Травы (Казань)'
+  band_id: 117
+  band_name: Листья Травы
+  band_token: leaves-of-grass
+  band_name_raw: '*** Листья Травы (Казань)'
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1586,6 +1719,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 400 руб.
+  extra_bands:
+  - id: 81
+    name: Rattlesnakes
+    token: rattlesnakes
+  - id: 101
+    name: RawCats'88
+    token: raw-cats-88
 - id: 10312
   date: '2009-05-23'
   time: '21:00'
@@ -1708,6 +1848,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 600 руб.
+  extra_bands:
+  - id: 792
+    name: Enrico Crivellaro
+    token: enrico-crivellaro
+  - id: 793
+    name: Brian Templeton
+    token: brian-templeton
 - id: 10301
   date: '2009-05-14'
   time: '21:00'
@@ -1756,6 +1903,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 400 руб.
+  extra_bands:
+  - id: 91
+    name: Dynamic James
+    token: dynamic-james
 - id: 10404
   date: '2009-06-05'
   time: '23:30'
@@ -1818,6 +1969,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 10319
   date: '2009-05-29'
   time: '21:00'
@@ -1886,6 +2041,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 10508
   date: '2009-06-29'
   time: '20:00'
@@ -2048,7 +2207,10 @@
 - id: 10526
   date: '2009-07-08'
   time: '21:00'
-  band_name: Юрий Каверкин & Nothing personal
+  band_id: 58
+  band_name: Юрий Каверкин и Nothing Personal
+  band_token: kaverkin
+  band_name_raw: Юрий Каверкин & Nothing personal
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2353,6 +2515,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 103
+    name: Eirik Bergene
+    token: eirik-bergene
 - id: 10305
   date: '2009-05-17'
   time: '18:00'
@@ -2475,7 +2641,10 @@
 - id: 10675
   date: '2009-08-12'
   time: '21:00'
-  band_name: Юрий Каверкин & Nothing personal
+  band_id: 58
+  band_name: Юрий Каверкин и Nothing Personal
+  band_token: kaverkin
+  band_name_raw: Юрий Каверкин & Nothing personal
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2574,7 +2743,10 @@
 - id: 10687
   date: '2009-08-22'
   time: '21:00'
+  band_id: 101
   band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: RawCats'88
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3060,7 +3232,10 @@
 - id: 10410
   date: '2009-06-10'
   time: '21:00'
-  band_name: Юрий Каверкин & Nothing personal
+  band_id: 58
+  band_name: Юрий Каверкин и Nothing Personal
+  band_token: kaverkin
+  band_name_raw: Юрий Каверкин & Nothing personal
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3372,6 +3547,9 @@
   - id: 19
     name: Dr. Nick
     token: dr-nick
+  - id: 595
+    name: Ольга Олейникова
+    token: olga-oleynikova
 - id: 11052
   date: '2009-10-20'
   time: '21:00'
@@ -3380,6 +3558,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
+  extra_bands:
+  - id: 470
+    name: Blues Gravity
+    token: blues-gravity
 - id: 11053
   date: '2009-10-22'
   time: '21:00'
@@ -3486,6 +3668,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 400 руб.
+  extra_bands:
+  - id: 411
+    name: Гастарбайтер Блюз
+    token: gastarbayter-blues
 - id: 11064
   date: '2009-10-30'
   time: '21:00'
@@ -3640,6 +3826,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
+  extra_bands:
+  - id: 164
+    name: Михаил Кистанов и Blues'n'Roads
+    token: blues-n-roads
 - id: 11080
   date: '2009-11-12'
   time: '21:00'

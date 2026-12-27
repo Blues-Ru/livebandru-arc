@@ -5,6 +5,7 @@
   band_token: stainless
   club_name: Diskovery
   city_id: 1
+  verified: false
 - id: 2155
   date: '2003-01-24'
   band_name: Rost'n'Roll Band
@@ -28,12 +29,18 @@
   price: бесплатный
 - id: 2258
   date: '2003-03-22'
+  band_id: 41
   band_name: Lonesome Blues Band
+  band_token: lonesome-blues-band
+  band_name_raw: Lonesome Blues Band
   club_name: Огород
   city_id: 1
 - id: 2260
   date: '2003-03-15'
+  band_id: 41
   band_name: Lonesome Blues Band
+  band_token: lonesome-blues-band
+  band_name_raw: Lonesome Blues Band
   club_name: Australia Open
   city_id: 1
 - id: 2279
@@ -110,11 +117,19 @@
   band_name: 'ОЧАКОВО-БЛЮЗ: B.B. & The Blues Shacks (Германия)'
   club_name: Zeppelin
   city_id: 1
+  extra_bands:
+  - id: 795
+    name: B.B. & The Blues Shacks
+    token: bb-the-blues-shacks
 - id: 2552
   date: '2003-09-07'
   band_name: 'ОЧАКОВО-БЛЮЗ: B.B. & The Blues Shacks (Германия)'
   club_name: Воронеж, 100 ручьев
   city_id: 1
+  extra_bands:
+  - id: 795
+    name: B.B. & The Blues Shacks
+    token: bb-the-blues-shacks
 - id: 2636
   date: '2003-10-05'
   band_id: 7
@@ -161,12 +176,18 @@
   city_id: 1
 - id: 2789
   date: '2003-11-11'
-  band_name: Bottlenecks Boogie Band (Гелюта - Братецкий)
+  band_id: 59
+  band_name: The Bottlenecks Boogie Band
+  band_token: the-bottlenecks-boogie-band
+  band_name_raw: Bottlenecks Boogie Band (Гелюта - Братецкий)
   club_name: Курск
   city_id: 1
 - id: 2790
   date: '2003-11-25'
-  band_name: Bottlenecks Boogie Band (Гелюта - Братецкий)
+  band_id: 59
+  band_name: The Bottlenecks Boogie Band
+  band_token: the-bottlenecks-boogie-band
+  band_name_raw: Bottlenecks Boogie Band (Гелюта - Братецкий)
   club_name: Курск
   city_id: 1
 - id: 2809
@@ -213,3 +234,4 @@
   club_name: Мытищи, театр «Фэст»
   city_id: 1
   price: 150-250
+  verified: false

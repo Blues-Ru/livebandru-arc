@@ -308,6 +308,10 @@
   club_id: 48
   club_name: Филармония джазовой музыки
   club_token: jazz-hall
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 24681
   date: '2012-02-19'
   time: '19:00'
@@ -1072,6 +1076,10 @@
   club_id: 48
   club_name: Филармония джазовой музыки
   club_token: jazz-hall
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 28101
   date: '2012-06-20'
   time: '19:00'
@@ -1386,6 +1394,10 @@
   club_id: 48
   club_name: Филармония джазовой музыки
   club_token: jazz-hall
+  extra_bands:
+  - id: 24
+    name: Belinov Blues Band
+    token: belinov-blues-band
 - id: 28886
   date: '2012-07-06'
   time: '19:00'
@@ -1553,6 +1565,10 @@
   club_id: 48
   club_name: Филармония джазовой музыки
   club_token: jazz-hall
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 29284
   date: '2012-08-02'
   time: '20:00'
@@ -2418,6 +2434,10 @@
   club_id: 48
   club_name: Филармония джазовой музыки
   club_token: jazz-hall
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 32225
   date: '2012-12-25'
   time: '19:00'

@@ -2613,6 +2613,10 @@
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
   price: 1500-2000 руб.
+  extra_bands:
+  - id: 805
+    name: Scott Henderson
+    token: scott-henderson
 - id: 39187
   date: '2013-10-31'
   time: '20:00'

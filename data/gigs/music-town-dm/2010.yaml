@@ -53,6 +53,10 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 11487
   date: '2010-01-11'
   time: '22:00'
@@ -418,6 +422,9 @@
   - id: 63
     name: Вадим Иващенко и The Boneshakers
     token: ivaschenko
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
 - id: 11869
   date: '2010-03-26'
   time: '22:00'
@@ -908,6 +915,9 @@
   - id: 80
     name: Lex & Team
     token: lex-n-team
+  - id: 728
+    name: Бэнд Михаила Владимирова
+    token: bmv
 - id: 12466
   date: '2010-08-21'
   time: '22:00'

@@ -9,7 +9,10 @@
   price: 200 руб.
 - id: 6981
   date: '2007-01-12'
+  band_id: 285
   band_name: Richie's Blues Band
+  band_token: richies-blues-band
+  band_name_raw: Richie's Blues Band
   club_id: 98
   club_name: Трамплин
   club_token: tramplin
@@ -60,7 +63,10 @@
   club_token: tramplin
 - id: 7383
   date: '2007-04-12'
+  band_id: 285
   band_name: Richie's Blues Band
+  band_token: richies-blues-band
+  band_name_raw: Richie's Blues Band
   club_id: 98
   club_name: Трамплин
   club_token: tramplin

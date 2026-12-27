@@ -1027,6 +1027,10 @@
   club_id: 143
   club_name: Клуб Игоря Бутмана
   club_token: butman-club-taganka
+  extra_bands:
+  - id: 65
+    name: Николай Арутюнов и Funky Soul
+    token: nikolaj-arutyunov-i-funky-soul
 - id: 36393
   date: '2013-06-01'
   time: '20:30'

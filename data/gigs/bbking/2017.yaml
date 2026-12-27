@@ -12,6 +12,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 62866
   date: '2017-01-04'
   time: '20:30'
@@ -19,6 +23,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 62867
   date: '2017-01-05'
   time: '20:30'
@@ -49,7 +57,10 @@
 - id: 62870
   date: '2017-01-08'
   time: '20:30'
+  band_id: 727
   band_name: Reflections Duo
+  band_token: reflections-duo
+  band_name_raw: Reflections Duo
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -139,6 +150,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 62881
   date: '2017-01-20'
   time: '20:30'
@@ -356,6 +371,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 438
+    name: Ксения Федулова
+    token: ksenia-fedulova
 - id: 63336
   date: '2017-02-11'
   time: '20:30'
@@ -366,7 +385,10 @@
 - id: 63337
   date: '2017-02-12'
   time: '20:30'
+  band_id: 682
   band_name: Cross-Eyed Cats
+  band_token: crosseyed-cats
+  band_name_raw: Cross-Eyed Cats
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -418,6 +440,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 728
+    name: Бэнд Михаила Владимирова
+    token: bmv
 - id: 63344
   date: '2017-02-23'
   time: '20:30'
@@ -466,6 +492,9 @@
   - id: 12
     name: Денис Мажуков и Off Beat
     token: offbeat
+  - id: 108
+    name: Денис Мажуков и Алексей Блохин - "Два Рояля"
+    token: mazhukov-blokhin
 - id: 63343
   date: '2017-02-22'
   time: '20:30'
@@ -497,7 +526,10 @@
 - id: 63917
   date: '2017-03-29'
   time: '20:30'
+  band_id: 728
   band_name: Бэнд Михаила Владимирова
+  band_token: bmv
+  band_name_raw: Бэнд Михаила Владимирова
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -535,6 +567,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 64191
   date: '2017-03-24'
   time: '20:30'
@@ -611,6 +647,9 @@
   - id: 12
     name: Денис Мажуков и Off Beat
     token: offbeat
+  - id: 108
+    name: Денис Мажуков и Алексей Блохин - "Два Рояля"
+    token: mazhukov-blokhin
 - id: 63902
   date: '2017-03-09'
   time: '20:30'
@@ -818,6 +857,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 728
+    name: Бэнд Михаила Владимирова
+    token: bmv
 - id: 64366
   date: '2017-04-09'
   time: '20:30'
@@ -843,6 +886,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 64352
   date: '2017-04-01'
   time: '20:30'
@@ -850,6 +897,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 64353
   date: '2017-04-02'
   time: '20:30'
@@ -857,6 +908,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
 - id: 64356
   date: '2017-04-17'
   time: '20:30'
@@ -1059,7 +1114,10 @@
 - id: 64952
   date: '2017-05-27'
   time: '20:30'
-  band_name: Kenny Wayne
+  band_id: 779
+  band_name: Kenny "Blues Boss" Wayne
+  band_token: kenny-blues-boss-wayne
+  band_name_raw: Kenny Wayne
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1070,6 +1128,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 728
+    name: Бэнд Михаила Владимирова
+    token: bmv
 - id: 64730
   date: '2017-06-01'
   time: '20:30'
@@ -1185,6 +1247,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
 - id: 64937
   date: '2017-05-09'
   time: '20:30'
@@ -1212,6 +1278,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 420
+    name: Санчилло / Братецкий. Секретная Лаборатория
+    token: secret-lab
 - id: 64940
   date: '2017-05-12'
   time: '20:30'
@@ -1618,6 +1688,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
 - id: 66372
   date: '2017-07-13'
   time: '20:30'
@@ -1664,6 +1738,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 66379
   date: '2017-07-22'
   time: '20:30'
@@ -1698,6 +1776,9 @@
   - id: 15
     name: Modern Blues Band
     token: modern-blues-band
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
 - id: 66383
   date: '2017-07-28'
   time: '20:30'
@@ -1705,6 +1786,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 66384
   date: '2017-07-29'
   time: '20:30'
@@ -2066,6 +2151,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 438
+    name: Ксения Федулова
+    token: ksenia-fedulova
 - id: 67717
   date: '2017-09-06'
   time: '20:30'
@@ -2327,13 +2416,6 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
-- id: 68277
-  date: '2017-10-26'
-  time: '20:30'
-  band_name: Frank Ash (UK)
-  club_id: 5
-  club_name: B.B.King
-  club_token: bbking
 - id: 68278
   date: '2017-10-27'
   time: '20:30'
@@ -2496,6 +2578,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 68908
   date: '2017-11-05'
   time: '20:30'
@@ -2512,6 +2598,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 763
+    name: Тамара Оген & Magnet Vox
+    token: tamara-ogen
 - id: 68910
   date: '2017-11-07'
   time: '20:30'
@@ -2637,6 +2727,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 68927
   date: '2017-11-23'
   time: '20:30'
@@ -2843,6 +2937,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 69515
   date: '2017-12-10'
   time: '20:30'

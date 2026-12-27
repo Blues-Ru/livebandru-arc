@@ -92,6 +92,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 66
+    name: Егор Майоров и Сергей Виноградов
+    token: egor-majorov-i-sergej-vinogradov
 - id: 7039
   date: '2007-01-22'
   band_name: Jazz Monday c Настей Глазковой
@@ -124,7 +128,10 @@
   club_token: bbking
 - id: 7043
   date: '2007-01-27'
-  band_name: Rockin’ Dad
+  band_id: 70
+  band_name: Rockin' Dad
+  band_token: rockindad
+  band_name_raw: Rockin’ Dad
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -134,6 +141,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 7045
   date: '2007-01-29'
   band_name: Jazz Monday c Настей Глазковой
@@ -174,7 +188,10 @@
   club_token: bbking
 - id: 7110
   date: '2007-02-15'
+  band_id: 71
   band_name: Арсен Шомахов
+  band_token: arsen-shomakhov
+  band_name_raw: Арсен Шомахов
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -198,6 +215,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 7115
   date: '2007-02-05'
   band_name: Jazz Monday c Настей Глазковой
@@ -222,13 +246,19 @@
   club_token: bbking
 - id: 7118
   date: '2007-02-09'
-  band_name: Rattle Snakes
+  band_id: 81
+  band_name: Rattlesnakes
+  band_token: rattlesnakes
+  band_name_raw: Rattle Snakes
   club_id: 5
   club_name: B.B.King
   club_token: bbking
 - id: 7119
   date: '2007-02-10'
+  band_id: 85
   band_name: Старая Гвардия
+  band_token: staraya-guardia
+  band_name_raw: Старая Гвардия
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -238,6 +268,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 66
+    name: Егор Майоров и Сергей Виноградов
+    token: egor-majorov-i-sergej-vinogradov
 - id: 7121
   date: '2007-02-12'
   band_name: Jazz Monday c Настей Глазковой
@@ -258,6 +292,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
 - id: 7124
   date: '2007-02-16'
   band_name: Эроплан
@@ -337,6 +375,19 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 7222
   date: '2007-03-07'
   band_id: 13
@@ -403,6 +454,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 108
+    name: Денис Мажуков и Алексей Блохин - "Два Рояля"
+    token: mazhukov-blokhin
+  - id: 12
+    name: Денис Мажуков и Off Beat
+    token: offbeat
 - id: 7238
   date: '2007-03-12'
   band_name: Jazz Monday  с Настей Глазковой
@@ -411,7 +469,10 @@
   club_token: bbking
 - id: 7239
   date: '2007-03-13'
-  band_name: PHIL GUY!
+  band_id: 790
+  band_name: Phil Guy
+  band_token: phil-guy
+  band_name_raw: PHIL GUY!
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -449,7 +510,10 @@
   club_token: bbking
 - id: 7267
   date: '2007-03-16'
+  band_id: 71
   band_name: Арсен Шомахов
+  band_token: arsen-shomakhov
+  band_name_raw: Арсен Шомахов
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -481,6 +545,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 7272
   date: '2007-03-19'
   band_name: Jazz Monday c Настей Глазковой
@@ -543,6 +614,16 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 12
+    name: Денис Мажуков и Off Beat
+    token: offbeat
 - id: 7281
   date: '2007-04-07'
   band_id: 18
@@ -559,7 +640,10 @@
   club_token: bbking
 - id: 7285
   date: '2007-03-31'
+  band_id: 804
   band_name: Dave Hole
+  band_token: dave-hole
+  band_name_raw: Dave Hole
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -623,9 +707,16 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 71
+    name: Арсен Шомахов
+    token: arsen-shomakhov
 - id: 7386
   date: '2007-04-06'
+  band_id: 85
   band_name: Старая Гвардия
+  band_token: staraya-guardia
+  band_name_raw: Старая Гвардия
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -677,6 +768,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 7394
   date: '2007-04-16'
   band_name: Jazz Monday c Настей Глазковой
@@ -735,6 +833,16 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 7461
   date: '2007-04-28'
   band_id: 65
@@ -749,6 +857,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 108
+    name: Денис Мажуков и Алексей Блохин - "Два Рояля"
+    token: mazhukov-blokhin
+  - id: 12
+    name: Денис Мажуков и Off Beat
+    token: offbeat
 - id: 7463
   date: '2007-04-30'
   band_name: Jazz Monday c Настей Глазковой
@@ -895,6 +1010,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 7521
   date: '2007-05-14'
   band_name: Jazz Monday c Настей Глазковой
@@ -915,6 +1037,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 7525
   date: '2007-05-17'
   band_id: 7
@@ -925,7 +1051,10 @@
   club_token: bbking
 - id: 7526
   date: '2007-05-18'
-  band_name: Старая гвардия
+  band_id: 85
+  band_name: Старая Гвардия
+  band_token: staraya-guardia
+  band_name_raw: Старая гвардия
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -985,6 +1114,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 87
+    name: Мистер Твистер
+    token: mister-twister
 - id: 7535
   date: '2007-05-27'
   band_id: 27
@@ -1005,6 +1138,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 108
+    name: Денис Мажуков и Алексей Блохин - "Два Рояля"
+    token: mazhukov-blokhin
+  - id: 12
+    name: Денис Мажуков и Off Beat
+    token: offbeat
 - id: 7538
   date: '2007-05-30'
   band_name: Jam CLUB №1
@@ -1181,6 +1321,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 108
+    name: Денис Мажуков и Алексей Блохин - "Два Рояля"
+    token: mazhukov-blokhin
+  - id: 12
+    name: Денис Мажуков и Off Beat
+    token: offbeat
 - id: 7727
   date: '2007-06-25'
   band_name: Jazz Monday c Настей Глазковой
@@ -1209,7 +1356,10 @@
   club_token: bbking
 - id: 7731
   date: '2007-06-29'
+  band_id: 85
   band_name: Старая Гвардия
+  band_token: staraya-guardia
+  band_name_raw: Старая Гвардия
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1283,7 +1433,10 @@
   club_token: bbking
 - id: 7765
   date: '2007-07-06'
-  band_name: Jumping Cats
+  band_id: 46
+  band_name: The Jumping Cats
+  band_token: jumping-cats
+  band_name_raw: Jumping Cats
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1301,6 +1454,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 7768
   date: '2007-07-09'
   band_name: Jazz Monday c  Настей Глазковой
@@ -1413,7 +1573,10 @@
   club_token: bbking
 - id: 7858
   date: '2007-07-28'
+  band_id: 85
   band_name: Старая Гвардия
+  band_token: staraya-guardia
+  band_name_raw: Старая Гвардия
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1473,7 +1636,10 @@
   club_token: bbking
 - id: 7870
   date: '2007-08-09'
-  band_name: Sobo (Израиль)
+  band_id: 153
+  band_name: SOBO
+  band_token: sobo
+  band_name_raw: Sobo (Израиль)
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1605,6 +1771,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 7940
   date: '2007-08-27'
   band_name: Jazz Monday c  Настей Глазковой
@@ -1631,6 +1801,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
 - id: 7946
   date: '2007-09-03'
   band_name: Jazz Monday c  Настей Глазковой
@@ -1647,7 +1821,10 @@
   club_token: bbking
 - id: 7948
   date: '2007-09-06'
+  band_id: 53
   band_name: Soul Mate
+  band_token: soulmate
+  band_name_raw: Soul Mate
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1711,6 +1888,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 7957
   date: '2007-09-17'
   band_name: Jazz Monday c  Настей Глазковой
@@ -1723,23 +1907,12 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
-- id: 8018
-  date: '2007-09-21'
-  band_name: Apple Jack
-  club_id: 5
-  club_name: B.B.King
-  club_token: bbking
+  verified: false
 - id: 8023
   date: '2007-09-29'
   band_id: 71
   band_name: Арсен Шомахов
   band_token: arsen-shomakhov
-  club_id: 5
-  club_name: B.B.King
-  club_token: bbking
-- id: 8024
-  date: '2007-09-21'
-  band_name: Apple Jack
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1755,6 +1928,7 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  verified: false
 - id: 8033
   date: '2007-09-20'
   band_id: 70
@@ -1801,6 +1975,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 8050
   date: '2007-09-24'
   band_name: Jazz Monday c  Настей Глазковой
@@ -1829,7 +2007,10 @@
   club_token: bbking
 - id: 8054
   date: '2007-09-28'
-  band_name: Старая гвардия
+  band_id: 85
+  band_name: Старая Гвардия
+  band_token: staraya-guardia
+  band_name_raw: Старая гвардия
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -2069,13 +2250,19 @@
   club_token: bbking
 - id: 8202
   date: '2007-11-02'
+  band_id: 81
   band_name: Rattlesnakes
+  band_token: rattlesnakes
+  band_name_raw: Rattlesnakes
   club_id: 5
   club_name: B.B.King
   club_token: bbking
 - id: 8203
   date: '2007-11-03'
-  band_name: Lex&Team
+  band_id: 80
+  band_name: Lex & Team
+  band_token: lex-n-team
+  band_name_raw: Lex&Team
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -2125,7 +2312,10 @@
   club_token: bbking
 - id: 8210
   date: '2007-11-10'
+  band_id: 53
   band_name: Soul Mate
+  band_token: soulmate
+  band_name_raw: Soul Mate
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -2135,6 +2325,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 8212
   date: '2007-11-12'
   band_name: Jazz Monday c Настей Глазковой
@@ -2163,9 +2360,16 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 791
+    name: Steve Baker
+    token: steve-baker
 - id: 8216
   date: '2007-11-17'
+  band_id: 87
   band_name: Мистер Твистер
+  band_token: mister-twister
+  band_name_raw: Мистер Твистер
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -2209,6 +2413,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 98
+    name: Bossa Bravo Club
+    token: bossa-bravo
 - id: 8247
   date: '2007-10-29'
   band_name: Jazz Monday c  Настей Глазковой
@@ -2235,6 +2443,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 71
+    name: Арсен Шомахов
+    token: arsen-shomakhov
+  - id: 120
+    name: Wolf Mail
+    token: wolf-mail
 - id: 8296
   date: '2007-12-01'
   band_id: 27
@@ -2315,7 +2530,10 @@
   club_token: bbking
 - id: 8348
   date: '2007-12-08'
+  band_id: 80
   band_name: Lex & Team
+  band_token: lex-n-team
+  band_name_raw: Lex & Team
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -2397,7 +2615,10 @@
   club_token: bbking
 - id: 8401
   date: '2007-12-22'
+  band_id: 80
   band_name: Lex & Team
+  band_token: lex-n-team
+  band_name_raw: Lex & Team
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -2407,6 +2628,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 8403
   date: '2007-12-24'
   band_name: Jazz Monday c  Настей Глазковой
@@ -2435,7 +2663,10 @@
   club_token: bbking
 - id: 8407
   date: '2007-12-28'
+  band_id: 53
   band_name: Soul Mate
+  band_token: soulmate
+  band_name_raw: Soul Mate
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -2479,19 +2710,28 @@
   club_token: bbking
 - id: 8420
   date: '2007-12-26'
-  band_name: Bosa Brava Club
+  band_id: 98
+  band_name: Bossa Bravo Club
+  band_token: bossa-bravo
+  band_name_raw: Bosa Brava Club
   club_id: 5
   club_name: B.B.King
   club_token: bbking
 - id: 8421
   date: '2007-12-28'
-  band_name: Bosa Brava Club
+  band_id: 98
+  band_name: Bossa Bravo Club
+  band_token: bossa-bravo
+  band_name_raw: Bosa Brava Club
   club_id: 5
   club_name: B.B.King
   club_token: bbking
 - id: 8422
   date: '2007-12-30'
-  band_name: Bosa Brava Club
+  band_id: 98
+  band_name: Bossa Bravo Club
+  band_token: bossa-bravo
+  band_name_raw: Bosa Brava Club
   club_id: 5
   club_name: B.B.King
   club_token: bbking

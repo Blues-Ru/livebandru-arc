@@ -37,6 +37,10 @@
   club_id: 21
   club_name: Кризис Жанра
   club_token: krizis-zhanra
+  extra_bands:
+  - id: 360
+    name: Beat Devils
+    token: beat-devils
 - id: 14193
   date: '2010-12-26'
   band_name: The White Trainers Community, Blast

@@ -163,6 +163,10 @@
   club_id: 35
   club_name: JFC Jazz Club
   club_token: jfc
+  extra_bands:
+  - id: 24
+    name: Belinov Blues Band
+    token: belinov-blues-band
 - id: 32543
   date: '2013-01-23'
   time: '20:00'
@@ -345,6 +349,10 @@
   club_id: 35
   club_name: JFC Jazz Club
   club_token: jfc
+  extra_bands:
+  - id: 681
+    name: Септет Вячеслава Ипатова
+    token: ipatov-septet
 - id: 33405
   date: '2013-02-15'
   time: '20:00'
@@ -417,6 +425,10 @@
   club_id: 35
   club_name: JFC Jazz Club
   club_token: jfc
+  extra_bands:
+  - id: 24
+    name: Belinov Blues Band
+    token: belinov-blues-band
 - id: 33415
   date: '2013-02-23'
   time: '20:00'
@@ -491,6 +503,10 @@
   club_id: 35
   club_name: JFC Jazz Club
   club_token: jfc
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 34369
   date: '2013-03-05'
   time: '19:30'
@@ -804,6 +820,10 @@
   club_id: 35
   club_name: JFC Jazz Club
   club_token: jfc
+  extra_bands:
+  - id: 547
+    name: Cleanhead Phil Speat
+    token: cleanhead-phil
 - id: 35807
   date: '2013-05-12'
   time: '15:30'
@@ -1125,6 +1145,10 @@
   club_id: 35
   club_name: JFC Jazz Club
   club_token: jfc
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 36366
   date: '2013-06-25'
   time: '19:00'
@@ -1955,6 +1979,10 @@
   club_id: 35
   club_name: JFC Jazz Club
   club_token: jfc
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 38444
   date: '2013-09-14'
   time: '19:00'
@@ -2463,6 +2491,10 @@
   club_id: 35
   club_name: JFC Jazz Club
   club_token: jfc
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 39542
   date: '2013-11-07'
   time: '19:00'
@@ -2674,6 +2706,10 @@
   club_id: 35
   club_name: JFC Jazz Club
   club_token: jfc
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 40333
   date: '2013-12-22'
   time: '19:00'

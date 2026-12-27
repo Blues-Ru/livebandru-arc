@@ -20,6 +20,13 @@
   club_id: 41
   club_name: Neo Jazz club
   club_token: neo-jazz-club
+  extra_bands:
+  - id: 31
+    name: Ines & S.B.A.
+    token: ines-sba
+  - id: 25
+    name: Splash Point
+    token: splash-point
 - id: 1476
   date: '2002-02-24'
   band_id: 21

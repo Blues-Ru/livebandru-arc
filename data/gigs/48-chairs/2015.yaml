@@ -1965,7 +1965,10 @@
 - id: 55000
   date: '2015-11-06'
   time: '21:00'
-  band_name: Suvorov's Blues Band
+  band_id: 399
+  band_name: Suvorov Blues Band
+  band_token: suvorov-blues
+  band_name_raw: Suvorov's Blues Band
   club_id: 709
   club_name: 48 Chairs
   club_token: 48-chairs

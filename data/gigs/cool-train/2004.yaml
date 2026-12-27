@@ -74,6 +74,10 @@
   club_id: 72
   club_name: Cool Train (см. Б2)
   club_token: cool-train
+  extra_bands:
+  - id: 28
+    name: Станция Мир
+    token: st-mir
 - id: 3700
   date: '2004-09-04'
   band_id: 19

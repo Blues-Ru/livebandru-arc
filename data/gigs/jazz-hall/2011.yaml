@@ -1360,6 +1360,10 @@
   club_id: 48
   club_name: Филармония джазовой музыки
   club_token: jazz-hall
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 23139
   date: '2011-12-25'
   band_name: (Утро) Джаз - детям. Для дошкольников. Ленинградский диксиленд п/у Олега
@@ -1507,6 +1511,10 @@
   club_id: 48
   club_name: Филармония джазовой музыки
   club_token: jazz-hall
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 22529
   date: '2011-10-22'
   time: '20:00'
@@ -1622,6 +1630,10 @@
   club_id: 48
   club_name: Филармония джазовой музыки
   club_token: jazz-hall
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 22544
   date: '2011-11-06'
   time: '19:00'

@@ -23,6 +23,10 @@
   club_token: ast-alfa
   price: 1500 руб.
   comments: Концерт , мастер-класс по живописи, фуршет
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 62010
   date: '2016-11-26'
   time: '18:00'

@@ -48,7 +48,10 @@
   club_token: le-club
 - id: 1689
   date: '2002-04-28'
+  band_id: 515
   band_name: Blues Mobile Band
+  band_token: blues-mobile
+  band_name_raw: Blues Mobile Band
   club_id: 14
   club_name: Le Club
   club_token: le-club
@@ -70,7 +73,10 @@
   club_token: le-club
 - id: 1753
   date: '2002-05-26'
-  band_name: Vidar Busk & His True Believers
+  band_id: 798
+  band_name: Vidar Busk
+  band_token: vidar-busk
+  band_name_raw: Vidar Busk & His True Believers
   club_id: 14
   club_name: Le Club
   club_token: le-club
@@ -115,6 +121,7 @@
   club_id: 14
   club_name: Le Club
   club_token: le-club
+  verified: false
 - id: 1909
   date: '2002-09-08'
   band_id: 1

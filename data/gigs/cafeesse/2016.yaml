@@ -1131,6 +1131,10 @@
   club_id: 547
   club_name: Эссе Джаз-кафе
   club_token: cafeesse
+  extra_bands:
+  - id: 61
+    name: 26 Герц
+    token: 26herz
 - id: 58516
   date: '2016-05-08'
   time: '15:00'

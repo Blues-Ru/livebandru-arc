@@ -20,6 +20,11 @@
   club_id: 9
   club_name: Country Bar
   club_token: country-bar
+  extra_bands:
+  - id: 44
+    name: Баобаб (Булкин, Попов)
+    token: baobab-bulkin-popov
+  verified: false
 - id: 2175
   date: '2003-02-13'
   band_id: 4
@@ -42,6 +47,11 @@
   club_id: 9
   club_name: Country Bar
   club_token: country-bar
+  extra_bands:
+  - id: 44
+    name: Баобаб (Булкин, Попов)
+    token: baobab-bulkin-popov
+  verified: false
 - id: 2238
   date: '2003-03-13'
   band_id: 4

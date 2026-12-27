@@ -31,6 +31,10 @@
   club_id: 100
   club_name: Союз Композиторов
   club_token: ucclub
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 7357
   date: '2007-04-01'
   band_id: 1
@@ -45,29 +49,36 @@
   club_id: 100
   club_name: Союз Композиторов
   club_token: ucclub
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 7359
   date: '2007-04-15'
   band_name: 'JAM: Blues Cousins'
   club_id: 100
   club_name: Союз Композиторов
   club_token: ucclub
-- id: 7404
-  date: '2007-04-15'
-  band_id: 1
-  band_name: Blues Cousins
-  band_token: blues-cousins
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
 - id: 7360
   date: '2007-04-20'
   band_name: 'JAM: Night Blues с Вадимом Иващенко'
   club_id: 100
   club_name: Союз Композиторов
   club_token: ucclub
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 7361
   date: '2007-04-22'
-  band_name: 'JAM: Blues Cousins'
+  band_id: 1
+  band_name: Blues Cousins
+  band_token: blues-cousins
+  band_name_raw: 'JAM: Blues Cousins'
   club_id: 100
   club_name: Союз Композиторов
   club_token: ucclub
@@ -78,15 +89,23 @@
   club_name: Союз Композиторов
   club_token: ucclub
   price: '300 '
+  verified: false
 - id: 7362
   date: '2007-04-27'
   band_name: 'JAM: Night Blues с Вадимом Иващенко'
   club_id: 100
   club_name: Союз Композиторов
   club_token: ucclub
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 7363
   date: '2007-04-29'
-  band_name: 'JAM: Blues Cousins'
+  band_id: 1
+  band_name: Blues Cousins
+  band_token: blues-cousins
+  band_name_raw: 'JAM: Blues Cousins'
   club_id: 100
   club_name: Союз Композиторов
   club_token: ucclub

@@ -8,6 +8,10 @@
   club_name: Заводные яйца
   club_token: zavodnye-yajtsa
   price: Б/п
+  extra_bands:
+  - id: 756
+    name: '"Любовь и Рок-н-Ролл"'
+    token: lovernr
 - id: 70286
   date: '2018-01-20'
   time: '20:00'

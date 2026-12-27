@@ -1,0 +1,13 @@
+id: 789
+token: bob-brozman
+name: Bob Brozman
+alive: true
+city_id: 13
+genre_id: 1
+secondary_genre_id: 11
+clips:
+- id: 11245
+  type: weblink
+  url: https://blues.ru/artist/bob-brozman/
+  name: Bob Brozman на Blues.Ru
+  sort_order: 0

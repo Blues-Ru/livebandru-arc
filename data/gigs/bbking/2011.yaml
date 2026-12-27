@@ -16,6 +16,7 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  price: '300'
 - id: 14701
   date: '2011-01-08'
   time: '20:30'
@@ -80,7 +81,10 @@
 - id: 14716
   date: '2011-01-13'
   time: '20:30'
-  band_name: h-Bar
+  band_id: 423
+  band_name: H-bar
+  band_token: h-bar
+  band_name_raw: h-Bar
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -113,6 +117,10 @@
   club_name: B.B.King
   club_token: bbking
   price: '300'
+  extra_bands:
+  - id: 398
+    name: Юлия Смолянин
+    token: smolyanin
 - id: 14724
   date: '2011-01-20'
   time: '20:30'
@@ -139,10 +147,17 @@
   club_name: B.B.King
   club_token: bbking
   price: '300'
+  extra_bands:
+  - id: 398
+    name: Юлия Смолянин
+    token: smolyanin
 - id: 14712
   date: '2011-01-10'
   time: '20:30'
-  band_name: Юля Смолянин
+  band_id: 398
+  band_name: Юлия Смолянин
+  band_token: smolyanin
+  band_name_raw: Юля Смолянин
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -167,18 +182,6 @@
   club_name: B.B.King
   club_token: bbking
   price: '300'
-- id: 14720
-  date: '2011-01-16'
-  time: '20:30'
-  band_name: B.B.Max
-  club_id: 5
-  club_name: B.B.King
-  club_token: bbking
-  price: '300'
-  extra_bands:
-  - id: 336
-    name: Юрий Максимов & B.B.Max
-    token: b-b-max
 - id: 14722
   date: '2011-01-18'
   time: '20:30'
@@ -229,6 +232,10 @@
   club_name: B.B.King
   club_token: bbking
   price: '300'
+  extra_bands:
+  - id: 398
+    name: Юлия Смолянин
+    token: smolyanin
 - id: 14735
   date: '2011-01-25'
   time: '20:30'
@@ -436,6 +443,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 398
+    name: Юлия Смолянин
+    token: smolyanin
 - id: 15225
   date: '2011-02-02'
   time: '20:30'
@@ -473,6 +484,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 398
+    name: Юлия Смолянин
+    token: smolyanin
 - id: 15246
   date: '2011-02-18'
   time: '20:30'
@@ -521,7 +536,10 @@
 - id: 15744
   date: '2011-02-28'
   time: '21:00'
+  band_id: 398
   band_name: Юлия Смолянин
+  band_token: smolyanin
+  band_name_raw: Юлия Смолянин
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -754,6 +772,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 423
+    name: H-bar
+    token: h-bar
 - id: 15961
   date: '2011-03-12'
   time: '20:30'
@@ -810,6 +832,9 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
+  - id: 414
+    name: Pera Joe
+    token: pera-joe
 - id: 16671
   date: '2011-03-19'
   time: '20:30'
@@ -855,20 +880,6 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
-- id: 17165
-  date: '2011-04-08'
-  time: '20:30'
-  band_name: Pera Joe и Черный Хлеб
-  club_id: 5
-  club_name: B.B.King
-  club_token: bbking
-  extra_bands:
-  - id: 13
-    name: Черный Хлеб и д-р Аграновский
-    token: agranovsky
-  - id: 414
-    name: Pera Joe
-    token: pera-joe
 - id: 17124
   date: '2011-04-30'
   time: '20:30'
@@ -1730,6 +1741,12 @@
   - id: 15
     name: Modern Blues Band
     token: modern-blues-band
+  - id: 590
+    name: 'Петрович и Гия: Delta Blues'
+    token: bbking-delta-blues
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 20383
   date: '2011-06-17'
   time: '20:30'
@@ -1819,6 +1836,10 @@
   club_token: bbking
   price: 300 руб.
   comments: Вечеринка в стиле Дельта Блюз
+  extra_bands:
+  - id: 590
+    name: 'Петрович и Гия: Delta Blues'
+    token: bbking-delta-blues
 - id: 20455
   date: '2011-07-31'
   time: '20:30'
@@ -1978,6 +1999,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 590
+    name: 'Петрович и Гия: Delta Blues'
+    token: bbking-delta-blues
 - id: 20967
   date: '2011-08-04'
   time: '20:30'
@@ -2029,6 +2054,12 @@
   - id: 15
     name: Modern Blues Band
     token: modern-blues-band
+  - id: 590
+    name: 'Петрович и Гия: Delta Blues'
+    token: bbking-delta-blues
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 21068
   date: '2011-08-07'
   time: '20:30'
@@ -2085,6 +2116,12 @@
   - id: 15
     name: Modern Blues Band
     token: modern-blues-band
+  - id: 590
+    name: 'Петрович и Гия: Delta Blues'
+    token: bbking-delta-blues
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 21074
   date: '2011-08-14'
   time: '20:30'
@@ -2151,6 +2188,12 @@
   - id: 15
     name: Modern Blues Band
     token: modern-blues-band
+  - id: 590
+    name: 'Петрович и Гия: Delta Blues'
+    token: bbking-delta-blues
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 21063
   date: '2011-08-01'
   time: '20:30'
@@ -2225,6 +2268,12 @@
   - id: 15
     name: Modern Blues Band
     token: modern-blues-band
+  - id: 590
+    name: 'Петрович и Гия: Delta Blues'
+    token: bbking-delta-blues
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 21086
   date: '2011-08-28'
   time: '20:30'
@@ -2257,15 +2306,6 @@
   club_name: B.B.King
   club_token: bbking
   price: 350 руб.
-- id: 21491
-  date: '2011-08-20'
-  time: '20:30'
-  band_id: 60
-  band_name: Петрович & Hot Rod Band
-  band_token: petrovich
-  club_id: 5
-  club_name: B.B.King
-  club_token: bbking
 - id: 21538
   date: '2011-09-15'
   time: '20:30'
@@ -2291,6 +2331,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 590
+    name: 'Петрович и Гия: Delta Blues'
+    token: bbking-delta-blues
 - id: 21622
   date: '2011-09-04'
   time: '20:30'
@@ -2358,6 +2402,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 590
+    name: 'Петрович и Гия: Delta Blues'
+    token: bbking-delta-blues
 - id: 21629
   date: '2011-09-11'
   time: '20:30'
@@ -2416,6 +2464,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 590
+    name: 'Петрович и Гия: Delta Blues'
+    token: bbking-delta-blues
 - id: 21635
   date: '2011-09-18'
   time: '20:30'
@@ -2485,6 +2537,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 590
+    name: 'Петрович и Гия: Delta Blues'
+    token: bbking-delta-blues
 - id: 21642
   date: '2011-09-25'
   time: '20:30'
@@ -2564,6 +2620,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 590
+    name: 'Петрович и Гия: Delta Blues'
+    token: bbking-delta-blues
 - id: 23016
   date: '2011-11-06'
   time: '20:30'
@@ -3097,6 +3157,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 590
+    name: 'Петрович и Гия: Delta Blues'
+    token: bbking-delta-blues
 - id: 23639
   date: '2011-12-04'
   time: '20:30'
@@ -3142,6 +3206,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 590
+    name: 'Петрович и Гия: Delta Blues'
+    token: bbking-delta-blues
 - id: 23436
   date: '2011-11-27'
   time: '20:30'
@@ -3160,6 +3228,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 590
+    name: 'Петрович и Гия: Delta Blues'
+    token: bbking-delta-blues
 - id: 23641
   date: '2011-12-11'
   time: '20:30'

@@ -96,6 +96,10 @@
   club_name: Bar BQ cafe
   club_token: bar-bq-cafe
   price: бесплатный
+  extra_bands:
+  - id: 438
+    name: Ксения Федулова
+    token: ksenia-fedulova
 - id: 23455
   date: '2011-12-18'
   time: '20:00'

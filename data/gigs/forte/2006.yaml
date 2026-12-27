@@ -36,3 +36,10 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+  extra_bands:
+  - id: 71
+    name: Арсен Шомахов
+    token: arsen-shomakhov
+  - id: 120
+    name: Wolf Mail
+    token: wolf-mail

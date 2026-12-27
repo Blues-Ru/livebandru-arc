@@ -120,7 +120,10 @@
   club_token: forte
 - id: 1752
   date: '2002-05-25'
-  band_name: Vidar Busk & His True Believers
+  band_id: 798
+  band_name: Vidar Busk
+  band_token: vidar-busk
+  band_name_raw: Vidar Busk & His True Believers
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -181,7 +184,10 @@
   club_token: forte
 - id: 2120
   date: '2002-12-18'
-  band_name: Петрович и Bluesmakers
+  band_id: 42
+  band_name: Петрович & The Bluesmakers
+  band_token: bluesmakers
+  band_name_raw: Петрович и Bluesmakers
   club_id: 1
   club_name: Forte
   club_token: forte

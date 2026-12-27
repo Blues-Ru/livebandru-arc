@@ -364,15 +364,6 @@
   club_name: Кафе Рояль
   club_token: kafe-royal
   price: бесплатный
-- id: 7841
-  date: '2007-07-21'
-  band_id: 1
-  band_name: Blues Cousins
-  band_token: blues-cousins
-  club_id: 104
-  club_name: Кафе Рояль
-  club_token: kafe-royal
-  price: бесплатный
 - id: 7783
   date: '2007-07-26'
   band_id: 15
@@ -427,7 +418,10 @@
   price: бесплатный
 - id: 7906
   date: '2007-08-16'
+  band_id: 71
   band_name: Арсен Шомахов
+  band_token: arsen-shomakhov
+  band_name_raw: Арсен Шомахов
   club_id: 104
   club_name: Кафе Рояль
   club_token: kafe-royal

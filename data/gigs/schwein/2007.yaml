@@ -157,8 +157,12 @@
   club_token: schwein
 - id: 8392
   date: '2007-12-19'
-  band_name: Rhythm & Blues Independent.
+  band_id: 180
+  band_name: Rhythm & Blues Independent
+  band_token: rnb-independent
+  band_name_raw: Rhythm & Blues Independent.
   club_id: 33
   club_name: Швайн
   club_token: schwein
   price: бесплатный
+  verified: false

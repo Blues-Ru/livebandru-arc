@@ -5,3 +5,8 @@
   club_name: Старая Европа
   club_token: old-europe
   price: 150 руб.
+  extra_bands:
+  - id: 340
+    name: Blues Enclave
+    token: blues-enclave
+  verified: false

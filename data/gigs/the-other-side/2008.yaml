@@ -4,6 +4,10 @@
   club_id: 210
   club_name: The Other Side
   club_token: the-other-side
+  extra_bands:
+  - id: 49
+    name: Chill Out
+    token: chill-out
 - id: 8856
   date: '2008-04-25'
   band_id: 49
@@ -28,6 +32,13 @@
   club_name: The Other Side
   club_token: the-other-side
   price: бесплатный
+  extra_bands:
+  - id: 49
+    name: Chill Out
+    token: chill-out
+  - id: 103
+    name: Eirik Bergene
+    token: eirik-bergene
 - id: 9556
   date: '2008-11-08'
   band_id: 74

@@ -6,14 +6,6 @@
   club_id: 87
   club_name: Люмос
   club_token: lyumos
-- id: 4164
-  date: '2005-01-14'
-  band_id: 7
-  band_name: Crossroadz
-  band_token: crossroadz
-  club_id: 87
-  club_name: Люмос
-  club_token: lyumos
 - id: 4165
   date: '2005-01-15'
   band_id: 2
@@ -22,6 +14,7 @@
   club_id: 87
   club_name: Люмос
   club_token: lyumos
+  verified: false
 - id: 4338
   date: '2005-03-11'
   band_name: Hot Rod Band

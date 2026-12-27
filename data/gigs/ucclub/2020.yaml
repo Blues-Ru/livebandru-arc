@@ -102,6 +102,10 @@
   club_name: Союз Композиторов
   club_token: ucclub
   price: от 900 руб.
+  extra_bands:
+  - id: 92
+    name: Петр Подгородецкий
+    token: podgorodetsky
 - id: 83053
   date: '2020-01-25'
   time: '20:30'

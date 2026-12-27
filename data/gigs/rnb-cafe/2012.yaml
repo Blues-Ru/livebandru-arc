@@ -852,7 +852,10 @@
 - id: 25437
   date: '2012-02-15'
   time: '21:00'
+  band_id: 578
   band_name: Colonel Colt Fan Club
+  band_token: colonel-colt-fan-club
+  band_name_raw: Colonel Colt Fan Club
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1570,6 +1573,9 @@
   - id: 88
     name: Omar Itcovici & The Kingsize
     token: omar
+  - id: 627
+    name: J.C. Smith
+    token: j-c-smith
 - id: 26910
   date: '2012-04-05'
   time: '20:30'
@@ -1592,6 +1598,9 @@
   - id: 88
     name: Omar Itcovici & The Kingsize
     token: omar
+  - id: 627
+    name: J.C. Smith
+    token: j-c-smith
 - id: 26912
   date: '2012-04-06'
   time: '20:30'
@@ -1624,6 +1633,9 @@
   - id: 88
     name: Omar Itcovici & The Kingsize
     token: omar
+  - id: 627
+    name: J.C. Smith
+    token: j-c-smith
 - id: 26915
   date: '2012-04-07'
   time: '21:00'
@@ -1934,7 +1946,10 @@
 - id: 27275
   date: '2012-05-11'
   time: '20:30'
+  band_id: 578
   band_name: Colonel Colt Fan Club
+  band_token: colonel-colt-fan-club
+  band_name_raw: Colonel Colt Fan Club
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2107,7 +2122,10 @@
 - id: 26440
   date: '2012-03-21'
   time: '21:00'
+  band_id: 580
   band_name: Folkline
+  band_token: folkline
+  band_name_raw: Folkline
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2562,7 +2580,10 @@
 - id: 27254
   date: '2012-05-02'
   time: '21:00'
+  band_id: 633
   band_name: Bad Bimbos
+  band_token: bad-bimbos
+  band_name_raw: Bad Bimbos
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2705,7 +2726,10 @@
 - id: 27752
   date: '2012-05-25'
   time: '20:30'
-  band_name: Дмитрий dr. Endo Казачков & the Dreamteam
+  band_id: 634
+  band_name: Дмитрий Dr. Endo Казачков & Dreamteam
+  band_token: dr-endo
+  band_name_raw: Дмитрий dr. Endo Казачков & the Dreamteam
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3049,7 +3073,10 @@
 - id: 27907
   date: '2012-06-13'
   time: '21:00'
+  band_id: 580
   band_name: Folkline
+  band_token: folkline
+  band_name_raw: Folkline
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3998,14 +4025,6 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
-- id: 28989
-  date: '2012-07-19'
-  time: '19:00'
-  band_name: Musecube - фестиваль
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  price: бесплатный
 - id: 28990
   date: '2012-07-20'
   time: '21:00'
@@ -4034,6 +4053,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 400 руб.
+  extra_bands:
+  - id: 634
+    name: Дмитрий Dr. Endo Казачков & Dreamteam
+    token: dr-endo
 - id: 28994
   date: '2012-07-21'
   time: '21:00'
@@ -4256,6 +4279,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 590
+    name: 'Петрович и Гия: Delta Blues'
+    token: bbking-delta-blues
 - id: 28988
   date: '2012-07-19'
   time: '19:00'
@@ -4302,6 +4329,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 500 руб.
+  extra_bands:
+  - id: 634
+    name: Дмитрий Dr. Endo Казачков & Dreamteam
+    token: dr-endo
 - id: 29174
   date: '2012-08-17'
   time: '23:30'
@@ -4719,7 +4750,10 @@
 - id: 29400
   date: '2012-08-28'
   time: '21:00'
+  band_id: 633
   band_name: Bad Bimbos
+  band_token: bad-bimbos
+  band_name_raw: Bad Bimbos
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -5469,7 +5503,10 @@
 - id: 30187
   date: '2012-10-23'
   time: '21:00'
+  band_id: 633
   band_name: Bad Bimbos
+  band_token: bad-bimbos
+  band_name_raw: Bad Bimbos
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -5842,7 +5879,10 @@
 - id: 30745
   date: '2012-10-27'
   time: '21:00'
-  band_name: Дмитрий dr. Endo Казачков & The Dreamteam
+  band_id: 634
+  band_name: Дмитрий Dr. Endo Казачков & Dreamteam
+  band_token: dr-endo
+  band_name_raw: Дмитрий dr. Endo Казачков & The Dreamteam
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -6001,6 +6041,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 500 руб.
+  extra_bands:
+  - id: 634
+    name: Дмитрий Dr. Endo Казачков & Dreamteam
+    token: dr-endo
 - id: 31703
   date: '2012-11-27'
   time: '21:00'
@@ -6029,6 +6073,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 31746
   date: '2012-11-23'
   time: '23:30'
@@ -6243,16 +6291,6 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
-- id: 31772
-  date: '2012-12-11'
-  time: '21:00'
-  band_id: 46
-  band_name: The Jumping Cats
-  band_token: jumping-cats
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  price: 200 руб.
 - id: 31773
   date: '2012-12-11'
   time: '20:30'
@@ -6459,6 +6497,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 500 руб.
+  extra_bands:
+  - id: 634
+    name: Дмитрий Dr. Endo Казачков & Dreamteam
+    token: dr-endo
 - id: 32269
   date: '2012-12-15'
   time: '20:30'
@@ -6660,6 +6702,7 @@
   - id: 46
     name: The Jumping Cats
     token: jumping-cats
+  price: 200 руб.
 - id: 32263
   date: '2012-12-12'
   time: '21:00'
@@ -6682,6 +6725,9 @@
   - id: 63
     name: Вадим Иващенко и The Boneshakers
     token: ivaschenko
+  - id: 627
+    name: J.C. Smith
+    token: j-c-smith
 - id: 32743
   date: '2012-12-21'
   time: '20:30'

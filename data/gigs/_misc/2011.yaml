@@ -587,6 +587,10 @@
     Present Perfect Band, Наталья Гермогентова, Чистый/Бэнд
   club_name: Ступени Михайловского сада (Русский музей)
   city_id: 2
+  extra_bands:
+  - id: 559
+    name: Present Perfect Band
+    token: present-perfect
 - id: 20028
   date: '2011-06-03'
   band_id: 484

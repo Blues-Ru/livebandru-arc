@@ -244,6 +244,10 @@
   club_name: Bourbon Street
   club_token: bourbon-street
   price: бесплатный
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 10591
   date: '2009-07-16'
   time: '22:00'

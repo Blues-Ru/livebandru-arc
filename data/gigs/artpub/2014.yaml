@@ -72,6 +72,10 @@
   club_name: Арт П.А.Б
   club_token: artpub
   price: 200 руб.
+  extra_bands:
+  - id: 372
+    name: Гриневич Блюз Бэнд
+    token: grinevich-blues-band
 - id: 41386
   date: '2014-01-23'
   time: '21:00'
@@ -130,6 +134,10 @@
   club_name: Арт П.А.Б
   club_token: artpub
   price: бесплатный
+  extra_bands:
+  - id: 372
+    name: Гриневич Блюз Бэнд
+    token: grinevich-blues-band
 - id: 41965
   date: '2014-02-12'
   time: '21:00'
@@ -262,14 +270,6 @@
   club_name: Арт П.А.Б
   club_token: artpub
   price: бесплатный
-- id: 42641
-  date: '2014-03-21'
-  time: '21:00'
-  band_name: Дейтра Фарр (США)
-  club_id: 226
-  club_name: Арт П.А.Б
-  club_token: artpub
-  price: 1000 руб.
 - id: 42642
   date: '2014-03-23'
   time: '21:00'
@@ -322,6 +322,8 @@
   club_id: 226
   club_name: Арт П.А.Б
   club_token: artpub
+  time: '21:00'
+  price: 1000 руб.
 - id: 43173
   date: '2014-04-03'
   time: '21:00'
@@ -363,7 +365,10 @@
 - id: 43178
   date: '2014-04-26'
   time: '21:00'
-  band_name: Lance Lopez (США)
+  band_id: 821
+  band_name: Lance Lopez
+  band_token: lance-lopez
+  band_name_raw: Lance Lopez (США)
   club_id: 226
   club_name: Арт П.А.Б
   club_token: artpub
@@ -402,6 +407,10 @@
   club_name: Арт П.А.Б
   club_token: artpub
   price: 200 руб.
+  extra_bands:
+  - id: 372
+    name: Гриневич Блюз Бэнд
+    token: grinevich-blues-band
 - id: 43745
   date: '2014-05-29'
   time: '21:00'
@@ -471,6 +480,10 @@
   club_id: 226
   club_name: Арт П.А.Б
   club_token: artpub
+  extra_bands:
+  - id: 372
+    name: Гриневич Блюз Бэнд
+    token: grinevich-blues-band
 - id: 45625
   date: '2014-08-14'
   time: '21:00'
@@ -486,6 +499,10 @@
   club_name: Арт П.А.Б
   club_token: artpub
   price: 450 руб.
+  extra_bands:
+  - id: 88
+    name: Omar Itcovici & The Kingsize
+    token: omar
 - id: 45627
   date: '2014-08-28'
   time: '21:00'
@@ -575,6 +592,10 @@
   club_id: 226
   club_name: Арт П.А.Б
   club_token: artpub
+  extra_bands:
+  - id: 372
+    name: Гриневич Блюз Бэнд
+    token: grinevich-blues-band
 - id: 45036
   date: '2014-07-24'
   time: '21:00'
@@ -643,6 +664,10 @@
   club_id: 226
   club_name: Арт П.А.Б
   club_token: artpub
+  extra_bands:
+  - id: 372
+    name: Гриневич Блюз Бэнд
+    token: grinevich-blues-band
 - id: 46488
   date: '2014-09-25'
   time: '21:00'

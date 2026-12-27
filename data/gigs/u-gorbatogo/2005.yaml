@@ -95,14 +95,6 @@
   club_id: 91
   club_name: У Горбатого
   club_token: u-gorbatogo
-- id: 5096
-  date: '2005-09-15'
-  band_id: 7
-  band_name: Crossroadz
-  band_token: crossroadz
-  club_id: 91
-  club_name: У Горбатого
-  club_token: u-gorbatogo
 - id: 5133
   date: '2005-09-22'
   band_id: 56
@@ -220,6 +212,22 @@
   club_name: У Горбатого
   club_token: u-gorbatogo
   price: 150 руб.
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
+  - id: 4
+    name: Stainless Blues Band
+    token: stainless
 - id: 5267
   date: '2005-11-17'
   band_id: 12
@@ -245,6 +253,10 @@
   club_name: У Горбатого
   club_token: u-gorbatogo
   price: 200 руб.
+  extra_bands:
+  - id: 65
+    name: Николай Арутюнов и Funky Soul
+    token: nikolaj-arutyunov-i-funky-soul
 - id: 5270
   date: '2005-11-30'
   band_id: 1

@@ -18,7 +18,10 @@
   club_name_raw: Ритм-энд-блюз кафе
 - id: 2153
   date: '2003-01-25'
+  band_id: 43
   band_name: Алексей "White" Белов и Удачное Приобретение
+  band_token: white
+  band_name_raw: Алексей "White" Белов и Удачное Приобретение
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -34,14 +37,20 @@
   club_name_raw: Ритм-н-блюз кафе
 - id: 2225
   date: '2003-03-14'
+  band_id: 43
   band_name: Алексей "White" Белов и Удачное Приобретение
+  band_token: white
+  band_name_raw: Алексей "White" Белов и Удачное Приобретение
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   club_name_raw: Ритм-энд-блюз кафе
 - id: 2259
   date: '2003-03-20'
+  band_id: 41
   band_name: Lonesome Blues Band
+  band_token: lonesome-blues-band
+  band_name_raw: Lonesome Blues Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -55,3 +64,4 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   club_name_raw: Ритм-н-блюз кафе
+  verified: false

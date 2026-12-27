@@ -948,6 +948,10 @@
   club_id: 164
   club_name: EverJazz
   club_token: everjazz
+  extra_bands:
+  - id: 700
+    name: Blues Encore
+    token: blues-encore
 - id: 42998
   date: '2014-04-16'
   time: '22:00'
@@ -1712,7 +1716,10 @@
 - id: 44869
   date: '2014-07-30'
   time: '20:00'
+  band_id: 700
   band_name: Blues Encore
+  band_token: blues-encore
+  band_name_raw: Blues Encore
   club_id: 164
   club_name: EverJazz
   club_token: everjazz
@@ -1720,12 +1727,6 @@
   date: '2014-07-31'
   time: '20:00'
   band_name: S.J.P. (Smooth jazz project)
-  club_id: 164
-  club_name: EverJazz
-  club_token: everjazz
-- id: 44708
-  date: '2014-06-20'
-  band_name: EverJazz Night
   club_id: 164
   club_name: EverJazz
   club_token: everjazz
@@ -1848,7 +1849,10 @@
 - id: 44850
   date: '2014-07-15'
   time: '22:00'
+  band_id: 700
   band_name: Blues Encore
+  band_token: blues-encore
+  band_name_raw: Blues Encore
   club_id: 164
   club_name: EverJazz
   club_token: everjazz
@@ -2724,7 +2728,10 @@
 - id: 47264
   date: '2014-11-04'
   time: '20:00'
+  band_id: 700
   band_name: Blues Encore
+  band_token: blues-encore
+  band_name_raw: Blues Encore
   club_id: 164
   club_name: EverJazz
   club_token: everjazz

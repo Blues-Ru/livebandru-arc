@@ -1,7 +1,10 @@
 - id: 13745
   date: '2010-11-07'
   time: '20:00'
+  band_id: 497
   band_name: Ольга Пономарева
+  band_token: olga-ponomareva
+  band_name_raw: Ольга Пономарева
   club_id: 339
   club_name: Невский 106 / Такао
   club_token: nevsky-106
@@ -85,7 +88,10 @@
 - id: 14273
   date: '2010-12-12'
   time: '20:00'
+  band_id: 362
   band_name: Sweet Little 60-s
+  band_token: sweet-little-60-s
+  band_name_raw: Sweet Little 60-s
   club_id: 339
   club_name: Невский 106 / Такао
   club_token: nevsky-106
@@ -176,7 +182,10 @@
 - id: 14408
   date: '2010-12-28'
   time: '20:00'
+  band_id: 362
   band_name: Sweet Little 60-s
+  band_token: sweet-little-60-s
+  band_name_raw: Sweet Little 60-s
   club_id: 339
   club_name: Невский 106 / Такао
   club_token: nevsky-106

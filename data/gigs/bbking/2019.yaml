@@ -316,6 +316,10 @@
     девушке с гитарой, потому что сама она играет блюз-рок и рок-н-ролл без скидок
     на выносливость слушателя. Впрочем, гарантированный драйв - это одна из основных
     составляющих её выступлений."
+  extra_bands:
+  - id: 438
+    name: Ксения Федулова
+    token: ksenia-fedulova
 - id: 76807
   date: '2019-02-13'
   time: '20:30'
@@ -460,25 +464,6 @@
   - id: 12
     name: Денис Мажуков и Off Beat
     token: offbeat
-- id: 77273
-  date: '2019-02-15'
-  time: '20:30'
-  band_name: Mishouris blues
-  club_id: 5
-  club_name: B.B.King
-  club_token: bbking
-  price: 500 руб.
-- id: 77234
-  date: '2019-02-24'
-  time: '20:30'
-  band_name: Nina Garnet
-  club_id: 5
-  club_name: B.B.King
-  club_token: bbking
-  comments: Стиль музыки NINA GARNET балансирует где-то между country, gipsy и rock'ом.
-    Это трио выступит где угодно - хоть на Красной Площади, хоть в трюме корабля или
-    портовом кабаке! Певица с контрабасом Нина Гарнет - участница ТВ-шоу "Я артист",
-    Группа Nina Garnet - финалисты международного джазового конкурса BigSky-2016 (Москва);
 - id: 77233
   date: '2019-02-24'
   time: '20:30'
@@ -734,7 +719,10 @@
 - id: 77978
   date: '2019-03-28'
   time: '20:30'
-  band_name: Cross Eyed Cat
+  band_id: 682
+  band_name: Cross-Eyed Cats
+  band_token: crosseyed-cats
+  band_name_raw: Cross Eyed Cat
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -749,6 +737,9 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 77980
   date: '2019-03-30'
   time: '20:30'
@@ -922,6 +913,10 @@
   club_name: B.B.King
   club_token: bbking
   price: 500 руб.
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 78565
   date: '2019-04-08'
   time: '20:30'
@@ -930,6 +925,10 @@
   club_name: B.B.King
   club_token: bbking
   price: 500 руб.
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 78567
   date: '2019-04-10'
   time: '20:30'
@@ -958,6 +957,10 @@
   club_name: B.B.King
   club_token: bbking
   price: 500 руб.
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 78699
   date: '2019-04-30'
   time: '20:30'
@@ -1006,6 +1009,10 @@
   club_name: B.B.King
   club_token: bbking
   price: 500 руб.
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 78704
   date: '2019-05-08'
   time: '20:30'
@@ -1052,6 +1059,10 @@
   club_name: B.B.King
   club_token: bbking
   price: 500 руб.
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 78709
   date: '2019-05-15'
   time: '20:30'
@@ -1107,6 +1118,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 79127
   date: '2019-05-22'
   time: '20:30'
@@ -1162,6 +1177,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 79132
   date: '2019-05-29'
   time: '20:30'
@@ -1210,6 +1229,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 80447
   date: '2019-08-28'
   time: '20:30'
@@ -1246,6 +1269,7 @@
   - id: 164
     name: Михаил Кистанов и Blues'n'Roads
     token: blues-n-roads
+  price: 500 руб.
 - id: 79495
   date: '2019-06-02'
   time: '20:30'
@@ -1303,6 +1327,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 79788
   date: '2019-06-22'
   time: '20:30'
@@ -1317,6 +1345,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 79790
   date: '2019-06-26'
   time: '20:30'
@@ -1376,6 +1408,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 80003
   date: '2019-07-03'
   time: '20:30'
@@ -1469,6 +1505,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 80385
   date: '2019-08-07'
   time: '20:30'
@@ -1503,6 +1543,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 97
+    name: Alex Soloviev
+    token: alex-soloviev
 - id: 80389
   date: '2019-08-12'
   time: '20:30'
@@ -1510,6 +1554,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 80390
   date: '2019-08-14'
   time: '20:30'
@@ -1555,6 +1603,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 80395
   date: '2019-08-21'
   time: '20:30'
@@ -1587,13 +1639,6 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
-- id: 80898
-  date: '2019-08-25'
-  time: '20:30'
-  band_name: Makkena
-  club_id: 5
-  club_name: B.B.King
-  club_token: bbking
 - id: 81264
   date: '2019-09-15'
   time: '20:30'
@@ -1603,18 +1648,6 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
-- id: 81265
-  date: '2019-08-31'
-  time: '20:30'
-  band_name: Михаил Кистанов. Back To The Blues
-  club_id: 5
-  club_name: B.B.King
-  club_token: bbking
-  price: 500 руб.
-  extra_bands:
-  - id: 164
-    name: Михаил Кистанов и Blues'n'Roads
-    token: blues-n-roads
 - id: 81266
   date: '2019-09-01'
   time: '20:30'
@@ -1629,6 +1662,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 81268
   date: '2019-09-04'
   time: '20:30'
@@ -1681,6 +1718,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 81274
   date: '2019-09-11'
   time: '20:30'
@@ -1729,6 +1770,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 81279
   date: '2019-09-18'
   time: '20:30'
@@ -1761,6 +1806,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 81293
   date: '2019-09-25'
   time: '20:30'
@@ -1779,6 +1828,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 81527
   date: '2019-09-27'
   time: '20:30'
@@ -1786,6 +1839,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 97
+    name: Alex Soloviev
+    token: alex-soloviev
 - id: 81528
   date: '2019-09-29'
   time: '20:30'
@@ -1822,6 +1879,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 81859
   date: '2019-10-07'
   time: '20:30'
@@ -1829,6 +1890,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 81861
   date: '2019-10-21'
   time: '20:30'
@@ -1836,6 +1901,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 81862
   date: '2019-10-02'
   time: '20:30'
@@ -1934,6 +2003,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 81873
   date: '2019-10-17'
   time: '20:30'

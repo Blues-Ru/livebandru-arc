@@ -21,14 +21,10 @@
   club_name: Бродячая собака
   club_token: sobaka
   price: 800/100 руб.
-- id: 42831
-  date: '2014-03-23'
-  band_id: 683
-  band_name: Deitra Farr
-  band_token: deitra-farr
-  club_id: 227
-  club_name: Бродячая собака
-  club_token: sobaka
+  extra_bands:
+  - id: 683
+    name: Deitra Farr
+    token: deitra-farr
 - id: 46358
   date: '2014-09-10'
   time: '20:00'

@@ -147,7 +147,10 @@
 - id: 25746
   date: '2012-02-28'
   time: '20:30'
-  band_name: Sweet Little 60x
+  band_id: 362
+  band_name: Sweet Little 60-s
+  band_token: sweet-little-60-s
+  band_name_raw: Sweet Little 60x
   club_id: 150
   club_name: Jagger Club
   club_token: jagger
@@ -215,6 +218,9 @@
   - id: 46
     name: The Jumping Cats
     token: jumping-cats
+  - id: 547
+    name: Cleanhead Phil Speat
+    token: cleanhead-phil
 - id: 25757
   date: '2012-03-30'
   time: '20:30'
@@ -292,6 +298,10 @@
   club_name: Jagger Club
   club_token: jagger
   price: бесплатный
+  extra_bands:
+  - id: 493
+    name: Евгений Ламба Бэнд
+    token: lamba
 - id: 26753
   date: '2012-04-02'
   time: '20:30'
@@ -471,7 +481,10 @@
 - id: 27410
   date: '2012-06-04'
   time: '20:30'
-  band_name: Sweet Little 60x
+  band_id: 362
+  band_name: Sweet Little 60-s
+  band_token: sweet-little-60-s
+  band_name_raw: Sweet Little 60x
   club_id: 150
   club_name: Jagger Club
   club_token: jagger
@@ -800,7 +813,10 @@
 - id: 28014
   date: '2012-07-10'
   time: '20:30'
-  band_name: Sweet Little 60x
+  band_id: 362
+  band_name: Sweet Little 60-s
+  band_token: sweet-little-60-s
+  band_name_raw: Sweet Little 60x
   club_id: 150
   club_name: Jagger Club
   club_token: jagger
@@ -929,6 +945,9 @@
   - id: 496
     name: Black & White
     token: black-n-white
+  - id: 497
+    name: Ольга Пономарева
+    token: olga-ponomareva
 - id: 28749
   date: '2012-08-07'
   time: '20:30'

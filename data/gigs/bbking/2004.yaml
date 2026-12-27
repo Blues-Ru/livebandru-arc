@@ -4,6 +4,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 12
+    name: Денис Мажуков и Off Beat
+    token: offbeat
 - id: 2941
   date: '2004-01-03'
   band_id: 47
@@ -79,12 +83,23 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 2978
   date: '2004-01-24'
   band_name: Gary Primich. Мастер-класс.
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 784
+    name: Gary Primich
+    token: gary-primich
 - id: 2999
   date: '2004-01-17'
   band_id: 43
@@ -171,6 +186,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 3037
   date: '2004-02-04'
   band_id: 13
@@ -201,6 +223,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 3097
   date: '2004-02-12'
   band_id: 7
@@ -215,6 +244,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 3109
   date: '2004-02-18'
   band_id: 15
@@ -259,6 +295,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 31
+    name: Ines & S.B.A.
+    token: ines-sba
 - id: 3141
   date: '2004-02-25'
   band_id: 4
@@ -329,6 +369,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 3225
   date: '2004-03-11'
   band_id: 55
@@ -357,6 +404,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
 - id: 3229
   date: '2004-03-18'
   band_id: 1
@@ -401,6 +452,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 3235
   date: '2004-03-31'
   band_id: 45
@@ -463,6 +518,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 83
+    name: Николай Садиков
+    token: sadikov
 - id: 3323
   date: '2004-04-11'
   band_id: 20
@@ -495,6 +554,7 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  verified: false
 - id: 3359
   date: '2004-04-30'
   band_id: 42
@@ -525,6 +585,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 28
+    name: Станция Мир
+    token: st-mir
 - id: 3392
   date: '2004-04-28'
   band_id: 7
@@ -597,6 +661,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
 - id: 3431
   date: '2004-05-19'
   band_id: 4
@@ -727,6 +795,7 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  verified: false
 - id: 3506
   date: '2004-06-11'
   band_id: 4
@@ -735,6 +804,7 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  verified: false
 - id: 3507
   date: '2004-06-09'
   band_id: 57
@@ -773,6 +843,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 3512
   date: '2004-06-16'
   band_id: 4
@@ -795,6 +872,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 31
+    name: Ines & S.B.A.
+    token: ines-sba
 - id: 3515
   date: '2004-06-19'
   band_id: 43
@@ -809,6 +890,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 3534
   date: '2004-06-30'
   band_id: 19
@@ -855,6 +940,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 3575
   date: '2004-07-08'
   band_id: 7
@@ -917,6 +1006,7 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  verified: false
 - id: 3608
   date: '2004-07-22'
   band_name: Apple Jack
@@ -951,6 +1041,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 45
+    name: Greyhound
+    token: greyhound
 - id: 3613
   date: '2004-07-29'
   band_id: 40
@@ -977,12 +1071,23 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 3617
   date: '2004-08-04'
   band_name: Open Jam c Dr. Аграновским
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
 - id: 3618
   date: '2004-08-05'
   band_id: 50
@@ -1047,6 +1152,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 3627
   date: '2004-08-18'
   band_id: 52
@@ -1095,13 +1204,19 @@
   club_token: bbking
 - id: 3685
   date: '2004-09-03'
-  band_name: Мистер-Твистер
+  band_id: 87
+  band_name: Мистер Твистер
+  band_token: mister-twister
+  band_name_raw: Мистер-Твистер
   club_id: 5
   club_name: B.B.King
   club_token: bbking
 - id: 3686
   date: '2004-09-04'
+  band_id: 398
   band_name: Юлия Смолянин
+  band_token: smolyanin
+  band_name_raw: Юлия Смолянин
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1121,7 +1236,10 @@
   club_token: bbking
 - id: 3690
   date: '2004-09-10'
-  band_name: Петрович & the Bluesmakers
+  band_id: 42
+  band_name: Петрович & The Bluesmakers
+  band_token: bluesmakers
+  band_name_raw: Петрович & the Bluesmakers
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1221,12 +1339,20 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 33
+    name: Арсен Шомахов и Регтайм
+    token: ragtime
 - id: 3763
   date: '2004-09-26'
   band_name: Доктор Аграновский (гит.), В. Серегин (бас), П. Веренчиков (сакс)
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
 - id: 3764
   date: '2004-10-14'
   band_id: 53
@@ -1241,6 +1367,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 88
+    name: Omar Itcovici & The Kingsize
+    token: omar
 - id: 3786
   date: '2004-10-06'
   band_id: 13
@@ -1257,6 +1387,7 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  verified: false
 - id: 3790
   date: '2004-10-01'
   band_name: Blast
@@ -1299,6 +1430,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
 - id: 3796
   date: '2004-10-13'
   band_id: 19
@@ -1337,6 +1472,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 3839
   date: '2004-10-21'
   band_id: 31
@@ -1372,12 +1514,6 @@
   band_id: 12
   band_name: Денис Мажуков и Off Beat
   band_token: offbeat
-  club_id: 5
-  club_name: B.B.King
-  club_token: bbking
-- id: 3880
-  date: '2004-10-24'
-  band_name: акустика с Юрием Каверкиным
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1467,6 +1603,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 3944
   date: '2004-11-17'
   band_id: 4
@@ -1477,7 +1620,10 @@
   club_token: bbking
 - id: 3945
   date: '2004-11-18'
-  band_name: Петрович & The Hot Rod Band
+  band_id: 60
+  band_name: Петрович & Hot Rod Band
+  band_token: petrovich
+  band_name_raw: Петрович & The Hot Rod Band
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1493,12 +1639,23 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 3948
   date: '2004-11-21'
   band_name: 'Акустические хулиганы: Сергей Воронов и Гия Дзагнидзе'
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 3949
   date: '2004-11-24'
   band_id: 19
@@ -1525,6 +1682,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 3958
   date: '2004-11-25'
   band_id: 52
@@ -1539,12 +1700,20 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 803
+    name: Blues Harp Melt Down
+    token: blues-harp-melt-down
 - id: 3980
   date: '2004-12-01'
   band_name: Д-р Аграновский (Open Jam)
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
 - id: 3981
   date: '2004-12-02'
   band_id: 12
@@ -1575,12 +1744,20 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 3985
   date: '2004-12-08'
   band_name: Lennon Jam c Dans Ramblers
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 86
+    name: Dans Ramblers
+    token: dans-ramblers
 - id: 3986
   date: '2004-12-09'
   band_id: 7
@@ -1611,6 +1788,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 4045
   date: '2004-12-30'
   band_id: 46
@@ -1669,6 +1853,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 4059
   date: '2004-12-22'
   band_id: 52
@@ -1697,3 +1885,7 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin

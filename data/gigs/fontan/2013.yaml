@@ -6,6 +6,10 @@
   club_name: Фонтан
   club_token: fontan
   price: 400 руб.
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 39052
   date: '2013-10-13'
   time: '19:00'

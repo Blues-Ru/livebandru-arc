@@ -73,6 +73,9 @@
   - id: 164
     name: Михаил Кистанов и Blues'n'Roads
     token: blues-n-roads
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 76060
   date: '2019-01-04'
   time: '21:30'
@@ -155,6 +158,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 76295
   date: '2019-01-10'
   time: '20:00'
@@ -387,10 +394,17 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 76336
   date: '2019-01-26'
   time: '19:00'
-  band_name: Николай Арутюнов & Funky Soul
+  band_id: 65
+  band_name: Николай Арутюнов и Funky Soul
+  band_token: nikolaj-arutyunov-i-funky-soul
+  band_name_raw: Николай Арутюнов & Funky Soul
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -487,6 +501,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 76315
   date: '2019-01-30'
   time: '21:00'
@@ -726,6 +744,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 800-1000 руб.
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 76864
   date: '2019-02-02'
   time: '19:00'
@@ -738,6 +760,9 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 76865
   date: '2019-02-02'
   time: '20:30'
@@ -787,6 +812,9 @@
   - id: 15
     name: Modern Blues Band
     token: modern-blues-band
+  - id: 590
+    name: 'Петрович и Гия: Delta Blues'
+    token: bbking-delta-blues
 - id: 76870
   date: '2019-02-08'
   time: '20:30'
@@ -1083,16 +1111,6 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 1000-1300 руб.
-- id: 77385
-  date: '2019-02-14'
-  time: '20:00'
-  band_id: 682
-  band_name: Cross-Eyed Cats
-  band_token: crosseyed-cats
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  price: 500 руб.
 - id: 77387
   date: '2019-03-01'
   time: '21:30'
@@ -1139,18 +1157,6 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 600-800 руб.
-- id: 77386
-  date: '2019-02-28'
-  time: '20:00'
-  band_name: 'М-Артель: I Love 60'
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  price: 500 руб.
-  extra_bands:
-  - id: 694
-    name: М-АРТель
-    token: m-artel
 - id: 77392
   date: '2019-03-08'
   time: '20:30'
@@ -1265,6 +1271,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 700-1000 руб.
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 77437
   date: '2019-03-16'
   time: '20:30'
@@ -1714,6 +1724,9 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 78020
   date: '2019-04-19'
   time: '21:30'
@@ -1998,7 +2011,10 @@
 - id: 79022
   date: '2019-05-04'
   time: '19:00'
-  band_name: Николай Арутюнов & Funky Soul
+  band_id: 65
+  band_name: Николай Арутюнов и Funky Soul
+  band_token: nikolaj-arutyunov-i-funky-soul
+  band_name_raw: Николай Арутюнов & Funky Soul
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2046,6 +2062,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 79023
   date: '2019-05-04'
   time: '20:30'
@@ -2276,7 +2296,10 @@
 - id: 79070
   date: '2019-05-31'
   time: '19:00'
-  band_name: Николай Арутюнов & Funky Soul
+  band_id: 65
+  band_name: Николай Арутюнов и Funky Soul
+  band_token: nikolaj-arutyunov-i-funky-soul
+  band_name_raw: Николай Арутюнов & Funky Soul
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2384,6 +2407,9 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 79049
   date: '2019-05-17'
   time: '21:30'
@@ -2652,7 +2678,10 @@
 - id: 79449
   date: '2019-06-29'
   time: '20:30'
-  band_name: '"Петрович" & The Hot Rod Band'
+  band_id: 60
+  band_name: Петрович & Hot Rod Band
+  band_token: petrovich
+  band_name_raw: '"Петрович" & The Hot Rod Band'
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2743,7 +2772,10 @@
 - id: 79450
   date: '2019-06-27'
   time: '20:00'
-  band_name: Николай Арутюнов & Funky Soul
+  band_id: 65
+  band_name: Николай Арутюнов и Funky Soul
+  band_token: nikolaj-arutyunov-i-funky-soul
+  band_name_raw: Николай Арутюнов & Funky Soul
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2806,6 +2838,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 79475
   date: '2019-06-15'
   time: '19:00'
@@ -2895,6 +2931,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 665
+    name: Ron Sayer Jr.
+    token: ron-sayer-jr
 - id: 79487
   date: '2019-06-22'
   time: '23:30'
@@ -3045,6 +3085,9 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 80213
   date: '2019-07-01'
   time: '20:00'
@@ -3441,6 +3484,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 80260
   date: '2019-07-12'
   time: '20:30'
@@ -3575,10 +3622,16 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 80276
   date: '2019-07-20'
   time: '20:30'
-  band_name: Dom Martin (Великобритания)
+  band_id: 822
+  band_name: Dom Martin
+  band_token: dom-martin
+  band_name_raw: Dom Martin (Великобритания)
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3774,6 +3827,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 80559
   date: '2019-08-17'
   time: '19:00'
@@ -3925,6 +3982,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 80546
   date: '2019-08-10'
   time: '20:30'
@@ -4027,6 +4088,9 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 80531
   date: '2019-08-12'
   time: '20:00'
@@ -4248,6 +4312,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 81315
   date: '2019-09-06'
   time: '23:30'
@@ -4335,7 +4403,10 @@
 - id: 81336
   date: '2019-09-14'
   time: '19:00'
-  band_name: Николай Арутюнов & Funky Soul
+  band_id: 65
+  band_name: Николай Арутюнов и Funky Soul
+  band_token: nikolaj-arutyunov-i-funky-soul
+  band_name_raw: Николай Арутюнов & Funky Soul
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -4424,6 +4495,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 81294
   date: '2019-09-02'
   time: '20:00'
@@ -4782,6 +4857,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 81855
   date: '2019-10-31'
   time: '20:00'
@@ -4807,6 +4886,9 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 81807
   date: '2019-10-05'
   time: '20:30'
@@ -4938,7 +5020,10 @@
 - id: 81823
   date: '2019-10-12'
   time: '19:00'
-  band_name: Николай Арутюнов & Funky Soul
+  band_id: 65
+  band_name: Николай Арутюнов и Funky Soul
+  band_token: nikolaj-arutyunov-i-funky-soul
+  band_name_raw: Николай Арутюнов & Funky Soul
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -5092,6 +5177,9 @@
   - id: 438
     name: Ксения Федулова
     token: ksenia-fedulova
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 81830
   date: '2019-10-17'
   time: '20:00'
@@ -5187,6 +5275,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 81847
   date: '2019-10-26'
   time: '19:00'
@@ -5448,6 +5540,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 82480
   date: '2019-11-14'
   time: '20:00'
@@ -5458,7 +5554,10 @@
 - id: 82486
   date: '2019-11-16'
   time: '19:00'
-  band_name: Николай Арутюнов & Funky Soul
+  band_id: 65
+  band_name: Николай Арутюнов и Funky Soul
+  band_token: nikolaj-arutyunov-i-funky-soul
+  band_name_raw: Николай Арутюнов & Funky Soul
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -5606,6 +5705,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 82485
   date: '2019-11-15'
   time: '23:30'
@@ -5711,6 +5814,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 82813
   date: '2019-12-01'
   time: '20:00'
@@ -6101,10 +6208,16 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 82854
   date: '2019-12-28'
   time: '20:30'
-  band_name: Franch Ash (Великобритания)
+  band_id: 607
+  band_name: Franck Ash
+  band_token: franck-ash
+  band_name_raw: Franch Ash (Великобритания)
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -6140,6 +6253,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 82861
   date: '2019-12-21'
   time: '20:30'

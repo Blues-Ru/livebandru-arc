@@ -165,6 +165,10 @@
   club_id: 841
   club_name: Пристань "Зимняя канавка"
   club_token: pristan-zimnyaya-kanavka
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 79804
   date: '2019-07-05'
   time: '19:00'

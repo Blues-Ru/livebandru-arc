@@ -32,10 +32,14 @@
   club_token: alabama
 - id: 1383
   date: '2002-01-07'
+  band_id: 35
   band_name: Борис Булкин Бэнд
+  band_token: boris-bulkin
+  band_name_raw: Борис Булкин Бэнд
   club_id: 28
   club_name: Алабама
   club_token: alabama
+  verified: false
 - id: 1392
   date: '2002-01-23'
   band_id: 7
@@ -238,7 +242,10 @@
   club_token: alabama
 - id: 1796
   date: '2002-06-21'
+  band_id: 38
   band_name: Серебряный Рубль
+  band_token: serebryanyj-rubl
+  band_name_raw: Серебряный Рубль
   club_id: 28
   club_name: Алабама
   club_token: alabama
@@ -252,7 +259,10 @@
   club_token: alabama
 - id: 1805
   date: '2002-06-14'
+  band_id: 38
   band_name: Серебряный Рубль
+  band_token: serebryanyj-rubl
+  band_name_raw: Серебряный Рубль
   club_id: 28
   club_name: Алабама
   club_token: alabama

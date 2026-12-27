@@ -15,6 +15,19 @@
   club_name: Шеф и Григорич
   club_token: shef-i-grigorich
   price: бесплатный
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 7350
   date: '2007-04-06'
   band_id: 27
@@ -67,6 +80,22 @@
   club_id: 101
   club_name: Шеф и Григорич
   club_token: shef-i-grigorich
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 7424
   date: '2007-05-04'
   band_id: 63
@@ -98,6 +127,22 @@
   club_id: 101
   club_name: Шеф и Григорич
   club_token: shef-i-grigorich
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 7428
   date: '2007-05-17'
   band_id: 27
@@ -171,6 +216,16 @@
   club_id: 101
   club_name: Шеф и Григорич
   club_token: shef-i-grigorich
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+  - id: 35
+    name: Борис Булкин Бэнд
+    token: boris-bulkin
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 7574
   date: '2007-06-14'
   band_id: 1

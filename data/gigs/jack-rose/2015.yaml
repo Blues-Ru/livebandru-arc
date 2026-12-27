@@ -65,6 +65,10 @@
   club_name: Jack Rose Music & Cocktails Bar
   club_token: jack-rose
   price: бесплатный
+  extra_bands:
+  - id: 438
+    name: Ксения Федулова
+    token: ksenia-fedulova
 - id: 49728
   date: '2015-02-14'
   time: '23:30'

@@ -314,6 +314,10 @@
   club_id: 625
   club_name: Арт-кафе "Этре"
   club_token: art-kafe-ehtre
+  extra_bands:
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
 - id: 34573
   date: '2013-03-07'
   time: '20:00'
@@ -346,6 +350,11 @@
   club_id: 625
   club_name: Арт-кафе "Этре"
   club_token: art-kafe-ehtre
+  extra_bands:
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
+  price: бесплатный
 - id: 34579
   date: '2013-03-14'
   time: '20:00'
@@ -416,16 +425,6 @@
   club_id: 625
   club_name: Арт-кафе "Этре"
   club_token: art-kafe-ehtre
-- id: 34765
-  date: '2013-03-20'
-  time: '20:00'
-  band_id: 19
-  band_name: Dr. Nick
-  band_token: dr-nick
-  club_id: 625
-  club_name: Арт-кафе "Этре"
-  club_token: art-kafe-ehtre
-  price: бесплатный
 - id: 34766
   date: '2013-03-21'
   time: '20:00'

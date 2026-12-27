@@ -1,13 +1,3 @@
-- id: 64833
-  date: '2017-05-12'
-  time: '20:00'
-  band_id: 719
-  band_name: Big City Jazz Show
-  band_token: big-city-jazz-show
-  club_id: 145
-  club_name: Радио Сити
-  club_token: radio-city
-  price: от 700 рублей
 - id: 62550
   date: '2017-01-27'
   time: '20:00'
@@ -43,16 +33,6 @@
   club_name: Радио Сити
   club_token: radio-city
   price: бесплатный
-- id: 62988
-  date: '2017-01-27'
-  time: '20:00'
-  band_id: 719
-  band_name: Big City Jazz Show
-  band_token: big-city-jazz-show
-  club_id: 145
-  club_name: Радио Сити
-  club_token: radio-city
-  price: от 700 рублей
 - id: 62984
   date: '2017-01-18'
   time: '20:00'
@@ -89,16 +69,6 @@
   club_name: Радио Сити
   club_token: radio-city
   price: бесплатный
-- id: 62987
-  date: '2017-01-27'
-  time: '20:00'
-  band_id: 719
-  band_name: Big City Jazz Show
-  band_token: big-city-jazz-show
-  club_id: 145
-  club_name: Радио Сити
-  club_token: radio-city
-  price: от 700 рублей
 - id: 62989
   date: '2017-01-28'
   time: '20:00'
@@ -246,6 +216,10 @@
   club_name: Радио Сити
   club_token: radio-city
   price: бесплатный
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 64831
   date: '2017-05-13'
   time: '21:00'

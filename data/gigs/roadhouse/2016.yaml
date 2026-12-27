@@ -20,6 +20,9 @@
   - id: 243
     name: Наеховичи
     token: nayekhovichi
+  - id: 62
+    name: Ваня Жук & The Juke Band
+    token: vanya-zhuk-the-juke-band
 - id: 55706
   date: '2016-01-03'
   time: '20:00'
@@ -320,6 +323,10 @@
   club_name: Дом у Дороги
   club_token: roadhouse
   price: плати за концерт, сколько можешь
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 57027
   date: '2016-02-29'
   time: '21:00'
@@ -920,6 +927,9 @@
   - id: 561
     name: Jose Luis Pardo
     token: jose-luis-pardo
+  - id: 779
+    name: Kenny "Blues Boss" Wayne
+    token: kenny-blues-boss-wayne
 - id: 58926
   date: '2016-05-22'
   time: '19:00'
@@ -967,6 +977,9 @@
   - id: 164
     name: Михаил Кистанов и Blues'n'Roads
     token: blues-n-roads
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 58932
   date: '2016-05-27'
   time: '21:00'
@@ -1018,7 +1031,10 @@
 - id: 59005
   date: '2016-05-31'
   time: '21:00'
+  band_id: 726
   band_name: The Junkbusters
+  band_token: junkbusters
+  band_name_raw: The Junkbusters
   club_id: 725
   club_name: Дом у Дороги
   club_token: roadhouse

@@ -69,12 +69,18 @@
   city_id: 1
 - id: 3420
   date: '2004-06-04'
+  band_id: 780
   band_name: Kid Andersen
+  band_token: kid-andersen
+  band_name_raw: Kid Andersen
   club_name: Нижний Новгород, акад. театр драмы им.Горького
   city_id: 1
 - id: 3421
   date: '2004-06-05'
+  band_id: 780
   band_name: Kid Andersen
+  band_token: kid-andersen
+  band_name_raw: Kid Andersen
   club_name: Ярославль, Партизан
   city_id: 1
 - id: 3440
@@ -140,6 +146,13 @@
   band_name: Mitch Kashmar (США) и Blues Harp Melt Down (Норвегия)
   club_name: Нижний Новгород
   city_id: 1
+  extra_bands:
+  - id: 783
+    name: Mitch Kashmar
+    token: mitch-kashmar
+  - id: 803
+    name: Blues Harp Melt Down
+    token: blues-harp-melt-down
 - id: 3862
   date: '2004-10-22'
   band_id: 56

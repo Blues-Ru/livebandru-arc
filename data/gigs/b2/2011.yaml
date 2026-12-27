@@ -379,6 +379,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 14932
   date: '2011-01-21'
   time: '22:00'
@@ -839,6 +843,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 15712
   date: '2011-02-26'
   time: '21:00'
@@ -1171,6 +1179,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 16412
   date: '2011-03-18'
   time: '21:00'
@@ -1863,13 +1875,6 @@
   club_id: 40
   club_name: Б2
   club_token: b2
-- id: 18431
-  date: '2011-04-29'
-  time: '22:00'
-  band_name: Квартал
-  club_id: 40
-  club_name: Б2
-  club_token: b2
 - id: 18217
   date: '2011-04-30'
   time: '22:00'
@@ -2144,13 +2149,6 @@
   club_id: 40
   club_name: Б2
   club_token: b2
-- id: 19076
-  date: '2011-05-14'
-  time: '23:00'
-  band_name: Анна Александрова
-  club_id: 40
-  club_name: Б2
-  club_token: b2
 - id: 19096
   date: '2011-05-14'
   time: '23:00'
@@ -2218,15 +2216,6 @@
   band_id: 276
   band_name: Betty Boop Lovers
   band_token: betty-boop-lovers
-  club_id: 40
-  club_name: Б2
-  club_token: b2
-- id: 19098
-  date: '2011-05-17'
-  time: '21:00'
-  band_id: 331
-  band_name: Haleo
-  band_token: haleo
   club_id: 40
   club_name: Б2
   club_token: b2
@@ -2342,13 +2331,6 @@
   club_id: 40
   club_name: Б2
   club_token: b2
-- id: 19078
-  date: '2011-05-21'
-  time: '23:00'
-  band_name: Анна Александрова
-  club_id: 40
-  club_name: Б2
-  club_token: b2
 - id: 19105
   date: '2011-05-21'
   time: '23:00'
@@ -2388,13 +2370,6 @@
   club_id: 40
   club_name: Б2
   club_token: b2
-- id: 19079
-  date: '2011-05-22'
-  time: '20:00'
-  band_name: Борис Базуров
-  club_id: 40
-  club_name: Б2
-  club_token: b2
 - id: 19107
   date: '2011-05-22'
   time: '21:00'
@@ -2422,15 +2397,6 @@
   - id: 336
     name: Юрий Максимов & B.B.Max
     token: b-b-max
-- id: 19108
-  date: '2011-05-23'
-  time: '21:00'
-  band_id: 330
-  band_name: Jazz-Piano
-  band_token: jazz-piano
-  club_id: 40
-  club_name: Б2
-  club_token: b2
 - id: 18447
   date: '2011-05-24'
   time: '21:00'
@@ -2446,15 +2412,6 @@
   band_id: 276
   band_name: Betty Boop Lovers
   band_token: betty-boop-lovers
-  club_id: 40
-  club_name: Б2
-  club_token: b2
-- id: 19109
-  date: '2011-05-24'
-  time: '21:00'
-  band_id: 331
-  band_name: Haleo
-  band_token: haleo
   club_id: 40
   club_name: Б2
   club_token: b2
@@ -2476,13 +2433,6 @@
   - id: 91
     name: Dynamic James
     token: dynamic-james
-- id: 19110
-  date: '2011-05-25'
-  time: '21:00'
-  band_name: 2 Dreams
-  club_id: 40
-  club_name: Б2
-  club_token: b2
 - id: 18422
   date: '2011-05-26'
   time: '21:00'
@@ -2491,17 +2441,6 @@
   club_name: Б2
   club_token: b2
 - id: 18474
-  date: '2011-05-26'
-  time: '21:00'
-  band_name: Петрович
-  club_id: 40
-  club_name: Б2
-  club_token: b2
-  extra_bands:
-  - id: 60
-    name: Петрович & Hot Rod Band
-    token: petrovich
-- id: 19080
   date: '2011-05-26'
   time: '21:00'
   band_name: Петрович
@@ -2575,24 +2514,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
-- id: 19081
-  date: '2011-05-28'
-  time: '23:00'
-  band_name: Анна Александрова
-  club_id: 40
-  club_name: Б2
-  club_token: b2
 - id: 19114
   date: '2011-05-28'
   time: '21:00'
   band_name: Sky Music - проект Олега Киреева и Дмитрия Илугдина
-  club_id: 40
-  club_name: Б2
-  club_token: b2
-- id: 19973
-  date: '2011-05-28'
-  time: '23:00'
-  band_name: Анна Александрова
   club_id: 40
   club_name: Б2
   club_token: b2
@@ -2645,15 +2570,6 @@
   band_id: 276
   band_name: Betty Boop Lovers
   band_token: betty-boop-lovers
-  club_id: 40
-  club_name: Б2
-  club_token: b2
-- id: 19116
-  date: '2011-05-31'
-  time: '21:00'
-  band_id: 331
-  band_name: Haleo
-  band_token: haleo
   club_id: 40
   club_name: Б2
   club_token: b2
@@ -3903,6 +3819,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 522
+    name: Стиляги Band
+    token: stilyagi-band
 - id: 20510
   date: '2011-07-31'
   time: '21:00'
@@ -5238,6 +5158,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 22695
   date: '2011-11-03'
   time: 00:30
@@ -6145,6 +6069,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 23665
   date: '2011-12-08'
   time: '21:00'
@@ -6428,6 +6356,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 23699
   date: '2011-12-22'
   time: '21:00'
@@ -6590,6 +6522,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 23720
   date: '2011-12-29'
   time: '21:00'

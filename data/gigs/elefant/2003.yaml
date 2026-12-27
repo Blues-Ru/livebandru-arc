@@ -5,6 +5,7 @@
   club_name: Элефант
   club_token: elefant
   price: бесплатный
+  verified: false
 - id: 2341
   date: '2003-04-11'
   band_id: 27
@@ -20,6 +21,7 @@
   club_name: Элефант
   club_token: elefant
   price: бесплатный
+  verified: false
 - id: 2345
   date: '2003-04-17'
   band_name: Pacific trio
@@ -27,6 +29,7 @@
   club_name: Элефант
   club_token: elefant
   price: бесплатный
+  verified: false
 - id: 2342
   date: '2003-04-18'
   band_id: 4
@@ -43,6 +46,7 @@
   club_name: Элефант
   club_token: elefant
   price: бесплатный
+  verified: false
 - id: 2360
   date: '2003-05-09'
   band_id: 27
@@ -53,11 +57,15 @@
   club_token: elefant
 - id: 2408
   date: '2003-05-16'
+  band_id: 398
   band_name: Юлия Смолянин
+  band_token: smolyanin
+  band_name_raw: Юлия Смолянин
   club_id: 69
   club_name: Элефант
   club_token: elefant
   price: бесплатный
+  verified: false
 - id: 2409
   date: '2003-05-17'
   band_id: 15
@@ -84,12 +92,10 @@
   club_id: 69
   club_name: Элефант
   club_token: elefant
-- id: 2446
-  date: '2003-05-30'
-  band_name: Петрович и Scolder Blues
-  club_id: 69
-  club_name: Элефант
-  club_token: elefant
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
   price: бесплатный
 - id: 2443
   date: '2003-06-06'
@@ -107,6 +113,7 @@
   club_name: Элефант
   club_token: elefant
   price: бесплатный
+  verified: false
 - id: 2445
   date: '2003-06-20'
   band_name: Юлия Смолянин и друзья
@@ -114,6 +121,10 @@
   club_name: Элефант
   club_token: elefant
   price: бесплатный
+  extra_bands:
+  - id: 398
+    name: Юлия Смолянин
+    token: smolyanin
 - id: 2472
   date: '2003-07-04'
   band_id: 4
@@ -123,12 +134,17 @@
   club_name: Элефант
   club_token: elefant
   price: бесплатный
+  verified: false
 - id: 2572
   date: '2003-09-05'
   band_name: 'ОЧАКОВО-БЛЮЗ: Blues Doctors (Екатеринбург)'
   club_id: 69
   club_name: Элефант
   club_token: elefant
+  extra_bands:
+  - id: 52
+    name: Blues Doctors
+    token: blues-doctors
 - id: 2592
   date: '2003-09-12'
   band_id: 27

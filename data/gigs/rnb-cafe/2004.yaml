@@ -81,6 +81,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 103
+    name: Eirik Bergene
+    token: eirik-bergene
 - id: 3158
   date: '2004-03-07'
   band_id: 13
@@ -339,7 +343,10 @@
   club_token: rnb-cafe
 - id: 3497
   date: '2004-05-28'
+  band_id: 59
   band_name: The Bottlenecks Boogie Band
+  band_token: the-bottlenecks-boogie-band
+  band_name_raw: The Bottlenecks Boogie Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -412,10 +419,14 @@
   club_token: rnb-cafe
 - id: 3597
   date: '2004-07-16'
+  band_id: 59
   band_name: The Bottlenecks Boogie Band
+  band_token: the-bottlenecks-boogie-band
+  band_name_raw: The Bottlenecks Boogie Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  verified: false
 - id: 3600
   date: '2004-07-23'
   band_id: 57
@@ -606,6 +617,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 33
+    name: Арсен Шомахов и Регтайм
+    token: ragtime
 - id: 3769
   date: '2004-09-30'
   band_id: 13
@@ -628,6 +643,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 88
+    name: Omar Itcovici & The Kingsize
+    token: omar
 - id: 3787
   date: '2004-10-14'
   band_id: 13

@@ -151,6 +151,10 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
+  extra_bands:
+  - id: 493
+    name: Евгений Ламба Бэнд
+    token: lamba
 - id: 56041
   date: '2016-01-18'
   time: '21:15'
@@ -768,6 +772,9 @@
   - id: 496
     name: Black & White
     token: black-n-white
+  - id: 497
+    name: Ольга Пономарева
+    token: olga-ponomareva
 - id: 60331
   date: '2016-08-15'
   time: '21:30'

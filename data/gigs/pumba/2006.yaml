@@ -49,6 +49,7 @@
   club_name: Пумба
   club_token: pumba
   price: бесплатный
+  verified: false
 - id: 6263
   date: '2006-07-12'
   band_name: Hotrod Band
@@ -56,25 +57,12 @@
   club_name: Пумба
   club_token: pumba
   price: бесплатный
+  verified: false
 - id: 6308
   date: '2006-07-22'
   band_id: 19
   band_name: Dr. Nick
   band_token: dr-nick
-  club_id: 83
-  club_name: Пумба
-  club_token: pumba
-  price: бесплатный
-- id: 6313
-  date: '2006-07-14'
-  band_name: Hotrod Band
-  club_id: 83
-  club_name: Пумба
-  club_token: pumba
-  price: бесплатный
-- id: 6315
-  date: '2006-07-14'
-  band_name: Hotrod Band
   club_id: 83
   club_name: Пумба
   club_token: pumba

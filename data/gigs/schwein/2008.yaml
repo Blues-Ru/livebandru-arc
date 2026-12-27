@@ -13,6 +13,11 @@
   club_name: Швайн
   club_token: schwein
   price: бесплатный
+  extra_bands:
+  - id: 109
+    name: The Backstage
+    token: backstage
+  verified: false
 - id: 8594
   date: '2008-02-07'
   band_id: 69
@@ -24,7 +29,10 @@
   price: бесплатный
 - id: 8785
   date: '2008-03-15'
+  band_id: 92
   band_name: Петр Подгородецкий
+  band_token: podgorodetsky
+  band_name_raw: Петр Подгородецкий
   club_id: 33
   club_name: Швайн
   club_token: schwein

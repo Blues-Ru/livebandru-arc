@@ -272,6 +272,10 @@
   club_id: 175
   club_name: Music Town
   club_token: music-town
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
 - id: 25765
   date: '2012-02-22'
   time: '18:00'
@@ -364,6 +368,10 @@
   club_id: 175
   club_name: Music Town
   club_token: music-town
+  extra_bands:
+  - id: 127
+    name: D'Black
+    token: d-black
 - id: 25776
   date: '2012-03-15'
   time: '21:00'

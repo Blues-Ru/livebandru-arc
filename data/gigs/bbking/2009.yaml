@@ -46,6 +46,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 9816
   date: '2009-01-15'
   time: '20:00'
@@ -98,6 +105,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 9822
   date: '2009-01-20'
   time: '20:00'
@@ -124,14 +135,20 @@
 - id: 9825
   date: '2009-01-23'
   time: '20:00'
+  band_id: 87
   band_name: Мистер Твистер
+  band_token: mister-twister
+  band_name_raw: Мистер Твистер
   club_id: 5
   club_name: B.B.King
   club_token: bbking
 - id: 9826
   date: '2009-01-24'
   time: '20:00'
+  band_id: 49
   band_name: Chill Out
+  band_token: chill-out
+  band_name_raw: Chill Out
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -161,7 +178,10 @@
 - id: 9830
   date: '2009-01-30'
   time: '20:00'
-  band_name: Cтарая гвардия
+  band_id: 85
+  band_name: Старая Гвардия
+  band_token: staraya-guardia
+  band_name_raw: Cтарая гвардия
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -220,7 +240,10 @@
 - id: 9968
   date: '2009-02-06'
   time: '20:00'
+  band_id: 80
   band_name: Lex & Team
+  band_token: lex-n-team
+  band_name_raw: Lex & Team
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -231,6 +254,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 9970
   date: '2009-02-10'
   time: '20:00'
@@ -277,6 +307,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 9976
   date: '2009-02-17'
   time: '20:00'
@@ -348,7 +382,10 @@
 - id: 9984
   date: '2009-02-27'
   time: '20:00'
+  band_id: 85
   band_name: Старая Гвардия
+  band_token: staraya-guardia
+  band_name_raw: Старая Гвардия
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -393,6 +430,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 10036
   date: '2009-03-04'
   time: '20:00'
@@ -412,7 +453,10 @@
 - id: 10038
   date: '2009-03-06'
   time: '20:00'
+  band_id: 81
   band_name: Rattlesnakes
+  band_token: rattlesnakes
+  band_name_raw: Rattlesnakes
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -430,6 +474,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 10047
   date: '2009-03-19'
   time: '20:00'
@@ -442,7 +490,10 @@
 - id: 10048
   date: '2009-03-20'
   time: '20:00'
+  band_id: 87
   band_name: Мистер Твистер
+  band_token: mister-twister
+  band_name_raw: Мистер Твистер
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -462,6 +513,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 10052
   date: '2009-03-25'
   time: '20:00'
@@ -479,7 +534,10 @@
 - id: 10055
   date: '2009-03-28'
   time: '20:00'
+  band_id: 85
   band_name: Старая Гвардия
+  band_token: staraya-guardia
+  band_name_raw: Старая Гвардия
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -490,6 +548,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 10057
   date: '2009-03-31'
   time: '20:00'
@@ -497,6 +559,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 10120
   date: '2009-03-14'
   time: '20:00'
@@ -509,7 +575,10 @@
 - id: 10200
   date: '2009-04-05'
   time: '20:00'
-  band_name: Bossa Brava Club
+  band_id: 98
+  band_name: Bossa Bravo Club
+  band_token: bossa-bravo
+  band_name_raw: Bossa Brava Club
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -543,7 +612,10 @@
 - id: 10039
   date: '2009-03-07'
   time: '20:00'
+  band_id: 93
   band_name: Blues Party Orchestra
+  band_token: blues-party
+  band_name_raw: Blues Party Orchestra
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -563,6 +635,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 10044
   date: '2009-03-15'
   time: '20:00'
@@ -570,6 +646,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 10046
   date: '2009-03-18'
   time: '20:00'
@@ -593,6 +676,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 10202
   date: '2009-04-08'
   time: '20:00'
@@ -630,6 +717,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 10207
   date: '2009-04-15'
   time: '20:00'
@@ -637,6 +728,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 87
+    name: Мистер Твистер
+    token: mister-twister
 - id: 10208
   date: '2009-04-16'
   time: '20:00'
@@ -658,7 +753,10 @@
 - id: 10210
   date: '2009-04-18'
   time: '20:00'
+  band_id: 84
   band_name: X-Team
+  band_token: x-team
+  band_name_raw: X-Team
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -669,6 +767,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
 - id: 10212
   date: '2009-04-21'
   time: '20:00'
@@ -676,6 +778,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 10213
   date: '2009-04-22'
   time: '20:00'
@@ -703,15 +809,6 @@
   date: '2009-03-22'
   time: '20:00'
   band_name: Акустика с Николаем Садиковым
-  club_id: 5
-  club_name: B.B.King
-  club_token: bbking
-- id: 10272
-  date: '2009-04-19'
-  time: '20:30'
-  band_id: 19
-  band_name: Dr. Nick
-  band_token: dr-nick
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -761,7 +858,10 @@
 - id: 10360
   date: '2009-05-03'
   time: '20:00'
-  band_name: Bossa Brava Club
+  band_id: 98
+  band_name: Bossa Bravo Club
+  band_token: bossa-bravo
+  band_name_raw: Bossa Brava Club
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -772,6 +872,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 98
+    name: Bossa Bravo Club
+    token: bossa-bravo
 - id: 10362
   date: '2009-05-05'
   time: '20:00'
@@ -831,6 +935,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 98
+    name: Bossa Bravo Club
+    token: bossa-bravo
 - id: 10369
   date: '2009-05-18'
   time: '20:00'
@@ -838,6 +946,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 98
+    name: Bossa Bravo Club
+    token: bossa-bravo
 - id: 10370
   date: '2009-05-25'
   time: '20:00'
@@ -845,6 +957,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 98
+    name: Bossa Bravo Club
+    token: bossa-bravo
 - id: 10371
   date: '2009-05-12'
   time: '20:00'
@@ -893,7 +1009,10 @@
 - id: 10377
   date: '2009-05-17'
   time: '20:00'
+  band_id: 83
   band_name: Николай Садиков
+  band_token: sadikov
+  band_name_raw: Николай Садиков
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -931,6 +1050,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 10382
   date: '2009-05-23'
   time: '20:00'
@@ -943,7 +1069,10 @@
 - id: 10383
   date: '2009-05-27'
   time: '20:00'
-  band_name: Wolf Mail (Канада)
+  band_id: 120
+  band_name: Wolf Mail
+  band_token: wolf-mail
+  band_name_raw: Wolf Mail (Канада)
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1022,6 +1151,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 98
+    name: Bossa Bravo Club
+    token: bossa-bravo
 - id: 10479
   date: '2009-06-29'
   time: '20:00'
@@ -1029,6 +1162,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 98
+    name: Bossa Bravo Club
+    token: bossa-bravo
 - id: 10480
   date: '2009-06-09'
   time: '20:00'
@@ -1115,7 +1252,10 @@
 - id: 10491
   date: '2009-06-17'
   time: '20:00'
-  band_name: Raw Cats
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: Raw Cats
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1192,7 +1332,10 @@
 - id: 10530
   date: '2009-07-07'
   time: '20:30'
-  band_name: Steve Baker & The Blues Culture
+  band_id: 791
+  band_name: Steve Baker
+  band_token: steve-baker
+  band_name_raw: Steve Baker & The Blues Culture
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1208,7 +1351,10 @@
 - id: 10215
   date: '2009-04-24'
   time: '20:00'
+  band_id: 85
   band_name: Старая Гвардия
+  band_token: staraya-guardia
+  band_name_raw: Старая Гвардия
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1230,6 +1376,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 10219
   date: '2009-04-29'
   time: '20:00'
@@ -1255,6 +1405,13 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 10622
   date: '2009-07-06'
   time: '20:00'
@@ -1262,6 +1419,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 98
+    name: Bossa Bravo Club
+    token: bossa-bravo
 - id: 10623
   date: '2009-07-13'
   time: '20:00'
@@ -1269,6 +1430,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 98
+    name: Bossa Bravo Club
+    token: bossa-bravo
 - id: 10624
   date: '2009-07-20'
   time: '20:00'
@@ -1276,6 +1441,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 98
+    name: Bossa Bravo Club
+    token: bossa-bravo
 - id: 10625
   date: '2009-07-27'
   time: '20:00'
@@ -1283,6 +1452,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 98
+    name: Bossa Bravo Club
+    token: bossa-bravo
 - id: 10626
   date: '2009-07-08'
   time: '20:00'
@@ -1308,7 +1481,10 @@
 - id: 10629
   date: '2009-07-11'
   time: '20:00'
-  band_name: Raw Cats
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: Raw Cats
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1479,6 +1655,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 98
+    name: Bossa Bravo Club
+    token: bossa-bravo
 - id: 10478
   date: '2009-06-08'
   time: '20:00'
@@ -1486,6 +1666,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 98
+    name: Bossa Bravo Club
+    token: bossa-bravo
 - id: 10627
   date: '2009-07-09'
   time: '20:00'
@@ -1597,6 +1781,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 98
+    name: Bossa Bravo Club
+    token: bossa-bravo
 - id: 10759
   date: '2009-08-30'
   time: '20:00'
@@ -1765,6 +1953,9 @@
   - id: 7
     name: Crossroadz
     token: crossroadz
+  - id: 728
+    name: Бэнд Михаила Владимирова
+    token: bmv
 - id: 10834
   date: '2009-09-24'
   time: '20:30'
@@ -1839,6 +2030,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 98
+    name: Bossa Bravo Club
+    token: bossa-bravo
 - id: 10925
   date: '2009-09-20'
   time: '20:00'
@@ -1905,14 +2100,20 @@
 - id: 11016
   date: '2009-10-12'
   time: '20:30'
+  band_id: 98
   band_name: Bossa Bravo Club
+  band_token: bossa-bravo
+  band_name_raw: Bossa Bravo Club
   club_id: 5
   club_name: B.B.King
   club_token: bbking
 - id: 11017
   date: '2009-10-19'
   time: '20:30'
+  band_id: 98
   band_name: Bossa Bravo Club
+  band_token: bossa-bravo
+  band_name_raw: Bossa Bravo Club
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1989,7 +2190,10 @@
 - id: 11028
   date: '2009-10-15'
   time: '20:30'
-  band_name: Санчилло/Братецкий – Секретная лаборатория
+  band_id: 420
+  band_name: Санчилло / Братецкий. Секретная Лаборатория
+  band_token: secret-lab
+  band_name_raw: Санчилло/Братецкий – Секретная лаборатория
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -2007,6 +2211,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 806
+    name: Lucky Peterson
+    token: lucky-peterson
 - id: 11021
   date: '2009-10-13'
   time: '20:30'
@@ -2587,7 +2795,10 @@
 - id: 11271
   date: '2009-12-11'
   time: '22:00'
-  band_name: Sugar Blue (США)
+  band_id: 808
+  band_name: Sugar Blue
+  band_token: sugar-blue
+  band_name_raw: Sugar Blue (США)
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -2607,6 +2818,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 11274
   date: '2009-12-14'
   time: '20:30'

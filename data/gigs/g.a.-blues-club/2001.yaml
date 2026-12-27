@@ -48,7 +48,10 @@
   club_token: g.a.-blues-club
 - id: 1041
   date: '2001-09-28'
+  band_id: 30
   band_name: Underground Sunburn
+  band_token: underground-sunburn
+  band_name_raw: Underground Sunburn
   club_id: 37
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
@@ -62,7 +65,10 @@
   club_token: g.a.-blues-club
 - id: 1065
   date: '2001-10-02'
+  band_id: 31
   band_name: Ines & S.B.A.
+  band_token: ines-sba
+  band_name_raw: Ines & S.B.A.
   club_id: 37
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
@@ -131,6 +137,7 @@
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
   price: 80 руб
+  verified: false
 - id: 1210
   date: '2001-11-12'
   band_id: 21
@@ -214,3 +221,4 @@
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
   price: 100 руб.
+  verified: false

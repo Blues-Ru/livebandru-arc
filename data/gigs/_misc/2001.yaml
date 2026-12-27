@@ -39,6 +39,28 @@
     Хлеб и Д-р Аграновский'
   club_name: Сокольники
   city_id: 1
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+  - id: 54
+    name: Blues Hammer Band
+    token: blues-hammer-band
+  - id: 20
+    name: Mishouris And His Orchestra
+    token: mishouris-and-his-orchestra
+  - id: 2
+    name: Петрович & Blues Hammer Band
+    token: petrovich-blues-hammer-band
+  - id: 4
+    name: Stainless Blues Band
+    token: stainless
+  - id: 43
+    name: Алексей "White" Белов и Удачное Приобретение
+    token: white
 - id: 1132
   date: '2001-10-25'
   band_id: 26
@@ -134,7 +156,10 @@
   city_id: 2
 - id: 1331
   date: '2001-12-19'
-  band_name: Blues Cousins (Москва)
+  band_id: 1
+  band_name: Blues Cousins
+  band_token: blues-cousins
+  band_name_raw: Blues Cousins (Москва)
   club_name: Gigant Hall
   city_id: 2
 - id: 1362
@@ -144,3 +169,4 @@
   band_token: stainless
   club_name: Вестерн - КОНЦЕРТ ОТМЕНЕН
   city_id: 1
+  verified: false

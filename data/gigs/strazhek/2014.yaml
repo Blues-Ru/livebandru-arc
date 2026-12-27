@@ -189,6 +189,10 @@
   club_name: Стражек
   club_token: strazhek
   price: бесплатный
+  extra_bands:
+  - id: 595
+    name: Ольга Олейникова
+    token: olga-oleynikova
 - id: 42030
   date: '2014-02-06'
   time: '20:30'

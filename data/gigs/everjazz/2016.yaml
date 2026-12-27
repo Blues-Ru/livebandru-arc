@@ -2384,6 +2384,10 @@
   club_id: 164
   club_name: EverJazz
   club_token: everjazz
+  extra_bands:
+  - id: 782
+    name: Lil' Jimmy Reed
+    token: lil-jimmy-reed
 - id: 60547
   date: '2016-09-30'
   time: '19:00'

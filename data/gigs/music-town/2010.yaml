@@ -66,6 +66,9 @@
   - id: 80
     name: Lex & Team
     token: lex-n-team
+  - id: 728
+    name: Бэнд Михаила Владимирова
+    token: bmv
 - id: 12699
   date: '2010-10-08'
   time: '22:00'
@@ -375,6 +378,9 @@
   - id: 15
     name: Modern Blues Band
     token: modern-blues-band
+  - id: 728
+    name: Бэнд Михаила Владимирова
+    token: bmv
 - id: 13488
   date: '2010-11-24'
   time: '22:00'
@@ -476,6 +482,9 @@
   - id: 15
     name: Modern Blues Band
     token: modern-blues-band
+  - id: 728
+    name: Бэнд Михаила Владимирова
+    token: bmv
 - id: 14436
   date: '2010-12-15'
   time: '21:00'
@@ -647,6 +656,10 @@
   club_id: 175
   club_name: Music Town
   club_token: music-town
+  extra_bands:
+  - id: 406
+    name: Howard Levy
+    token: howard-levy
 - id: 12471
   date: '2010-08-28'
   time: '22:00'

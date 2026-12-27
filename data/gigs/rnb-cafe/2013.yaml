@@ -66,6 +66,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 32944
   date: '2013-01-16'
   time: '20:00'
@@ -254,6 +258,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 500 руб.
+  extra_bands:
+  - id: 634
+    name: Дмитрий Dr. Endo Казачков & Dreamteam
+    token: dr-endo
 - id: 33172
   date: '2013-01-26'
   time: '21:00'
@@ -473,7 +481,10 @@
 - id: 32883
   date: '2013-01-11'
   time: '20:30'
+  band_id: 633
   band_name: Bad Bimbos
+  band_token: bad-bimbos
+  band_name_raw: Bad Bimbos
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -536,6 +547,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 500 руб.
+  extra_bands:
+  - id: 634
+    name: Дмитрий Dr. Endo Казачков & Dreamteam
+    token: dr-endo
 - id: 32788
   date: '2013-01-05'
   time: '20:30'
@@ -760,6 +775,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 500 руб.
+  extra_bands:
+  - id: 634
+    name: Дмитрий Dr. Endo Казачков & Dreamteam
+    token: dr-endo
 - id: 33809
   date: '2013-02-23'
   time: '23:30'
@@ -940,6 +959,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 33780
   date: '2013-02-08'
   time: '21:00'
@@ -963,7 +986,10 @@
 - id: 33782
   date: '2013-02-09'
   time: '20:30'
+  band_id: 633
   band_name: Bad Bimbos
+  band_token: bad-bimbos
+  band_name_raw: Bad Bimbos
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1089,7 +1115,10 @@
 - id: 34712
   date: '2013-03-14'
   time: '20:30'
+  band_id: 633
   band_name: Bad Bimbos
+  band_token: bad-bimbos
+  band_name_raw: Bad Bimbos
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1244,6 +1273,9 @@
   - id: 63
     name: Вадим Иващенко и The Boneshakers
     token: ivaschenko
+  - id: 634
+    name: Дмитрий Dr. Endo Казачков & Dreamteam
+    token: dr-endo
 - id: 34636
   date: '2013-03-10'
   time: '18:00'
@@ -1399,6 +1431,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 34724
   date: '2013-03-20'
   time: '20:30'
@@ -1537,6 +1573,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 600 - 700
+  extra_bands:
+  - id: 88
+    name: Omar Itcovici & The Kingsize
+    token: omar
 - id: 34853
   date: '2013-03-30'
   time: '20:30'
@@ -1545,6 +1585,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 500 руб.
+  extra_bands:
+  - id: 634
+    name: Дмитрий Dr. Endo Казачков & Dreamteam
+    token: dr-endo
 - id: 34854
   date: '2013-03-31'
   time: '18:00'
@@ -1698,6 +1742,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 600 - 700
+  extra_bands:
+  - id: 88
+    name: Omar Itcovici & The Kingsize
+    token: omar
 - id: 34849
   date: '2013-03-29'
   time: '23:30'
@@ -1897,6 +1945,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 500 руб.
+  extra_bands:
+  - id: 634
+    name: Дмитрий Dr. Endo Казачков & Dreamteam
+    token: dr-endo
 - id: 35269
   date: '2013-04-13'
   time: '20:30'
@@ -2084,6 +2136,10 @@
     \ и едва ли не буквально осязаема.\r\n\r\nПередачи, посвященные участникам фестиваля,\
     \ слушайте в Программе \"Весь Этот Блюз\"\r\n\r\nКонцерт состоится 10-го апреля\
     \ 2013 года, начало в 21-00.\r\nСтоимость билета 500р."
+  extra_bands:
+  - id: 629
+    name: Guy Davis
+    token: guy-davis
 - id: 35404
   date: '2013-04-26'
   time: '20:30'
@@ -2229,6 +2285,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 400 руб.
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 36098
   date: '2013-05-23'
   time: '21:00'
@@ -2425,7 +2485,10 @@
 - id: 36112
   date: '2013-05-14'
   time: '21:00'
-  band_name: Dinamic James
+  band_id: 91
+  band_name: Dynamic James
+  band_token: dynamic-james
+  band_name_raw: Dinamic James
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2576,6 +2639,7 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  price: свободный
 - id: 36776
   date: '2013-06-21'
   time: '23:30'
@@ -2640,6 +2704,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 190
+    name: Azagra Blues Band
+    token: azagra-blues
 - id: 36789
   date: '2013-06-12'
   time: '20:30'
@@ -2693,7 +2761,10 @@
 - id: 36794
   date: '2013-06-14'
   time: '21:00'
-  band_name: Raw Cats'88
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: Raw Cats'88
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2714,6 +2785,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 36797
   date: '2013-06-15'
   time: '21:00'
@@ -2734,18 +2809,6 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 400 руб.
-- id: 36799
-  date: '2013-06-15'
-  time: '23:30'
-  band_name: Вадим Иващенко & The Boneshakers
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  price: свободный
-  extra_bands:
-  - id: 63
-    name: Вадим Иващенко и The Boneshakers
-    token: ivaschenko
 - id: 36779
   date: '2013-06-28'
   time: '23:30'
@@ -2755,6 +2818,7 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  price: 300 руб.
 - id: 36787
   date: '2013-06-12'
   time: '19:00'
@@ -2924,16 +2988,6 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
-- id: 36936
-  date: '2013-06-28'
-  time: '23:30'
-  band_id: 63
-  band_name: Вадим Иващенко и The Boneshakers
-  band_token: ivaschenko
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  price: 300 руб.
 - id: 36937
   date: '2013-06-29'
   time: '20:30'
@@ -3063,10 +3117,17 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
 - id: 37278
   date: '2013-07-06'
   time: '21:00'
-  band_name: Dinamic James
+  band_id: 91
+  band_name: Dynamic James
+  band_token: dynamic-james
+  band_name_raw: Dinamic James
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3103,6 +3164,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 91
+    name: Dynamic James
+    token: dynamic-james
 - id: 37283
   date: '2013-07-10'
   time: '20:00'
@@ -3144,6 +3209,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 190
+    name: Azagra Blues Band
+    token: azagra-blues
 - id: 37287
   date: '2013-07-11'
   time: '21:00'
@@ -3230,6 +3299,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 91
+    name: Dynamic James
+    token: dynamic-james
 - id: 37296
   date: '2013-07-16'
   time: '20:30'
@@ -3306,6 +3379,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 37304
   date: '2013-07-20'
   time: '21:00'
@@ -3345,6 +3422,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 91
+    name: Dynamic James
+    token: dynamic-james
 - id: 37308
   date: '2013-07-23'
   time: '21:00'
@@ -3434,7 +3515,10 @@
 - id: 37317
   date: '2013-07-27'
   time: '21:00'
-  band_name: Dinamic James
+  band_id: 91
+  band_name: Dynamic James
+  band_token: dynamic-james
+  band_name_raw: Dinamic James
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3471,6 +3555,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 91
+    name: Dynamic James
+    token: dynamic-james
 - id: 37322
   date: '2013-07-31'
   time: '20:30'
@@ -3499,6 +3587,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
 - id: 37368
   date: '2013-07-17'
   time: '20:00'
@@ -3635,6 +3727,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 400 руб.
+  extra_bands:
+  - id: 91
+    name: Dynamic James
+    token: dynamic-james
 - id: 37835
   date: '2013-08-09'
   time: '23:30'
@@ -3673,6 +3769,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
 - id: 37846
   date: '2013-08-16'
   time: '21:00'
@@ -3826,6 +3926,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
 - id: 37878
   date: '2013-08-30'
   time: '21:00'
@@ -3872,6 +3976,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
 - id: 37833
   date: '2013-08-08'
   time: '20:00'
@@ -4003,6 +4111,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 37844
   date: '2013-08-15'
   time: '21:00'
@@ -4092,6 +4204,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 37912
   date: '2013-08-28'
   time: '20:30'
@@ -4115,7 +4231,10 @@
 - id: 38331
   date: '2013-09-03'
   time: '21:00'
-  band_name: Dinamic James
+  band_id: 91
+  band_name: Dynamic James
+  band_token: dynamic-james
+  band_name_raw: Dinamic James
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -4168,6 +4287,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 500 руб.
+  extra_bands:
+  - id: 634
+    name: Дмитрий Dr. Endo Казачков & Dreamteam
+    token: dr-endo
 - id: 38339
   date: '2013-09-07'
   time: '19:00'
@@ -4176,6 +4299,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
 - id: 38348
   date: '2013-09-12'
   time: '21:00'
@@ -4418,7 +4545,10 @@
 - id: 38343
   date: '2013-09-10'
   time: '21:00'
-  band_name: Dinamic James
+  band_id: 91
+  band_name: Dynamic James
+  band_token: dynamic-james
+  band_name_raw: Dinamic James
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -4569,7 +4699,10 @@
 - id: 39014
   date: '2013-10-15'
   time: '21:00'
-  band_name: Dinamic James
+  band_id: 91
+  band_name: Dynamic James
+  band_token: dynamic-james
+  band_name_raw: Dinamic James
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -4663,7 +4796,10 @@
 - id: 39003
   date: '2013-10-08'
   time: '21:00'
-  band_name: Dinamic James
+  band_id: 91
+  band_name: Dynamic James
+  band_token: dynamic-james
+  band_name_raw: Dinamic James
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe

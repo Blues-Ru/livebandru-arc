@@ -196,15 +196,6 @@
   club_id: 1
   club_name: Forte
   club_token: forte
-- id: 41058
-  date: '2014-01-26'
-  time: '20:00'
-  band_id: 15
-  band_name: Modern Blues Band
-  band_token: modern-blues-band
-  club_id: 1
-  club_name: Forte
-  club_token: forte
 - id: 41451
   date: '2014-01-26'
   time: '20:00'
@@ -1832,6 +1823,10 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 48212
   date: '2014-12-28'
   time: '20:00'

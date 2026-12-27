@@ -109,6 +109,10 @@
   club_name: Квартирники у Гороховского
   club_token: gorohovsky
   price: 300 рублей
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 42935
   date: '2014-03-27'
   time: '20:00'

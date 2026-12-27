@@ -52,6 +52,13 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+  extra_bands:
+  - id: 103
+    name: Eirik Bergene
+    token: eirik-bergene
+  - id: 798
+    name: Vidar Busk
+    token: vidar-busk
 - id: 4598
   date: '2005-04-10'
   band_id: 20
@@ -126,7 +133,10 @@
   club_token: forte
 - id: 5457
   date: '2005-12-01'
+  band_id: 800
   band_name: Paul Lamb & The King Snakes
+  band_token: paul-lamb
+  band_name_raw: Paul Lamb & The King Snakes
   club_id: 1
   club_name: Forte
   club_token: forte

@@ -42,13 +42,29 @@ def load_entities(name: str) -> list:
 
 
 def load_gigs() -> list:
-    """Load all gigs/{club}/{year}.yaml files, return as flat list."""
+    """Load all gigs/{club}/{year}.yaml files, return as flat list.
+
+    Gigs with `verified: false` are user submissions the moderators never
+    approved. The original site did not list them, so neither do we.
+    """
     gigs = []
     for year_file in sorted((DATA / "gigs").rglob("*.yaml")):
         batch = yaml.safe_load(year_file.read_text(encoding="utf-8"))
         if batch:
-            gigs.extend(batch)
+            gigs.extend(g for g in batch if g.get('verified', True))
     return gigs
+
+
+def gig_band_ids(gig) -> set:
+    """Ids of every band card linked to a gig: the headliner and extra_bands.
+
+    A gig whose headline is free text has no band_id but may still link the
+    acts named in it through extra_bands.
+    """
+    ids = {eb['id'] for eb in gig.get('extra_bands') or [] if eb.get('id')}
+    if gig.get('band_id'):
+        ids.add(gig['band_id'])
+    return ids
 
 
 def enrich_data(bands, clubs, cities, genres, gigs):
@@ -60,8 +76,8 @@ def enrich_data(bands, clubs, cities, genres, gigs):
     band_gig_counts: dict[int, int] = defaultdict(int)
     club_gig_counts: dict[int, int] = defaultdict(int)
     for g in gigs:
-        if g.get('band_id'):
-            band_gig_counts[g['band_id']] += 1
+        for bid in gig_band_ids(g):
+            band_gig_counts[bid] += 1
         if g.get('club_id'):
             club_gig_counts[g['club_id']] += 1
 
@@ -347,8 +363,7 @@ def compute_top_clubs_for_band(band_id, gigs_by_band_id, clubs_by_id, n=TOP_VENU
 def compute_top_bands_for_club(club_id, gigs_by_club_id, bands_by_id, n=TOP_VENUES_COUNT):
     counts = defaultdict(int)
     for g in gigs_by_club_id.get(club_id, []):
-        bid = g.get('band_id')
-        if bid:
+        for bid in gig_band_ids(g):
             counts[bid] += 1
     top = sorted(counts.items(), key=lambda x: -x[1])[:n]
     result = []
@@ -983,8 +998,8 @@ def main():
     gigs_by_band = defaultdict(list)
     gigs_by_club = defaultdict(list)
     for g in gigs:
-        if g.get('band_id'):
-            gigs_by_band[g['band_id']].append(g)
+        for bid in gig_band_ids(g):
+            gigs_by_band[bid].append(g)
         if g.get('club_id'):
             gigs_by_club[g['club_id']].append(g)
 

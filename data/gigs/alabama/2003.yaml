@@ -99,6 +99,10 @@
   club_id: 28
   club_name: Алабама
   club_token: alabama
+  extra_bands:
+  - id: 48
+    name: Wrong Way Band
+    token: wrong-way-band
 - id: 2590
   date: '2003-09-05'
   band_id: 13

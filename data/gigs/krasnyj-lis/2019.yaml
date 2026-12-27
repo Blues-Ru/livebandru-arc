@@ -162,6 +162,10 @@
   club_id: 921
   club_name: Красный Лис
   club_token: krasnyj-lis
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 82382
   date: '2019-11-09'
   time: '21:30'

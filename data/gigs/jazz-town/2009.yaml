@@ -259,6 +259,10 @@
   club_name: Jazz Town
   club_token: jazz-town
   price: 300 руб.
+  extra_bands:
+  - id: 91
+    name: Dynamic James
+    token: dynamic-james
 - id: 10538
   date: '2009-07-02'
   time: '21:00'

@@ -1,6 +1,6 @@
 # Cloudflare Pages redirects for liveband.ru
 #
-# Club cards that were merged into another card. The merged-away token no
+# Club and band cards that were merged into another card. The merged-away token no
 # longer generates a page, so send it to the surviving card. The /* line
 # covers /gigs/ and any other sub-page.
 #
@@ -12,3 +12,6 @@
 /club/zapasnik/*                        /club/art-garbage/:splat                301
 /club/art-ehtazh-shokoladnaya-fabrika/  /club/chocolade-factory/                301
 /club/art-ehtazh-shokoladnaya-fabrika/* /club/chocolade-factory/:splat          301
+
+/band/julius-e-green/                    /band/dzhulius-grin-julius-egreen/  301
+/band/julius-e-green/*                   /band/dzhulius-grin-julius-egreen/:splat  301

@@ -172,6 +172,13 @@
   club_id: 66
   club_name: JVL
   club_token: jvl
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 414
+    name: Pera Joe
+    token: pera-joe
 - id: 4477
   date: '2005-04-03'
   band_id: 15

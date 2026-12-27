@@ -1669,7 +1669,10 @@
 - id: 64272
   date: '2017-05-18'
   time: '20:30'
-  band_name: Рой Янг (вокал,блюз,джаз, США)
+  band_id: 820
+  band_name: Roy Young
+  band_token: roy-young
+  band_name_raw: Рой Янг (вокал,блюз,джаз, США)
   club_id: 770
   club_name: Джаз-клуб "Академический"
   club_token: klub-restoran-akademicheskij
@@ -1716,7 +1719,10 @@
 - id: 64273
   date: '2017-05-19'
   time: '20:30'
-  band_name: Рой Янг (вокал,блюз,джаз, США)
+  band_id: 820
+  band_name: Roy Young
+  band_token: roy-young
+  band_name_raw: Рой Янг (вокал,блюз,джаз, США)
   club_id: 770
   club_name: Джаз-клуб "Академический"
   club_token: klub-restoran-akademicheskij
@@ -2893,6 +2899,10 @@
     \ до Элвиса Пресли в исполнении популярнейшей группы Левана Ломидзе - Blues Cousins\
     \ и мега-харизматичного певца из США - Chuck Register.\r\n\r\nНикакой политики,\
     \ только чистая искрящаяся энергия блюза от настоящих профессионалов!"
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
 - id: 67809
   date: '2017-11-03'
   time: '20:30'
@@ -3046,6 +3056,10 @@
     \ до Элвиса Пресли в исполнении популярнейшей группы Левана Ломидзе - Blues Cousins\
     \ и мега-харизматичного певца из США - Chuck Register.\r\n\r\nНикакой политики,\
     \ только чистая искрящаяся энергия блюза от настоящих профессионалов!"
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
 - id: 67801
   date: '2017-10-21'
   time: '20:30'
@@ -3234,7 +3248,10 @@
 - id: 67812
   date: '2017-11-10'
   time: '20:30'
-  band_name: Рой Янг (вокал,блюз, Ямайка)
+  band_id: 820
+  band_name: Roy Young
+  band_token: roy-young
+  band_name_raw: Рой Янг (вокал,блюз, Ямайка)
   club_id: 770
   club_name: Джаз-клуб "Академический"
   club_token: klub-restoran-akademicheskij
@@ -3258,7 +3275,10 @@
 - id: 67813
   date: '2017-11-11'
   time: '20:30'
-  band_name: Рой Янг (вокал,блюз, Ямайка)
+  band_id: 820
+  band_name: Roy Young
+  band_token: roy-young
+  band_name_raw: Рой Янг (вокал,блюз, Ямайка)
   club_id: 770
   club_name: Джаз-клуб "Академический"
   club_token: klub-restoran-akademicheskij

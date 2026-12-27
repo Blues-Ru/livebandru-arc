@@ -252,6 +252,10 @@
   club_name: Double Bourbon Street
   club_token: double-bourbon-street
   price: 250 руб.
+  extra_bands:
+  - id: 431
+    name: SMOKIN' BLUES
+    token: smokin-blues
 - id: 20335
   date: '2011-06-11'
   time: '22:00'

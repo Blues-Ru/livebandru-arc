@@ -53,24 +53,40 @@
   club_id: 19
   club_name: Вудсток
   club_token: vudstok
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
 - id: 3089
   date: '2004-02-06'
   band_name: Greyhound Blues
   club_id: 19
   club_name: Вудсток
   club_token: vudstok
+  extra_bands:
+  - id: 45
+    name: Greyhound
+    token: greyhound
 - id: 3200
   date: '2004-03-04'
   band_name: Dr.Agranovsky jam
   club_id: 19
   club_name: Вудсток
   club_token: vudstok
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
 - id: 3201
   date: '2004-03-18'
   band_name: Dr.Agranovsky jam
   club_id: 19
   club_name: Вудсток
   club_token: vudstok
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
 - id: 3206
   date: '2004-03-06'
   band_id: 54
@@ -93,6 +109,10 @@
   club_id: 19
   club_name: Вудсток
   club_token: vudstok
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
 - id: 3436
   date: '2004-05-19'
   band_id: 26
@@ -118,21 +138,14 @@
   club_id: 19
   club_name: Вудсток
   club_token: vudstok
+  price: 150 руб.
+  verified: false
 - id: 3527
   date: '2004-06-24'
   band_name: Blues Spinners -- jam
   club_id: 19
   club_name: Вудсток
   club_token: vudstok
-- id: 3530
-  date: '2004-06-10'
-  band_id: 26
-  band_name: Dr. Agranovsky & The Blues Spinners
-  band_token: dr-agranovsky-the-blues-spinners
-  club_id: 19
-  club_name: Вудсток
-  club_token: vudstok
-  price: 150 руб.
 - id: 3553
   date: '2004-07-23'
   band_id: 55
@@ -278,6 +291,7 @@
   club_name: Вудсток
   club_token: vudstok
   price: 150 руб.
+  verified: false
 - id: 3996
   date: '2004-12-02'
   band_id: 26

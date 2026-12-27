@@ -5,6 +5,13 @@
   club_id: 164
   club_name: EverJazz
   club_token: everjazz
+  extra_bands:
+  - id: 52
+    name: Blues Doctors
+    token: blues-doctors
+  - id: 817
+    name: Alvon Johnson
+    token: alvon-johnson
 - id: 12876
   date: '2010-09-19'
   band_id: 203

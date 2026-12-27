@@ -277,13 +277,6 @@
   club_id: 709
   club_name: 48 Chairs
   club_token: 48-chairs
-- id: 63498
-  date: '2017-02-07'
-  time: '21:00'
-  band_name: Надя Чечет
-  club_id: 709
-  club_name: 48 Chairs
-  club_token: 48-chairs
 - id: 63499
   date: '2017-02-11'
   time: '21:00'
@@ -388,52 +381,10 @@
   club_id: 709
   club_name: 48 Chairs
   club_token: 48-chairs
-- id: 63495
-  date: '2017-02-06'
-  time: '21:00'
-  band_name: Inga von Grot
-  club_id: 709
-  club_name: 48 Chairs
-  club_token: 48-chairs
 - id: 63497
   date: '2017-02-10'
   time: '23:00'
   band_name: Алла Туровская Trio
-  club_id: 709
-  club_name: 48 Chairs
-  club_token: 48-chairs
-- id: 63503
-  date: '2017-02-08'
-  time: '21:00'
-  band_name: Мария Семенова
-  club_id: 709
-  club_name: 48 Chairs
-  club_token: 48-chairs
-- id: 63506
-  date: '2017-02-09'
-  time: '21:00'
-  band_name: Юлия Михайловская Trio
-  club_id: 709
-  club_name: 48 Chairs
-  club_token: 48-chairs
-- id: 63508
-  date: '2017-02-10'
-  time: '21:00'
-  band_name: Кристина Ковалева Band
-  club_id: 709
-  club_name: 48 Chairs
-  club_token: 48-chairs
-- id: 63510
-  date: '2017-02-10'
-  time: '23:00'
-  band_name: Алла Туровская Trio
-  club_id: 709
-  club_name: 48 Chairs
-  club_token: 48-chairs
-- id: 63511
-  date: '2017-02-11'
-  time: '21:00'
-  band_name: Honey Yanny
   club_id: 709
   club_name: 48 Chairs
   club_token: 48-chairs
@@ -602,7 +553,10 @@
 - id: 64309
   date: '2017-03-31'
   time: '21:00'
-  band_name: Suvorov's Blues Band
+  band_id: 399
+  band_name: Suvorov Blues Band
+  band_token: suvorov-blues
+  band_name_raw: Suvorov's Blues Band
   club_id: 709
   club_name: 48 Chairs
   club_token: 48-chairs
@@ -1473,7 +1427,10 @@
 - id: 67273
   date: '2017-08-19'
   time: '21:00'
-  band_name: Suvorov's Blues Band
+  band_id: 399
+  band_name: Suvorov Blues Band
+  band_token: suvorov-blues
+  band_name_raw: Suvorov's Blues Band
   club_id: 709
   club_name: 48 Chairs
   club_token: 48-chairs
@@ -1664,7 +1621,10 @@
 - id: 67782
   date: '2017-09-15'
   time: '21:00'
-  band_name: Suvorov's Blues Band
+  band_id: 399
+  band_name: Suvorov Blues Band
+  band_token: suvorov-blues
+  band_name_raw: Suvorov's Blues Band
   club_id: 709
   club_name: 48 Chairs
   club_token: 48-chairs

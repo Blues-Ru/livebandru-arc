@@ -70,6 +70,7 @@
   club_id: 19
   club_name: Вудсток
   club_token: vudstok
+  verified: false
 - id: 2455
   date: '2003-06-05'
   band_id: 26
@@ -122,6 +123,10 @@
   club_id: 19
   club_name: Вудсток
   club_token: vudstok
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
 - id: 2621
   date: '2003-09-18'
   band_id: 26
@@ -188,6 +193,7 @@
   club_name: Вудсток
   club_token: vudstok
   price: 100 руб.
+  verified: false
 - id: 2804
   date: '2003-11-20'
   band_id: 26

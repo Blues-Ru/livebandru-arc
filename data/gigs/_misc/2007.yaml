@@ -8,16 +8,24 @@
   price: 200 руб.
 - id: 6979
   date: '2007-01-04'
+  band_id: 285
   band_name: Richie's Blues Band
+  band_token: richies-blues-band
+  band_name_raw: Richie's Blues Band
   club_name: music town
   city_id: 1
   price: 200 руб.
+  verified: false
 - id: 6980
   date: '2007-01-03'
+  band_id: 285
   band_name: Richie's Blues Band
+  band_token: richies-blues-band
+  band_name_raw: Richie's Blues Band
   club_name: music town
   city_id: 1
   price: 200 руб.
+  verified: false
 - id: 6984
   date: '2007-01-23'
   band_id: 38
@@ -56,7 +64,10 @@
   city_id: 1
 - id: 7305
   date: '2007-03-28'
+  band_id: 285
   band_name: Richie's Blues Band
+  band_token: richies-blues-band
+  band_name_raw: Richie's Blues Band
   club_name: Music  Town
   city_id: 1
 - id: 7342
@@ -98,10 +109,14 @@
   city_id: 1
 - id: 8044
   date: '2007-09-22'
-  band_name: Smokin' Blues
+  band_id: 431
+  band_name: SMOKIN' BLUES
+  band_token: smokin-blues
+  band_name_raw: Smokin' Blues
   club_name: '"Red Fox" на Марксистской'
   city_id: 1
   price: 100 руб.
+  verified: false
 - id: 8104
   date: '2007-09-27'
   band_id: 1

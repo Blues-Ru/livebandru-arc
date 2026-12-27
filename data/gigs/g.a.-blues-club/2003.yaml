@@ -7,6 +7,7 @@
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
   price: 100 руб.
+  verified: false
 - id: 2340
   date: '2003-04-28'
   band_id: 30
@@ -16,6 +17,7 @@
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
   price: 100 руб.
+  verified: false
 - id: 2369
   date: '2003-05-02'
   band_name: Black Magic
@@ -23,6 +25,7 @@
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
   price: 100 руб.
+  verified: false
 - id: 2418
   date: '2003-05-12'
   band_id: 30
@@ -32,6 +35,7 @@
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
   price: 100 руб.
+  verified: false
 - id: 2419
   date: '2003-05-26'
   band_id: 30
@@ -41,9 +45,13 @@
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
   price: 100 руб.
+  verified: false
 - id: 2605
   date: '2003-09-09'
+  band_id: 25
   band_name: Splash Point
+  band_token: splash-point
+  band_name_raw: Splash Point
   club_id: 37
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club

@@ -19,6 +19,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 70157
   date: '2018-01-05'
   time: '20:30'
@@ -30,6 +34,9 @@
   - id: 164
     name: Михаил Кистанов и Blues'n'Roads
     token: blues-n-roads
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 70165
   date: '2018-01-11'
   time: '20:30'
@@ -50,6 +57,9 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 70175
   date: '2018-01-25'
   time: '20:30'
@@ -154,6 +164,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 763
+    name: Тамара Оген & Magnet Vox
+    token: tamara-ogen
 - id: 70169
   date: '2018-01-17'
   time: '20:30'
@@ -425,7 +439,10 @@
 - id: 71811
   date: '2018-04-09'
   time: '20:30'
-  band_name: Omar Itcovici & King Size
+  band_id: 88
+  band_name: Omar Itcovici & The Kingsize
+  band_token: omar
+  band_name_raw: Omar Itcovici & King Size
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -543,6 +560,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 763
+    name: Тамара Оген & Magnet Vox
+    token: tamara-ogen
 - id: 71357
   date: '2018-03-06'
   time: '20:30'
@@ -586,6 +607,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 71490
   date: '2018-03-23'
   time: '20:30'
@@ -708,10 +733,17 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 763
+    name: Тамара Оген & Magnet Vox
+    token: tamara-ogen
 - id: 72221
   date: '2018-04-23'
   time: '20:30'
-  band_name: Omar Itcovici & King Size
+  band_id: 88
+  band_name: Omar Itcovici & The Kingsize
+  band_token: omar
+  band_name_raw: Omar Itcovici & King Size
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -738,6 +770,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 88
+    name: Omar Itcovici & The Kingsize
+    token: omar
 - id: 73180
   date: '2018-07-04'
   time: '20:30'
@@ -745,6 +781,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 88
+    name: Omar Itcovici & The Kingsize
+    token: omar
 - id: 73181
   date: '2018-06-29'
   time: '20:30'
@@ -755,7 +795,10 @@
 - id: 73182
   date: '2018-06-25'
   time: '20:30'
-  band_name: Omar Itcovici & King Size
+  band_id: 88
+  band_name: Omar Itcovici & The Kingsize
+  band_token: omar
+  band_name_raw: Omar Itcovici & King Size
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -771,7 +814,10 @@
 - id: 72959
   date: '2018-06-11'
   time: '20:30'
-  band_name: Omar Itcovici & King Size
+  band_id: 88
+  band_name: Omar Itcovici & The Kingsize
+  band_token: omar
+  band_name_raw: Omar Itcovici & King Size
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -818,10 +864,17 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 763
+    name: Тамара Оген & Magnet Vox
+    token: tamara-ogen
 - id: 72951
   date: '2018-06-04'
   time: '20:30'
-  band_name: Omar Itcovici & King Size
+  band_id: 88
+  band_name: Omar Itcovici & The Kingsize
+  band_token: omar
+  band_name_raw: Omar Itcovici & King Size
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -875,6 +928,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
 - id: 72960
   date: '2018-06-13'
   time: '20:30'
@@ -943,7 +1000,10 @@
 - id: 72228
   date: '2018-04-30'
   time: '20:30'
-  band_name: Omar Itcovici & King Size
+  band_id: 88
+  band_name: Omar Itcovici & The Kingsize
+  band_token: omar
+  band_name_raw: Omar Itcovici & King Size
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -984,7 +1044,10 @@
 - id: 72398
   date: '2018-05-07'
   time: '20:30'
-  band_name: Omar Itcovici & King Size
+  band_id: 88
+  band_name: Omar Itcovici & The Kingsize
+  band_token: omar
+  band_name_raw: Omar Itcovici & King Size
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1013,6 +1076,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 763
+    name: Тамара Оген & Magnet Vox
+    token: tamara-ogen
 - id: 72404
   date: '2018-05-10'
   time: '20:30'
@@ -1046,7 +1113,10 @@
 - id: 72408
   date: '2018-05-14'
   time: '20:30'
-  band_name: Omar Itcovici & King Size
+  band_id: 88
+  band_name: Omar Itcovici & The Kingsize
+  band_token: omar
+  band_name_raw: Omar Itcovici & King Size
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1091,10 +1161,17 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
 - id: 72414
   date: '2018-05-21'
   time: '20:30'
-  band_name: Omar Itcovici & King Size
+  band_id: 88
+  band_name: Omar Itcovici & The Kingsize
+  band_token: omar
+  band_name_raw: Omar Itcovici & King Size
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1115,14 +1192,20 @@
 - id: 72417
   date: '2018-05-25'
   time: '20:30'
-  band_name: Lil' Jimmy Reed (США)
+  band_id: 782
+  band_name: Lil' Jimmy Reed
+  band_token: lil-jimmy-reed
+  band_name_raw: Lil' Jimmy Reed (США)
   club_id: 5
   club_name: B.B.King
   club_token: bbking
 - id: 72418
   date: '2018-05-26'
   time: '20:30'
-  band_name: Lil' Jimmy Reed (США)
+  band_id: 782
+  band_name: Lil' Jimmy Reed
+  band_token: lil-jimmy-reed
+  band_name_raw: Lil' Jimmy Reed (США)
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1136,7 +1219,10 @@
 - id: 72420
   date: '2018-05-28'
   time: '20:30'
-  band_name: Omar Itcovici & King Size
+  band_id: 88
+  band_name: Omar Itcovici & The Kingsize
+  band_token: omar
+  band_name_raw: Omar Itcovici & King Size
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1335,6 +1421,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 74256
   date: '2018-08-31'
   time: '20:30'
@@ -1450,7 +1540,10 @@
 - id: 74272
   date: '2018-09-12'
   time: '20:30'
-  band_name: Omar Itcovici & King Size
+  band_id: 88
+  band_name: Omar Itcovici & The Kingsize
+  band_token: omar
+  band_name_raw: Omar Itcovici & King Size
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1480,7 +1573,10 @@
 - id: 74276
   date: '2018-10-03'
   time: '20:30'
-  band_name: Omar Itcovici & King Size
+  band_id: 88
+  band_name: Omar Itcovici & The Kingsize
+  band_token: omar
+  band_name_raw: Omar Itcovici & King Size
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1495,6 +1591,9 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 74263
   date: '2018-09-25'
   time: '20:30'
@@ -1507,7 +1606,10 @@
 - id: 74264
   date: '2018-09-05'
   time: '20:30'
-  band_name: Omar Itcovici & King Size
+  band_id: 88
+  band_name: Omar Itcovici & The Kingsize
+  band_token: omar
+  band_name_raw: Omar Itcovici & King Size
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -1858,6 +1960,9 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 76124
   date: '2018-12-28'
   time: '20:30'

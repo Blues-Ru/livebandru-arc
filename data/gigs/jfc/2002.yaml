@@ -34,7 +34,10 @@
   price: 100 руб.
 - id: 1749
   date: '2002-05-13'
-  band_name: Big Blues Revival (в новом составе)
+  band_id: 22
+  band_name: Big Blues Revival
+  band_token: big-blues-revival
+  band_name_raw: Big Blues Revival (в новом составе)
   club_id: 35
   club_name: JFC Jazz Club
   club_token: jfc

@@ -69,7 +69,10 @@
   club_token: neo
 - id: 2032
   date: '2002-10-26'
-  band_name: Paul Lamb & The Kingsnakes
+  band_id: 800
+  band_name: Paul Lamb & The King Snakes
+  band_token: paul-lamb
+  band_name_raw: Paul Lamb & The Kingsnakes
   club_id: 61
   club_name: Нэо
   club_token: neo
@@ -99,7 +102,10 @@
   club_token: neo
 - id: 2042
   date: '2002-06-11'
+  band_id: 41
   band_name: Lonesome Blues Band
+  band_token: lonesome-blues-band
+  band_name_raw: Lonesome Blues Band
   club_id: 61
   club_name: Нэо
   club_token: neo
@@ -131,6 +137,10 @@
   club_id: 61
   club_name: Нэо
   club_token: neo
+  extra_bands:
+  - id: 9
+    name: Magic Pump
+    token: magic-pump
 - id: 2048
   date: '2002-10-25'
   band_id: 7
@@ -154,9 +164,15 @@
   club_name: Нэо
   club_token: neo
   price: 100 руб.
+  extra_bands:
+  - id: 9
+    name: Magic Pump
+    token: magic-pump
+  verified: false
 - id: 2051
   date: '2002-10-18'
   band_name: 'ВЯЧЕСЛАВ ГОРСКИЙ '
   club_id: 61
   club_name: Нэо
   club_token: neo
+  verified: false

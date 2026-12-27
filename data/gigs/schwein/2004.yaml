@@ -28,6 +28,10 @@
   club_id: 33
   club_name: Швайн
   club_token: schwein
+  extra_bands:
+  - id: 155
+    name: Madera Hard Blues
+    token: madera-hard-blues
 - id: 3048
   date: '2004-01-30'
   band_id: 15
@@ -58,6 +62,10 @@
   club_id: 33
   club_name: Швайн
   club_token: schwein
+  extra_bands:
+  - id: 45
+    name: Greyhound
+    token: greyhound
 - id: 3101
   date: '2004-02-13'
   band_id: 1
@@ -96,12 +104,23 @@
   club_id: 33
   club_name: Швайн
   club_token: schwein
+  extra_bands:
+  - id: 155
+    name: Madera Hard Blues
+    token: madera-hard-blues
 - id: 3330
   date: '2004-04-15'
   band_name: Борис Булкин и Stainless Blues Band
   club_id: 33
   club_name: Швайн
   club_token: schwein
+  extra_bands:
+  - id: 35
+    name: Борис Булкин Бэнд
+    token: boris-bulkin
+  - id: 4
+    name: Stainless Blues Band
+    token: stainless
 - id: 3337
   date: '2004-04-16'
   band_id: 20

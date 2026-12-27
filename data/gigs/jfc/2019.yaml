@@ -1549,15 +1549,6 @@
   club_id: 35
   club_name: JFC Jazz Club
   club_token: jfc
-- id: 79876
-  date: '2019-06-19'
-  time: '19:30'
-  band_id: 399
-  band_name: Suvorov Blues Band
-  band_token: suvorov-blues
-  club_id: 35
-  club_name: JFC Jazz Club
-  club_token: jfc
 - id: 79877
   date: '2019-06-20'
   time: '19:30'
@@ -1905,6 +1896,10 @@
   club_id: 35
   club_name: JFC Jazz Club
   club_token: jfc
+  extra_bands:
+  - id: 23
+    name: Forrest Gump
+    token: forrest-gump
 - id: 80940
   date: '2019-09-28'
   time: '19:30'
@@ -1920,13 +1915,6 @@
   club_name: JFC Jazz Club
   club_token: jfc
 - id: 80942
-  date: '2019-09-30'
-  time: '19:30'
-  band_name: Intuitive Project при уч. Йоеля Гонсалеса
-  club_id: 35
-  club_name: JFC Jazz Club
-  club_token: jfc
-- id: 81558
   date: '2019-09-30'
   time: '19:30'
   band_name: Intuitive Project при уч. Йоеля Гонсалеса

@@ -143,6 +143,10 @@
   club_name: Jack Rose Music & Cocktails Bar
   club_token: jack-rose
   price: бесплатный
+  extra_bands:
+  - id: 705
+    name: Клягин & Терешина Band
+    token: klyagin-tereshina
 - id: 48415
   date: '2014-12-20'
   time: '21:00'
@@ -181,6 +185,10 @@
   club_name: Jack Rose Music & Cocktails Bar
   club_token: jack-rose
   price: бесплатный
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
 - id: 48411
   date: '2014-12-06'
   time: '21:00'

@@ -5,6 +5,10 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 9782
   date: '2009-01-02'
   time: '22:00'
@@ -14,7 +18,10 @@
   club_token: music-town-dm
 - id: 9783
   date: '2009-01-02'
+  band_id: 84
   band_name: X-Team
+  band_token: x-team
+  band_name_raw: X-Team
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -28,14 +35,20 @@
 - id: 9787
   date: '2009-01-03'
   time: '22:00'
+  band_id: 79
   band_name: Acoustic Magic
+  band_token: acoustic-magic
+  band_name_raw: Acoustic Magic
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
 - id: 9788
   date: '2009-01-04'
   time: '22:00'
-  band_name: Hula Hoop
+  band_id: 158
+  band_name: HulaHoop
+  band_token: hula-hoop
+  band_name_raw: Hula Hoop
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -70,7 +83,10 @@
 - id: 9793
   date: '2009-01-09'
   time: '22:00'
+  band_id: 84
   band_name: X-Team
+  band_token: x-team
+  band_name_raw: X-Team
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -91,7 +107,10 @@
   club_token: music-town-dm
 - id: 9796
   date: '2009-01-10'
+  band_id: 79
   band_name: Acoustic Magic
+  band_token: acoustic-magic
+  band_name_raw: Acoustic Magic
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -145,7 +164,10 @@
   club_token: music-town-dm
 - id: 9803
   date: '2009-01-16'
-  band_name: Lex&Team
+  band_id: 80
+  band_name: Lex & Team
+  band_token: lex-n-team
+  band_name_raw: Lex&Team
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -232,14 +254,20 @@
 - id: 9871
   date: '2009-01-25'
   time: '21:00'
+  band_id: 98
   band_name: Bossa Bravo Club
+  band_token: bossa-bravo
+  band_name_raw: Bossa Bravo Club
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
 - id: 9872
   date: '2009-01-26'
   time: '21:00'
-  band_name: Lex&Team
+  band_id: 80
+  band_name: Lex & Team
+  band_token: lex-n-team
+  band_name_raw: Lex&Team
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -276,7 +304,10 @@
 - id: 9877
   date: '2009-01-30'
   time: '22:00'
+  band_id: 84
   band_name: X-Team
+  band_token: x-team
+  band_name_raw: X-Team
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -287,6 +318,13 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 108
+    name: Денис Мажуков и Алексей Блохин - "Два Рояля"
+    token: mazhukov-blokhin
+  - id: 12
+    name: Денис Мажуков и Off Beat
+    token: offbeat
 - id: 9879
   date: '2009-01-31'
   band_name: Prime Time
@@ -328,14 +366,20 @@
 - id: 9932
   date: '2009-02-03'
   time: '21:00'
-  band_name: '"Hula Hoop"'
+  band_id: 158
+  band_name: HulaHoop
+  band_token: hula-hoop
+  band_name_raw: '"Hula Hoop"'
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
 - id: 9933
   date: '2009-02-04'
   time: '21:00'
-  band_name: '"Rattlesnakes"'
+  band_id: 81
+  band_name: Rattlesnakes
+  band_token: rattlesnakes
+  band_name_raw: '"Rattlesnakes"'
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -360,7 +404,10 @@
 - id: 9936
   date: '2009-02-06'
   time: '21:00'
-  band_name: '"Lex&Team"'
+  band_id: 80
+  band_name: Lex & Team
+  band_token: lex-n-team
+  band_name_raw: '"Lex&Team"'
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -387,7 +434,10 @@
 - id: 9940
   date: '2009-02-09'
   time: '21:00'
-  band_name: '"Bossa Brava Club"'
+  band_id: 98
+  band_name: Bossa Bravo Club
+  band_token: bossa-bravo
+  band_name_raw: '"Bossa Brava Club"'
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -422,7 +472,10 @@
   club_token: music-town-dm
 - id: 9945
   date: '2009-02-14'
-  band_name: '"Acoustic Magic"'
+  band_id: 79
+  band_name: Acoustic Magic
+  band_token: acoustic-magic
+  band_name_raw: '"Acoustic Magic"'
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -494,7 +547,10 @@
 - id: 9955
   date: '2009-02-22'
   time: '21:00'
+  band_id: 84
   band_name: X-Team
+  band_token: x-team
+  band_name_raw: X-Team
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -505,6 +561,10 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 126
+    name: Gagarin Brothers
+    token: gagarin-brothers
 - id: 9957
   date: '2009-02-24'
   time: '21:00'
@@ -537,7 +597,10 @@
   club_token: music-town-dm
 - id: 9961
   date: '2009-02-27'
-  band_name: Lex&Team
+  band_id: 80
+  band_name: Lex & Team
+  band_token: lex-n-team
+  band_name_raw: Lex&Team
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -577,7 +640,10 @@
 - id: 10083
   date: '2009-03-03'
   time: '21:00'
-  band_name: Hula Hoop
+  band_id: 158
+  band_name: HulaHoop
+  band_token: hula-hoop
+  band_name_raw: Hula Hoop
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -607,7 +673,10 @@
   club_token: music-town-dm
 - id: 10101
   date: '2009-03-20'
+  band_id: 84
   band_name: X-Team
+  band_token: x-team
+  band_name_raw: X-Team
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -639,16 +708,12 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
-- id: 10110
-  date: '2009-03-27'
-  time: '22:00'
-  band_name: Квартал
-  club_id: 102
-  club_name: Music Town (Дмитровка)
-  club_token: music-town-dm
 - id: 10113
   date: '2009-03-28'
-  band_name: Lex&Team
+  band_id: 80
+  band_name: Lex & Team
+  band_token: lex-n-team
+  band_name_raw: Lex&Team
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -884,6 +949,13 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 108
+    name: Денис Мажуков и Алексей Блохин - "Два Рояля"
+    token: mazhukov-blokhin
+  - id: 12
+    name: Денис Мажуков и Off Beat
+    token: offbeat
 - id: 10250
   date: '2009-04-30'
   time: '21:00'
@@ -930,6 +1002,13 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 43
+    name: Алексей "White" Белов и Удачное Приобретение
+    token: white
+  - id: 84
+    name: X-Team
+    token: x-team
 - id: 10292
   date: '2009-05-03'
   time: '21:00'
@@ -937,6 +1016,13 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 108
+    name: Денис Мажуков и Алексей Блохин - "Два Рояля"
+    token: mazhukov-blokhin
+  - id: 12
+    name: Денис Мажуков и Off Beat
+    token: offbeat
 - id: 10293
   date: '2009-05-04'
   time: '21:00'
@@ -990,6 +1076,10 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 86
+    name: Dans Ramblers
+    token: dans-ramblers
 - id: 10333
   date: '2009-05-13'
   time: '21:00'
@@ -1020,6 +1110,13 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 10340
   date: '2009-05-18'
   time: '21:00'
@@ -1036,6 +1133,10 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 126
+    name: Gagarin Brothers
+    token: gagarin-brothers
 - id: 10111
   date: '2009-03-27'
   band_name: Beverly Hills
@@ -1131,6 +1232,13 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 792
+    name: Enrico Crivellaro
+    token: enrico-crivellaro
+  - id: 793
+    name: Brian Templeton
+    token: brian-templeton
 - id: 10098
   date: '2009-03-17'
   time: '21:00'
@@ -1220,6 +1328,13 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 108
+    name: Денис Мажуков и Алексей Блохин - "Два Рояля"
+    token: mazhukov-blokhin
+  - id: 12
+    name: Денис Мажуков и Off Beat
+    token: offbeat
 - id: 10454
   date: '2009-06-05'
   time: '22:00'
@@ -1266,7 +1381,10 @@
 - id: 10459
   date: '2009-06-11'
   time: '22:00'
-  band_name: Red Elvises (USA)
+  band_id: 136
+  band_name: Red Elvises
+  band_token: red-elvises
+  band_name_raw: Red Elvises (USA)
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -1291,7 +1409,10 @@
 - id: 10462
   date: '2009-06-15'
   time: '22:00'
-  band_name: Hula Hoop
+  band_id: 158
+  band_name: HulaHoop
+  band_token: hula-hoop
+  band_name_raw: Hula Hoop
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -1302,6 +1423,16 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 728
+    name: Бэнд Михаила Владимирова
+    token: bmv
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 10464
   date: '2009-06-17'
   time: '22:00'
@@ -1316,6 +1447,10 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
 - id: 10466
   date: '2009-06-19'
   time: '22:00'
@@ -1365,23 +1500,20 @@
 - id: 10475
   date: '2009-06-30'
   time: '22:00'
-  band_name: Raw Cats '88
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: Raw Cats '88
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
 - id: 10470
   date: '2009-06-25'
   time: '22:00'
-  band_name: Red Elvises (USA)
-  club_id: 102
-  club_name: Music Town (Дмитровка)
-  club_token: music-town-dm
-- id: 10516
-  date: '2009-06-18'
-  time: '22:00'
-  band_id: 19
-  band_name: Dr. Nick
-  band_token: dr-nick
+  band_id: 136
+  band_name: Red Elvises
+  band_token: red-elvises
+  band_name_raw: Red Elvises (USA)
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -1541,6 +1673,13 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 108
+    name: Денис Мажуков и Алексей Блохин - "Два Рояля"
+    token: mazhukov-blokhin
+  - id: 12
+    name: Денис Мажуков и Off Beat
+    token: offbeat
 - id: 10579
   date: '2009-07-28'
   time: '22:00'
@@ -1548,6 +1687,13 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 10580
   date: '2009-07-29'
   time: '22:00'
@@ -1665,6 +1811,13 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 108
+    name: Денис Мажуков и Алексей Блохин - "Два Рояля"
+    token: mazhukov-blokhin
+  - id: 12
+    name: Денис Мажуков и Off Beat
+    token: offbeat
 - id: 10693
   date: '2009-08-03'
   time: '22:00'
@@ -1749,6 +1902,13 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 10713
   date: '2009-08-19'
   time: '22:00'
@@ -1895,6 +2055,10 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 109
+    name: The Backstage
+    token: backstage
 - id: 10342
   date: '2009-05-20'
   time: '21:00'
@@ -1905,7 +2069,10 @@
 - id: 10343
   date: '2009-05-21'
   time: '21:00'
-  band_name: Wolf Mail (Canada)
+  band_id: 120
+  band_name: Wolf Mail
+  band_token: wolf-mail
+  band_name_raw: Wolf Mail (Canada)
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -2056,6 +2223,9 @@
   - id: 80
     name: Lex & Team
     token: lex-n-team
+  - id: 108
+    name: Денис Мажуков и Алексей Блохин - "Два Рояля"
+    token: mazhukov-blokhin
 - id: 10874
   date: '2009-09-16'
   time: '22:00'
@@ -2418,7 +2588,10 @@
 - id: 11007
   date: '2009-10-25'
   time: '22:00'
+  band_id: 98
   band_name: Bossa Bravo Club
+  band_token: bossa-bravo
+  band_name_raw: Bossa Bravo Club
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -2436,6 +2609,9 @@
   - id: 80
     name: Lex & Team
     token: lex-n-team
+  - id: 108
+    name: Денис Мажуков и Алексей Блохин - "Два Рояля"
+    token: mazhukov-blokhin
 - id: 11009
   date: '2009-10-27'
   time: '22:00'
@@ -2542,6 +2718,10 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 11189
   date: '2009-11-09'
   time: '22:00'
@@ -2566,6 +2746,9 @@
   - id: 15
     name: Modern Blues Band
     token: modern-blues-band
+  - id: 728
+    name: Бэнд Михаила Владимирова
+    token: bmv
 - id: 11191
   date: '2009-11-11'
   time: '22:00'
@@ -2713,6 +2896,13 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 728
+    name: Бэнд Михаила Владимирова
+    token: bmv
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 11293
   date: '2009-12-07'
   time: '22:00'
@@ -2783,15 +2973,6 @@
   band_id: 108
   band_name: Денис Мажуков и Алексей Блохин - "Два Рояля"
   band_token: mazhukov-blokhin
-  club_id: 102
-  club_name: Music Town (Дмитровка)
-  club_token: music-town-dm
-- id: 11322
-  date: '2009-12-31'
-  time: '22:00'
-  band_id: 12
-  band_name: Денис Мажуков и Off Beat
-  band_token: offbeat
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -2906,6 +3087,10 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 158
+    name: HulaHoop
+    token: hula-hoop
 - id: 11352
   date: '2009-12-31'
   time: '22:00'

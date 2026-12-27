@@ -127,6 +127,7 @@
   club_name: Последние деньги
   club_token: poslednie-dengi
   price: 150 руб.
+  verified: false
 - id: 3267
   date: '2004-04-01'
   band_id: 52
@@ -135,6 +136,7 @@
   club_id: 63
   club_name: Последние деньги
   club_token: poslednie-dengi
+  verified: false
 - id: 3307
   date: '2004-04-07'
   band_id: 52
@@ -201,14 +203,6 @@
   club_token: poslednie-dengi
 - id: 3377
   date: '2004-04-20'
-  band_id: 53
-  band_name: Soul Mate
-  band_token: soulmate
-  club_id: 63
-  club_name: Последние деньги
-  club_token: poslednie-dengi
-- id: 3378
-  date: '2004-04-21'
   band_id: 53
   band_name: Soul Mate
   band_token: soulmate

@@ -35,6 +35,7 @@
   club_id: 145
   club_name: Радио Сити
   club_token: radio-city
+  price: Вход свободный
 - id: 34181
   date: '2013-03-01'
   time: '21:00'
@@ -80,14 +81,6 @@
   club_name: Радио Сити
   club_token: radio-city
   price: бесплатный
-- id: 34446
-  date: '2013-02-28'
-  time: '20:30'
-  band_name: Юлия Алимова и Jazz Forever Band
-  club_id: 145
-  club_name: Радио Сити
-  club_token: radio-city
-  price: Вход свободный
 - id: 34447
   date: '2013-03-07'
   time: '23:30'

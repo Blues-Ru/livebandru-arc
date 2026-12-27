@@ -440,6 +440,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
+  extra_bands:
+  - id: 336
+    name: Юрий Максимов & B.B.Max
+    token: b-b-max
 - id: 13301
   date: '2010-11-06'
   time: '23:30'
@@ -462,6 +466,9 @@
   - id: 58
     name: Юрий Каверкин и Nothing Personal
     token: kaverkin
+  - id: 109
+    name: The Backstage
+    token: backstage
 - id: 13811
   date: '2010-11-23'
   time: '21:00'
@@ -623,6 +630,9 @@
   - id: 60
     name: Петрович & Hot Rod Band
     token: petrovich
+  - id: 634
+    name: Дмитрий Dr. Endo Казачков & Dreamteam
+    token: dr-endo
 - id: 13824
   date: '2010-12-04'
   time: '21:00'
@@ -1041,6 +1051,21 @@
   - id: 80
     name: Lex & Team
     token: lex-n-team
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
+  - id: 14
+    name: The Evergreens
+    token: the-evergreens
 - id: 12382
   date: '2010-07-16'
   time: '23:30'
@@ -1225,6 +1250,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
+  extra_bands:
+  - id: 164
+    name: Михаил Кистанов и Blues'n'Roads
+    token: blues-n-roads
 - id: 11368
   date: '2010-01-04'
   time: '21:00'
@@ -1849,6 +1878,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
+  extra_bands:
+  - id: 164
+    name: Михаил Кистанов и Blues'n'Roads
+    token: blues-n-roads
 - id: 11619
   date: '2010-02-24'
   time: '21:00'
@@ -1891,6 +1924,9 @@
   - id: 46
     name: The Jumping Cats
     token: jumping-cats
+  - id: 624
+    name: John Nemeth
+    token: john-nemeth
 - id: 11624
   date: '2010-02-27'
   time: '23:30'
@@ -2013,6 +2049,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
+  extra_bands:
+  - id: 164
+    name: Михаил Кистанов и Blues'n'Roads
+    token: blues-n-roads
 - id: 11742
   date: '2010-03-18'
   time: '21:00'
@@ -2277,6 +2317,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 500 руб.
+  extra_bands:
+  - id: 679
+    name: Billy T Band
+    token: billy-t-band
 - id: 11873
   date: '2010-03-25'
   time: '21:00'
@@ -2809,14 +2853,6 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
-- id: 11827
-  date: '2010-03-25'
-  time: '21:00'
-  band_name: Mellow Yellow
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
-  price: 300 руб.
 - id: 11828
   date: '2010-03-26'
   time: '21:00'
@@ -2913,6 +2949,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
+  extra_bands:
+  - id: 164
+    name: Михаил Кистанов и Blues'n'Roads
+    token: blues-n-roads
 - id: 12019
   date: '2010-05-20'
   time: '21:00'
@@ -2981,6 +3021,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 88
+    name: Omar Itcovici & The Kingsize
+    token: omar
 - id: 12100
   date: '2010-05-22'
   time: '23:30'
@@ -3395,6 +3439,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
+  extra_bands:
+  - id: 164
+    name: Михаил Кистанов и Blues'n'Roads
+    token: blues-n-roads
 - id: 12216
   date: '2010-06-26'
   time: '21:00'
@@ -3942,6 +3990,9 @@
   - id: 58
     name: Юрий Каверкин и Nothing Personal
     token: kaverkin
+  - id: 88
+    name: Omar Itcovici & The Kingsize
+    token: omar
 - id: 12505
   date: '2010-08-30'
   time: '21:00'

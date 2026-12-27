@@ -4,6 +4,13 @@
   club_id: 73
   club_name: ЦДХ
   club_token: cha
+  extra_bands:
+  - id: 42
+    name: Петрович & The Bluesmakers
+    token: bluesmakers
+  - id: 20
+    name: Mishouris And His Orchestra
+    token: mishouris-and-his-orchestra
 - id: 3091
   date: '2004-02-06'
   band_id: 1
@@ -24,12 +31,23 @@
   club_id: 73
   club_name: ЦДХ
   club_token: cha
+  extra_bands:
+  - id: 42
+    name: Петрович & The Bluesmakers
+    token: bluesmakers
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 3730
   date: '2004-09-24'
   band_name: 'Битва титанов: Петрович vs. Мишурис'
   club_id: 73
   club_name: ЦДХ
   club_token: cha
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 3760
   date: '2004-11-19'
   band_name: 'Фестиваль Губной Гармоники: Mitch Kashmar (США) и Blues Harp Melt Down
@@ -37,6 +55,13 @@
   club_id: 73
   club_name: ЦДХ
   club_token: cha
+  extra_bands:
+  - id: 783
+    name: Mitch Kashmar
+    token: mitch-kashmar
+  - id: 803
+    name: Blues Harp Melt Down
+    token: blues-harp-melt-down
 - id: 3975
   date: '2004-11-20'
   band_name: 7й Московский Фестиваль Губной Гармоники

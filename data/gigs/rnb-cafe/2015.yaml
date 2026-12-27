@@ -91,6 +91,9 @@
   - id: 96
     name: Дмитрий Четвергов
     token: chetvergov
+  - id: 65
+    name: Николай Арутюнов и Funky Soul
+    token: nikolaj-arutyunov-i-funky-soul
 - id: 49075
   date: '2015-02-05'
   time: '21:00'
@@ -176,7 +179,10 @@
 - id: 48986
   date: '2015-01-15'
   time: '23:30'
-  band_name: Клягин-Терешина Band
+  band_id: 705
+  band_name: Клягин & Терешина Band
+  band_token: klyagin-tereshina
+  band_name_raw: Клягин-Терешина Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -184,7 +190,10 @@
 - id: 48987
   date: '2015-01-19'
   time: '21:00'
-  band_name: Клягин-Терешина Band
+  band_id: 705
+  band_name: Клягин & Терешина Band
+  band_token: klyagin-tereshina
+  band_name_raw: Клягин-Терешина Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -574,6 +583,10 @@
     \ и др.), Латвии и Эстонии.\r\n\r\nВ концертах я представляю свое творчество блюз-соул-фанк-рокового\
     \ направлений. Но также люблю исполнять блюзовую классику 50-60х годов, кавер-версии\
     \ любимых ритменблюзовых и соул-исполнителей."
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 50305
   date: '2015-03-20'
   time: '20:30'
@@ -612,6 +625,10 @@
     - самобытные интерпретации классического рок-н-ролла и рокабилли, аутентичная
     авторская программа, почти акробатическое шоу от Lex'a, и неизменно-мощный посыл
     позитива своим слушателям!
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 50304
   date: '2015-03-19'
   time: '21:00'
@@ -831,6 +848,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 500 руб.
+  extra_bands:
+  - id: 634
+    name: Дмитрий Dr. Endo Казачков & Dreamteam
+    token: dr-endo
 - id: 50322
   date: '2015-03-27'
   time: '21:30'
@@ -1028,7 +1049,10 @@
 - id: 50861
   date: '2015-04-09'
   time: '21:00'
-  band_name: Николай Арутюнов и "Funky Soul"
+  band_id: 65
+  band_name: Николай Арутюнов и Funky Soul
+  band_token: nikolaj-arutyunov-i-funky-soul
+  band_name_raw: Николай Арутюнов и "Funky Soul"
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1073,6 +1097,9 @@
   - id: 1
     name: Blues Cousins
     token: blues-cousins
+  - id: 438
+    name: Ксения Федулова
+    token: ksenia-fedulova
 - id: 50866
   date: '2015-04-11'
   time: '23:30'
@@ -1116,6 +1143,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 50869
   date: '2015-04-16'
   time: '20:30'
@@ -1160,6 +1191,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 50882
   date: '2015-04-19'
   time: '20:00'
@@ -1175,7 +1210,10 @@
 - id: 50883
   date: '2015-04-20'
   time: '21:00'
-  band_name: Клягин Терешина Band
+  band_id: 705
+  band_name: Клягин & Терешина Band
+  band_token: klyagin-tereshina
+  band_name_raw: Клягин Терешина Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1242,6 +1280,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 600 руб.
+  extra_bands:
+  - id: 438
+    name: Ксения Федулова
+    token: ksenia-fedulova
 - id: 50891
   date: '2015-04-24'
   time: '23:30'
@@ -1280,6 +1322,9 @@
   - id: 1
     name: Blues Cousins
     token: blues-cousins
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 50846
   date: '2015-04-01'
   time: '20:30'
@@ -1589,6 +1634,9 @@
   - id: 4
     name: Stainless Blues Band
     token: stainless
+  - id: 35
+    name: Борис Булкин Бэнд
+    token: boris-bulkin
 - id: 53995
   date: '2015-10-03'
   time: '20:00'
@@ -1723,6 +1771,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 54232
   date: '2015-10-23'
   time: '23:30'
@@ -1823,6 +1875,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 500 руб.
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 52267
   date: '2015-06-19'
   time: '21:00'
@@ -1839,6 +1895,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 97
+    name: Alex Soloviev
+    token: alex-soloviev
 - id: 52269
   date: '2015-06-20'
   time: '19:00'
@@ -1852,7 +1912,10 @@
 - id: 52270
   date: '2015-06-20'
   time: '20:30'
-  band_name: Raw Cats'88
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: Raw Cats'88
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2127,6 +2190,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 97
+    name: Alex Soloviev
+    token: alex-soloviev
 - id: 53990
   date: '2015-10-02'
   time: '19:00'
@@ -2212,6 +2279,9 @@
   - id: 1
     name: Blues Cousins
     token: blues-cousins
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 54236
   date: '2015-10-24'
   time: '23:30'
@@ -2258,6 +2328,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 595
+    name: Ольга Олейникова
+    token: olga-oleynikova
 - id: 54207
   date: '2015-10-11'
   time: '21:00'
@@ -2376,6 +2450,9 @@
   - id: 1
     name: Blues Cousins
     token: blues-cousins
+  - id: 65
+    name: Николай Арутюнов и Funky Soul
+    token: nikolaj-arutyunov-i-funky-soul
 - id: 54221
   date: '2015-10-17'
   time: '23:30'
@@ -2397,6 +2474,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 54224
   date: '2015-10-20'
   time: '19:00'
@@ -2494,7 +2575,10 @@
 - id: 54920
   date: '2015-11-09'
   time: '21:00'
-  band_name: Клягин-Терешина Band
+  band_id: 705
+  band_name: Клягин & Терешина Band
+  band_token: klyagin-tereshina
+  band_name_raw: Клягин-Терешина Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2943,7 +3027,10 @@
 - id: 55484
   date: '2015-12-19'
   time: '20:00'
-  band_name: Сто ватт
+  band_id: 713
+  band_name: Сто Ватт
+  band_token: 100-watt
+  band_name_raw: Сто ватт
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3034,6 +3121,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 55496
   date: '2015-12-05'
   time: '23:30'
@@ -3256,7 +3347,10 @@
 - id: 55467
   date: '2015-12-28'
   time: '21:00'
-  band_name: Клягин-Терешина Band
+  band_id: 705
+  band_name: Клягин & Терешина Band
+  band_token: klyagin-tereshina
+  band_name_raw: Клягин-Терешина Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe

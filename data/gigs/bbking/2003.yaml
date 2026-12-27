@@ -24,13 +24,19 @@
   club_token: bbking
 - id: 2138
   date: '2003-01-05'
+  band_id: 41
   band_name: Lonesome Blues Band
+  band_token: lonesome-blues-band
+  band_name_raw: Lonesome Blues Band
   club_id: 5
   club_name: B.B.King
   club_token: bbking
 - id: 2154
   date: '2003-02-06'
+  band_id: 43
   band_name: Алексей "White" Белов и Удачное Приобретение
+  band_token: white
+  band_name_raw: Алексей "White" Белов и Удачное Приобретение
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -86,6 +92,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 57
+    name: No Problem
+    token: no-problem
 - id: 2173
   date: '2003-01-30'
   band_id: 1
@@ -134,6 +144,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 41
+    name: Lonesome Blues Band
+    token: lonesome-blues-band
 - id: 2216
   date: '2003-02-19'
   band_name: Jungle - open jam
@@ -240,7 +254,10 @@
   club_token: bbking
 - id: 2254
   date: '2003-03-26'
+  band_id: 41
   band_name: Lonesome Blues Band
+  band_token: lonesome-blues-band
+  band_name_raw: Lonesome Blues Band
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -270,7 +287,10 @@
   club_token: bbking
 - id: 2301
   date: '2003-04-05'
+  band_id: 86
   band_name: Dans Ramblers
+  band_token: dans-ramblers
+  band_name_raw: Dans Ramblers
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -300,7 +320,10 @@
   club_token: bbking
 - id: 2383
   date: '2003-05-16'
-  band_name: Amund Maarud Band
+  band_id: 797
+  band_name: Amund Maarud
+  band_token: amund-maarud
+  band_name_raw: Amund Maarud Band
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -450,6 +473,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
 - id: 2586
   date: '2003-09-11'
   band_id: 7
@@ -556,7 +583,10 @@
   club_token: bbking
 - id: 2738
   date: '2003-11-06'
-  band_name: Blues Doctors (Екатеринбург)
+  band_id: 52
+  band_name: Blues Doctors
+  band_token: blues-doctors
+  band_name_raw: Blues Doctors (Екатеринбург)
   club_id: 5
   club_name: B.B.King
   club_token: bbking
@@ -622,6 +652,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 86
+    name: Dans Ramblers
+    token: dans-ramblers
 - id: 2890
   date: '2003-12-07'
   band_name: Джаз с А.Поздеевым

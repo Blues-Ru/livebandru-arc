@@ -429,6 +429,10 @@
   club_name: JFC Jazz Club
   club_token: jfc
   comments: Ведущий - Владимир Фейертаг
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 56492
   date: '2016-02-19'
   time: '19:30'
@@ -676,6 +680,10 @@
   club_id: 35
   club_name: JFC Jazz Club
   club_token: jfc
+  extra_bands:
+  - id: 24
+    name: Belinov Blues Band
+    token: belinov-blues-band
 - id: 57096
   date: '2016-03-13'
   time: '19:30'
@@ -2746,6 +2754,10 @@
   club_id: 35
   club_name: JFC Jazz Club
   club_token: jfc
+  extra_bands:
+  - id: 580
+    name: Folkline
+    token: folkline
 - id: 62248
   date: '2016-12-02'
   time: '20:00'

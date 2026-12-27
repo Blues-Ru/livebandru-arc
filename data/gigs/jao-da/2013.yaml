@@ -64,7 +64,10 @@
 - id: 33556
   date: '2013-02-19'
   time: '22:00'
+  band_id: 713
   band_name: Сто Ватт
+  band_token: 100-watt
+  band_name_raw: Сто Ватт
   club_id: 23
   club_name: Китайский летчик Джао Да
   club_token: jao-da
@@ -464,6 +467,9 @@
   - id: 540
     name: Неправильные Пчелы
     token: wrong-bees
+  - id: 713
+    name: Сто Ватт
+    token: 100-watt
 - id: 39848
   date: '2013-11-07'
   time: '21:00'

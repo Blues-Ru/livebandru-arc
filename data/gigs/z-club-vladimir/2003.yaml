@@ -1,6 +1,9 @@
 - id: 2385
   date: '2003-05-18'
-  band_name: Amund Maarud Band
+  band_id: 797
+  band_name: Amund Maarud
+  band_token: amund-maarud
+  band_name_raw: Amund Maarud Band
   club_id: 1111
   club_name: Z-Club
   club_token: z-club-vladimir
@@ -12,6 +15,10 @@
   club_name: Z-Club
   club_token: z-club-vladimir
   club_name_raw: Владимир, Z-Club
+  extra_bands:
+  - id: 794
+    name: Knock-Out Greg & Blue Weather
+    token: knockout-greg
 - id: 2820
   date: '2003-11-13'
   band_id: 52

@@ -6,3 +6,8 @@
   club_token: doolin-house
   club_name_raw: Doolin house
   price: 100 р.
+  extra_bands:
+  - id: 109
+    name: The Backstage
+    token: backstage
+  verified: false

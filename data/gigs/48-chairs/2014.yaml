@@ -1410,6 +1410,10 @@
   club_id: 709
   club_name: 48 Chairs
   club_token: 48-chairs
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 45998
   date: '2014-08-28'
   time: '20:00'

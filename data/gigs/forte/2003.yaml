@@ -54,31 +54,46 @@
   club_token: forte
 - id: 2366
   date: '2003-05-03'
+  band_id: 805
   band_name: Scott Henderson
+  band_token: scott-henderson
+  band_name_raw: Scott Henderson
   club_id: 1
   club_name: Forte
   club_token: forte
 - id: 2367
   date: '2003-05-04'
+  band_id: 805
   band_name: Scott Henderson
+  band_token: scott-henderson
+  band_name_raw: Scott Henderson
   club_id: 1
   club_name: Forte
   club_token: forte
 - id: 2368
   date: '2003-05-05'
+  band_id: 805
   band_name: Scott Henderson
+  band_token: scott-henderson
+  band_name_raw: Scott Henderson
   club_id: 1
   club_name: Forte
   club_token: forte
 - id: 2382
   date: '2003-05-15'
-  band_name: Amund Maarud Band
+  band_id: 797
+  band_name: Amund Maarud
+  band_token: amund-maarud
+  band_name_raw: Amund Maarud Band
   club_id: 1
   club_name: Forte
   club_token: forte
 - id: 2384
   date: '2003-05-17'
-  band_name: Amund Maarud Band
+  band_id: 797
+  band_name: Amund Maarud
+  band_token: amund-maarud
+  band_name_raw: Amund Maarud Band
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -124,7 +139,10 @@
   club_token: forte
 - id: 2515
   date: '2003-08-05'
+  band_id: 52
   band_name: Blues Doctors
+  band_token: blues-doctors
+  band_name_raw: Blues Doctors
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -134,18 +152,30 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+  extra_bands:
+  - id: 795
+    name: B.B. & The Blues Shacks
+    token: bb-the-blues-shacks
 - id: 2554
   date: '2003-09-05'
   band_name: 'ОЧАКОВО-БЛЮЗ: Knock-Out Greg & Blue Weather (Швеция)'
   club_id: 1
   club_name: Forte
   club_token: forte
+  extra_bands:
+  - id: 794
+    name: Knock-Out Greg & Blue Weather
+    token: knockout-greg
 - id: 2556
   date: '2003-09-07'
   band_name: 'ОЧАКОВО-БЛЮЗ: Jimmy D.Lane (США)'
   club_id: 1
   club_name: Forte
   club_token: forte
+  extra_bands:
+  - id: 799
+    name: Jimmy D. Lane
+    token: jimmy-d-lane
 - id: 2571
   date: '2003-09-05'
   band_name: 'ОЧАКОВО-БЛЮЗ: Встреча с европейскими музыкантами - Knock-Out Greg &
@@ -153,21 +183,38 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+  extra_bands:
+  - id: 794
+    name: Knock-Out Greg & Blue Weather
+    token: knockout-greg
+  - id: 795
+    name: B.B. & The Blues Shacks
+    token: bb-the-blues-shacks
 - id: 2591
   date: '2003-09-04'
   band_name: 'ОЧАКОВО-БЛЮЗ: Mishouris & His Orchestra'
   club_id: 1
   club_name: Forte
   club_token: forte
+  extra_bands:
+  - id: 20
+    name: Mishouris And His Orchestra
+    token: mishouris-and-his-orchestra
 - id: 2703
   date: '2003-11-07'
+  band_id: 805
   band_name: Scott Henderson
+  band_token: scott-henderson
+  band_name_raw: Scott Henderson
   club_id: 1
   club_name: Forte
   club_token: forte
 - id: 2704
   date: '2003-11-08'
+  band_id: 805
   band_name: Scott Henderson
+  band_token: scott-henderson
+  band_name_raw: Scott Henderson
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -177,6 +224,7 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+  verified: false
 - id: 2707
   date: '2003-10-23'
   band_name: Чак Лоеб (США) & Транс-Атлантик
@@ -184,6 +232,7 @@
   club_name: Forte
   club_token: forte
   price: 30 у.е
+  verified: false
 - id: 2708
   date: '2003-10-24'
   band_name: А.Козлов и ансамбль"Арсенал"
@@ -191,6 +240,7 @@
   club_name: Forte
   club_token: forte
   price: 300 руб.
+  verified: false
 - id: 2709
   date: '2003-10-25'
   band_name: Sound cake band
@@ -198,6 +248,7 @@
   club_name: Forte
   club_token: forte
   price: 300 руб.
+  verified: false
 - id: 2710
   date: '2003-10-26'
   band_id: 20
@@ -229,6 +280,10 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+  extra_bands:
+  - id: 805
+    name: Scott Henderson
+    token: scott-henderson
 - id: 2756
   date: '2003-12-04'
   band_id: 33

@@ -73,6 +73,10 @@
   club_id: 37
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
+  extra_bands:
+  - id: 547
+    name: Cleanhead Phil Speat
+    token: cleanhead-phil
 - id: 56169
   date: '2016-01-24'
   time: '20:30'
@@ -434,6 +438,9 @@
   - id: 493
     name: Евгений Ламба Бэнд
     token: lamba
+  - id: 547
+    name: Cleanhead Phil Speat
+    token: cleanhead-phil
 - id: 59718
   date: '2016-07-03'
   time: '20:30'

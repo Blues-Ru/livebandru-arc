@@ -78,7 +78,10 @@
   club_token: koleso
 - id: 42207
   date: '2014-02-20'
-  band_name: Трио Ильича (Архангельск)
+  band_id: 233
+  band_name: Трио Ильича и Co
+  band_token: trio-ilicha-co
+  band_name_raw: Трио Ильича (Архангельск)
   club_id: 272
   club_name: Колесо
   club_token: koleso
@@ -116,7 +119,10 @@
   club_token: koleso
 - id: 42626
   date: '2014-04-13'
-  band_name: Трио Ильича (Архангельск)
+  band_id: 233
+  band_name: Трио Ильича и Co
+  band_token: trio-ilicha-co
+  band_name_raw: Трио Ильича (Архангельск)
   club_id: 272
   club_name: Колесо
   club_token: koleso

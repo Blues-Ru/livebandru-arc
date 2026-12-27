@@ -1469,6 +1469,10 @@
   club_id: 143
   club_name: Клуб Игоря Бутмана
   club_token: butman-club-taganka
+  extra_bands:
+  - id: 476
+    name: Agafonnikov-band
+    token: agafonnikov-band
 - id: 66814
   date: '2017-08-31'
   time: '20:30'

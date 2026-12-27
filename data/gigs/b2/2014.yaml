@@ -16,6 +16,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 42100
   date: '2014-02-14'
   time: '21:00'
@@ -66,6 +70,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 42106
   date: '2014-02-21'
   time: '21:00'
@@ -113,6 +121,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 42111
   date: '2014-02-28'
   time: '21:00'
@@ -174,6 +186,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 42118
   date: '2014-03-07'
   time: '21:00'
@@ -230,15 +246,6 @@
 - id: 45351
   date: '2014-08-01'
   time: '22:00'
-  band_id: 632
-  band_name: Real Jam
-  band_token: real-jam
-  club_id: 40
-  club_name: Б2
-  club_token: b2
-- id: 45766
-  date: '2014-08-01'
-  time: '21:30'
   band_id: 632
   band_name: Real Jam
   band_token: real-jam

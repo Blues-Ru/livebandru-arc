@@ -18,6 +18,10 @@
   club_id: 94
   club_name: Курс
   club_token: kurs
+  extra_bands:
+  - id: 28
+    name: Станция Мир
+    token: st-mir
 - id: 5261
   date: '2005-10-24'
   band_id: 56
@@ -81,6 +85,13 @@
   club_id: 94
   club_name: Курс
   club_token: kurs
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 5434
   date: '2005-12-19'
   band_id: 22

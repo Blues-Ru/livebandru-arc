@@ -361,6 +361,10 @@
   club_name: JAM Club
   club_token: jam
   price: 500 руб.
+  extra_bands:
+  - id: 728
+    name: Бэнд Михаила Владимирова
+    token: bmv
 - id: 58724
   date: '2016-05-09'
   time: '20:30'
@@ -706,6 +710,10 @@
   club_name: JAM Club
   club_token: jam
   price: 700 руб.
+  extra_bands:
+  - id: 61
+    name: 26 Герц
+    token: 26herz
 - id: 58102
   date: '2016-04-08'
   time: '20:00'
@@ -1148,16 +1156,6 @@
   - id: 438
     name: Ксения Федулова
     token: ksenia-fedulova
-- id: 59003
-  date: '2016-06-10'
-  time: '20:30'
-  band_id: 61
-  band_name: 26 Герц
-  band_token: 26herz
-  club_id: 832
-  club_name: JAM Club
-  club_token: jam
-  price: 700 руб.
 - id: 59413
   date: '2016-06-10'
   time: '20:00'
@@ -1174,6 +1172,10 @@
   club_name: JAM Club
   club_token: jam
   price: 700 руб.
+  extra_bands:
+  - id: 61
+    name: 26 Герц
+    token: 26herz
 - id: 59415
   date: '2016-06-11'
   time: '15:00'

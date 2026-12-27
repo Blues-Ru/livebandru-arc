@@ -13,6 +13,13 @@
   club_id: 361
   club_name: Агарта
   club_token: agarta
+  extra_bands:
+  - id: 625
+    name: Alcorub Band
+    token: alcorub
+  - id: 372
+    name: Гриневич Блюз Бэнд
+    token: grinevich-blues-band
 - id: 34065
   date: '2013-02-27'
   time: '20:00'

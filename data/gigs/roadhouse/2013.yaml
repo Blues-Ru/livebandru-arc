@@ -36,6 +36,9 @@
   - id: 60
     name: Петрович & Hot Rod Band
     token: petrovich
+  - id: 634
+    name: Дмитрий Dr. Endo Казачков & Dreamteam
+    token: dr-endo
 - id: 39115
   date: '2013-10-11'
   time: '21:00'
@@ -789,6 +792,10 @@
   club_name: Дом у Дороги
   club_token: roadhouse
   price: 300 руб.
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 40014
   date: '2013-11-22'
   time: '23:30'

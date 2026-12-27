@@ -7,15 +7,6 @@
   club_id: 598
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
-- id: 75694
-  date: '2019-02-19'
-  time: '20:30'
-  band_id: 46
-  band_name: The Jumping Cats
-  band_token: jumping-cats
-  club_id: 598
-  club_name: Клуб Алексея Козлова
-  club_token: kozlovclub
 - id: 75705
   date: '2019-01-06'
   time: '20:30'
@@ -646,6 +637,9 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 76751
   date: '2019-02-10'
   time: '22:00'
@@ -1146,14 +1140,6 @@
   - id: 82
     name: Алексей Кузнецов
     token: alexey-kuznetsov
-- id: 77365
-  date: '2019-02-15'
-  time: '22:00'
-  band_name: The Gracious
-  club_id: 598
-  club_name: Клуб Алексея Козлова
-  club_token: kozlovclub
-  price: 500 руб.
 - id: 77247
   date: '2019-02-21'
   time: '20:30'
@@ -1356,14 +1342,6 @@
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
   price: от 1000 руб.
-- id: 77357
-  date: '2019-02-15'
-  time: '22:00'
-  band_name: The Gracious
-  club_id: 598
-  club_name: Клуб Алексея Козлова
-  club_token: kozlovclub
-  price: 500 руб.
 - id: 77358
   date: '2019-03-08'
   time: '18:00'
@@ -1415,14 +1393,6 @@
   price: от 1000 руб.
 - id: 77359
   date: '2019-03-08'
-  time: '22:00'
-  band_name: The Gracious
-  club_id: 598
-  club_name: Клуб Алексея Козлова
-  club_token: kozlovclub
-  price: 500 руб.
-- id: 77373
-  date: '2019-02-15'
   time: '22:00'
   band_name: The Gracious
   club_id: 598
@@ -1799,7 +1769,10 @@
 - id: 77584
   date: '2019-04-10'
   time: '20:00'
-  band_name: Scott Henderson Trio (США)
+  band_id: 805
+  band_name: Scott Henderson
+  band_token: scott-henderson
+  band_name_raw: Scott Henderson Trio (США)
   club_id: 598
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
@@ -1954,7 +1927,10 @@
 - id: 78187
   date: '2019-04-09'
   time: '20:30'
-  band_name: Kenny ‘Blues Boss' Wayne (США)
+  band_id: 779
+  band_name: Kenny "Blues Boss" Wayne
+  band_token: kenny-blues-boss-wayne
+  band_name_raw: Kenny ‘Blues Boss' Wayne (США)
   club_id: 598
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
@@ -2509,6 +2485,11 @@
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
   price: от 1000 руб.
+  extra_bands:
+  - id: 671
+    name: Jon Amor
+    token: jon-amor
+  comments: + pre-party Блюз-на-Виниле с Павлом Катковым
 - id: 78224
   date: '2019-04-25'
   time: '20:00'
@@ -2525,6 +2506,10 @@
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
   price: 500 руб.
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 78229
   date: '2019-04-28'
   time: '15:00'
@@ -2726,6 +2711,9 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 78638
   date: '2019-05-05'
   time: '15:00'
@@ -2853,17 +2841,6 @@
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
   price: от 1000 руб.
-- id: 78696
-  date: '2019-04-25'
-  time: '19:30'
-  band_id: 671
-  band_name: Jon Amor
-  band_token: jon-amor
-  club_id: 598
-  club_name: Клуб Алексея Козлова
-  club_token: kozlovclub
-  price: 1000-2000
-  comments: + pre-party Блюз-на-Виниле с Павлом Катковым
 - id: 79275
   date: '2019-08-06'
   time: '20:30'
@@ -2889,16 +2866,6 @@
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
   price: Плати сколько хочешь
-- id: 79579
-  date: '2019-06-06'
-  time: '19:30'
-  band_id: 690
-  band_name: Rosco Levee
-  band_token: rosco-levee
-  club_id: 598
-  club_name: Клуб Алексея Козлова
-  club_token: kozlovclub
-  price: 1000-2000
 - id: 79606
   date: '2019-06-05'
   time: '20:30'
@@ -3165,6 +3132,10 @@
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
   price: от 500 руб.
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 79654
   date: '2019-06-14'
   time: '23:30'
@@ -3404,6 +3375,10 @@
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
   price: от 1000 руб.
+  extra_bands:
+  - id: 665
+    name: Ron Sayer Jr.
+    token: ron-sayer-jr
 - id: 79669
   date: '2019-06-21'
   time: '22:00'
@@ -3987,6 +3962,10 @@
   club_id: 598
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 80099
   date: '2019-07-14'
   time: '15:00'
@@ -4030,6 +4009,10 @@
   club_id: 598
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
+  extra_bands:
+  - id: 822
+    name: Dom Martin
+    token: dom-martin
 - id: 80110
   date: '2019-07-21'
   time: '20:00'
@@ -4699,6 +4682,10 @@
   club_id: 598
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 80671
   date: '2019-08-24'
   time: '18:00'
@@ -5484,6 +5471,10 @@
   club_id: 598
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 81259
   date: '2019-09-06'
   time: '22:00'

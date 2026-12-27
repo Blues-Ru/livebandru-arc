@@ -93,6 +93,9 @@
   - id: 15
     name: Modern Blues Band
     token: modern-blues-band
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 70713
   date: '2018-02-08'
   time: '20:00'
@@ -107,6 +110,10 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+  extra_bands:
+  - id: 438
+    name: Ксения Федулова
+    token: ksenia-fedulova
 - id: 70700
   date: '2018-02-03'
   time: '20:00'
@@ -546,6 +553,10 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+  extra_bands:
+  - id: 438
+    name: Ксения Федулова
+    token: ksenia-fedulova
 - id: 72251
   date: '2018-05-27'
   time: '20:00'

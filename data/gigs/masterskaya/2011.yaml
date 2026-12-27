@@ -195,7 +195,10 @@
 - id: 19514
   date: '2011-05-26'
   time: '21:00'
+  band_id: 490
   band_name: Кабаре Людмилы Петрушевской
+  band_token: petrushevskaya
+  band_name_raw: Кабаре Людмилы Петрушевской
   club_id: 174
   club_name: Мастерская
   club_token: masterskaya
@@ -241,17 +244,6 @@
   club_id: 174
   club_name: Мастерская
   club_token: masterskaya
-- id: 20324
-  date: '2011-07-02'
-  time: '21:00'
-  band_id: 261
-  band_name: Smitanaband
-  band_token: smitana-band
-  club_id: 174
-  club_name: Мастерская
-  club_token: masterskaya
-  price: 300 руб.
-  comments: 'Большой концерт: "Рома ВПР", "Smitanaband", "C.L.O.N.E.".'
 - id: 20204
   date: '2011-06-12'
   time: '21:00'

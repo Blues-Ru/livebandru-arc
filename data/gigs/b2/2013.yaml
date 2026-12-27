@@ -53,6 +53,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 33975
   date: '2013-03-14'
   time: '21:00'
@@ -249,6 +253,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 32636
   date: '2013-01-10'
   time: '21:00'
@@ -320,6 +328,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 32645
   date: '2013-01-17'
   time: '21:00'
@@ -400,6 +412,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 32655
   date: '2013-01-24'
   time: '21:00'
@@ -481,6 +497,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 32666
   date: '2013-02-07'
   time: '21:00'
@@ -812,6 +832,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 33957
   date: '2013-03-07'
   time: '21:00'
@@ -884,6 +908,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 33967
   date: '2013-03-09'
   time: 00:30
@@ -1052,6 +1080,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 33923
   date: '2013-02-22'
   time: '21:00'
@@ -1131,6 +1163,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 33935
   date: '2013-02-26'
   time: '21:00'
@@ -1156,6 +1192,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 33938
   date: '2013-03-01'
   time: '21:00'
@@ -1320,6 +1360,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 34002
   date: '2013-03-22'
   time: 00:30
@@ -1576,6 +1620,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 34016
   date: '2013-03-28'
   time: '21:00'
@@ -1664,6 +1712,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 34030
   date: '2013-04-05'
   time: '20:00'
@@ -1763,15 +1815,6 @@
   club_id: 40
   club_name: Б2
   club_token: b2
-- id: 39677
-  date: '2013-10-26'
-  time: '21:00'
-  band_id: 632
-  band_name: Real Jam
-  band_token: real-jam
-  club_id: 40
-  club_name: Б2
-  club_token: b2
 - id: 39678
   date: '2013-10-26'
   time: '23:00'
@@ -1846,6 +1889,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 39688
   date: '2013-11-01'
   time: '21:00'
@@ -1982,6 +2029,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 39706
   date: '2013-11-08'
   time: '21:00'
@@ -2107,6 +2158,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 39723
   date: '2013-11-15'
   time: '21:00'
@@ -2229,6 +2284,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 39739
   date: '2013-11-22'
   time: '23:00'
@@ -2351,6 +2410,10 @@
   club_id: 40
   club_name: Б2
   club_token: b2
+  extra_bands:
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 39755
   date: '2013-11-29'
   time: '21:00'

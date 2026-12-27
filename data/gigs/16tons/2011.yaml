@@ -340,6 +340,10 @@
   club_id: 18
   club_name: Шестнадцать тонн
   club_token: 16tons
+  extra_bands:
+  - id: 316
+    name: Чиж & Co
+    token: chizh
 - id: 17591
   date: '2011-04-16'
   time: '21:00'
@@ -347,6 +351,10 @@
   club_id: 18
   club_name: Шестнадцать тонн
   club_token: 16tons
+  extra_bands:
+  - id: 316
+    name: Чиж & Co
+    token: chizh
 - id: 17621
   date: '2011-04-17'
   time: '20:00'

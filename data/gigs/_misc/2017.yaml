@@ -112,6 +112,10 @@
     Агафонникова'
   club_name: Шатер у дворца царя Алексея Михайловича
   city_id: 1
+  extra_bands:
+  - id: 476
+    name: Agafonnikov-band
+    token: agafonnikov-band
 - id: 66661
   date: '2017-07-26'
   time: '19:30'

@@ -78,6 +78,10 @@
   club_name: Good Beer Bar
   club_token: good-beer-bar
   price: 600/400
+  extra_bands:
+  - id: 580
+    name: Folkline
+    token: folkline
 - id: 63015
   date: '2017-01-29'
   time: '19:00'

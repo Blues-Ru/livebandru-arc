@@ -2089,6 +2089,10 @@
   club_id: 100
   club_name: Союз Композиторов
   club_token: ucclub
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 61107
   date: '2016-11-12'
   time: '20:30'

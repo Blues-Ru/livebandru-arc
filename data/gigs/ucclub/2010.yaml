@@ -311,7 +311,10 @@
 - id: 14035
   date: '2010-12-09'
   time: '20:30'
-  band_name: Рой Янг (вокал, США)
+  band_id: 820
+  band_name: Roy Young
+  band_token: roy-young
+  band_name_raw: Рой Янг (вокал, США)
   club_id: 100
   club_name: Союз Композиторов
   club_token: ucclub
@@ -343,7 +346,10 @@
 - id: 14048
   date: '2010-12-10'
   time: '20:30'
-  band_name: Рой Янг (вокал, США)
+  band_id: 820
+  band_name: Roy Young
+  band_token: roy-young
+  band_name_raw: Рой Янг (вокал, США)
   club_id: 100
   club_name: Союз Композиторов
   club_token: ucclub
@@ -470,6 +476,10 @@
   club_name: Союз Композиторов
   club_token: ucclub
   price: от 500 руб.
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
 - id: 11430
   date: '2010-01-06'
   time: '20:30'

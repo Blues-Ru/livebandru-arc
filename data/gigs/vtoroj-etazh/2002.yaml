@@ -6,6 +6,7 @@
   club_id: 51
   club_name: Второй этаж
   club_token: vtoroj-etazh
+  verified: false
 - id: 1381
   date: '2002-01-24'
   band_id: 26
@@ -22,6 +23,7 @@
   club_id: 51
   club_name: Второй этаж
   club_token: vtoroj-etazh
+  verified: false
 - id: 1492
   date: '2002-02-21'
   band_id: 26
@@ -90,6 +92,11 @@
   club_id: 51
   club_name: Второй этаж
   club_token: vtoroj-etazh
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  verified: false
 - id: 1658
   date: '2002-04-18'
   band_id: 13

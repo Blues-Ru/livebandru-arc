@@ -1,7 +1,10 @@
 - id: 14884
   date: '2011-01-20'
   time: '20:30'
+  band_id: 381
   band_name: Александр Писклаков Blues Trio
+  band_token: pisklakov-blues-trio
+  band_name_raw: Александр Писклаков Blues Trio
   club_id: 372
   club_name: Сэлэнгэ
   club_token: selenge
@@ -9,7 +12,10 @@
 - id: 14885
   date: '2011-01-21'
   time: '20:30'
-  band_name: Александ Писклаков Blues Trio
+  band_id: 381
+  band_name: Александр Писклаков Blues Trio
+  band_token: pisklakov-blues-trio
+  band_name_raw: Александ Писклаков Blues Trio
   club_id: 372
   club_name: Сэлэнгэ
   club_token: selenge

@@ -1425,6 +1425,10 @@
   club_id: 100
   club_name: Союз Композиторов
   club_token: ucclub
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
 - id: 51815
   date: '2015-08-21'
   time: '20:30'

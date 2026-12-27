@@ -35,6 +35,10 @@
     \ еще бы- играет как Джерри Ли Льюис, поет как сам ЭЛВИС!\r\nИ если вам в эту\
     \ ночь жизненно необходимо встряхнуться- милости просим!\r\nБез сомнения, будут\
     \ сыграны все \"золотые\" рок-н-ролльные хиты, и, конечно"
+  extra_bands:
+  - id: 101
+    name: RawCats'88
+    token: raw-cats-88
 - id: 41030
   date: '2014-01-08'
   time: '19:00'
@@ -302,7 +306,10 @@
 - id: 41600
   date: '2014-02-14'
   time: '20:00'
-  band_name: Rawcats
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: Rawcats
   club_id: 145
   club_name: Радио Сити
   club_token: radio-city
@@ -355,6 +362,10 @@
     \ он снимает легко и небрежно. Он реанимировал \"Hoochie Coochie Man\", сделав\
     \ свою авторскую версию на грани гротеска и неприличия. И \"Чарли Браун\" с \"\
     Ядовитым Плющом\" звучат в исполнении Алвона свежо."
+  extra_bands:
+  - id: 817
+    name: Alvon Johnson
+    token: alvon-johnson
 - id: 42663
   date: '2014-03-07'
   time: '20:00'
@@ -373,6 +384,10 @@
   club_name: Радио Сити
   club_token: radio-city
   price: 500руб. и 400 руб.
+  extra_bands:
+  - id: 101
+    name: RawCats'88
+    token: raw-cats-88
 - id: 42665
   date: '2014-03-12'
   time: '20:00'
@@ -672,6 +687,10 @@
     \ по старому винилу с рокабилли, свингом, рок-н-роллом, кантри, буги и кучей других\
     \ зажигательных ритмов вам сюда!\r\n \r\nСбор гостей - 20.00\r\nНачало концерта\
     \ - 21.00"
+  extra_bands:
+  - id: 101
+    name: RawCats'88
+    token: raw-cats-88
 - id: 42951
   date: '2014-04-03'
   time: '20:00'
@@ -968,16 +987,6 @@
   club_name: Радио Сити
   club_token: radio-city
   price: бесплатный
-- id: 47349
-  date: '2014-11-29'
-  time: '20:00'
-  band_id: 327
-  band_name: Софи Окран
-  band_token: sofi-okran
-  club_id: 145
-  club_name: Радио Сити
-  club_token: radio-city
-  price: 700,1000,1200
 - id: 47346
   date: '2014-11-13'
   time: '20:00'

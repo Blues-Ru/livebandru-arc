@@ -150,6 +150,10 @@
   club_id: 775
   club_name: Портъ Артуръ
   club_token: port-artur
+  extra_bands:
+  - id: 119
+    name: Ярослав Помогайкин & 911 Band
+    token: 911-band
 - id: 51925
   date: '2015-06-11'
   time: '20:30'
@@ -181,7 +185,10 @@
 - id: 51929
   date: '2015-06-20'
   time: '20:30'
-  band_name: Sweet little 60s
+  band_id: 362
+  band_name: Sweet Little 60-s
+  band_token: sweet-little-60-s
+  band_name_raw: Sweet little 60s
   club_id: 775
   club_name: Портъ Артуръ
   club_token: port-artur

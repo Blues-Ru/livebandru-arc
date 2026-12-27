@@ -15,15 +15,6 @@
   club_name: Дефиле
   club_token: defile
   club_name_raw: Дефиле (бывший Супер-Пупер)
-- id: 2274
-  date: '2003-03-25'
-  band_name: 'Джем  Home Band - "Banderas Blues Band" "Funk You" Каверкин ,Михеева
-    ,Цыганков ,Ефремова и др. '
-  club_id: 68
-  club_name: Дефиле
-  club_token: defile
-  club_name_raw: Дефиле (D.F)
-  price: 100 руб.
 - id: 2284
   date: '2003-03-25'
   band_name: Блюз-Фанковый Джем с участием "Banderas Blues Band" "Funk You" Юрия Каверкина
@@ -33,6 +24,14 @@
   club_token: defile
   club_name_raw: '"ДеФиле" Страстной б-р д.5'
   price: 100 руб.
+  extra_bands:
+  - id: 39
+    name: Banderas Blues Band
+    token: banderas
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
+  verified: false
 - id: 2350
   date: '2003-04-22'
   band_id: 39
@@ -68,6 +67,10 @@
   club_name: Дефиле
   club_token: defile
   price: бесплатный
+  extra_bands:
+  - id: 39
+    name: Banderas Blues Band
+    token: banderas
 - id: 2505
   date: '2003-07-29'
   band_id: 39

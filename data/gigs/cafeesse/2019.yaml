@@ -1461,6 +1461,10 @@
   club_id: 547
   club_name: Эссе Джаз-кафе
   club_token: cafeesse
+  extra_bands:
+  - id: 820
+    name: Roy Young
+    token: roy-young
 - id: 78285
   date: '2019-04-20'
   time: '20:00'
@@ -3178,6 +3182,10 @@
   club_id: 547
   club_name: Эссе Джаз-кафе
   club_token: cafeesse
+  extra_bands:
+  - id: 820
+    name: Roy Young
+    token: roy-young
 - id: 81089
   date: '2019-09-06'
   time: '21:00'

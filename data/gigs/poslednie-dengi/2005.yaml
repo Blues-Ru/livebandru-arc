@@ -77,6 +77,7 @@
   club_name: Последние деньги
   club_token: poslednie-dengi
   price: 100 руб.
+  verified: false
 - id: 4594
   date: '2005-04-05'
   band_id: 20
@@ -116,6 +117,7 @@
   club_name: Последние деньги
   club_token: poslednie-dengi
   price: 100 руб.
+  verified: false
 - id: 4816
   date: '2005-07-02'
   band_name: On Time
@@ -123,6 +125,7 @@
   club_name: Последние деньги
   club_token: poslednie-dengi
   price: 150 руб.
+  verified: false
 - id: 4847
   date: '2005-07-05'
   band_id: 20
@@ -157,7 +160,10 @@
   club_token: poslednie-dengi
 - id: 4866
   date: '2005-07-09'
+  band_id: 340
   band_name: Blues Enclave
+  band_token: blues-enclave
+  band_name_raw: Blues Enclave
   club_id: 63
   club_name: Последние деньги
   club_token: poslednie-dengi

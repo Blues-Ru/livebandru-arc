@@ -1332,14 +1332,6 @@
   club_id: 446
   club_name: Jam Prestige
   club_token: jam-prestige
-- id: 38026
-  date: '2013-09-15'
-  band_id: 599
-  band_name: Blues Company
-  band_token: blues-company
-  club_id: 446
-  club_name: Jam Prestige
-  club_token: jam-prestige
 - id: 38360
   date: '2013-09-04'
   time: '20:00'
@@ -1654,6 +1646,9 @@
   - id: 628
     name: Jimmy Burns
     token: jimmy-burns
+  - id: 88
+    name: Omar Itcovici & The Kingsize
+    token: omar
 - id: 38834
   date: '2013-10-22'
   time: '20:00'
@@ -1705,6 +1700,10 @@
   club_id: 446
   club_name: Jam Prestige
   club_token: jam-prestige
+  extra_bands:
+  - id: 627
+    name: J.C. Smith
+    token: j-c-smith
 - id: 39162
   date: '2013-10-27'
   time: '20:00'
@@ -1969,6 +1968,10 @@
   club_id: 446
   club_name: Jam Prestige
   club_token: jam-prestige
+  extra_bands:
+  - id: 627
+    name: J.C. Smith
+    token: j-c-smith
 - id: 40292
   date: '2013-12-03'
   time: '20:00'

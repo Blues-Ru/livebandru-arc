@@ -1,6 +1,9 @@
 - id: 1360
   date: '2002-01-20'
+  band_id: 35
   band_name: Борис Булкин Бэнд
+  band_token: boris-bulkin
+  band_name_raw: Борис Булкин Бэнд
   club_id: 33
   club_name: Швайн
   club_token: schwein
@@ -100,6 +103,10 @@
   club_name: Швайн
   club_token: schwein
   price: бесплатный
+  extra_bands:
+  - id: 44
+    name: Баобаб (Булкин, Попов)
+    token: baobab-bulkin-popov
 - id: 1998
   date: '2002-10-24'
   band_id: 4
@@ -148,7 +155,10 @@
   club_token: schwein
 - id: 2114
   date: '2002-12-12'
+  band_id: 41
   band_name: Lonesome Blues Band
+  band_token: lonesome-blues-band
+  band_name_raw: Lonesome Blues Band
   club_id: 33
   club_name: Швайн
   club_token: schwein

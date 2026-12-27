@@ -21,6 +21,13 @@
   club_id: 108
   club_name: Джигсо
   club_token: dzhigso
+  extra_bands:
+  - id: 108
+    name: Денис Мажуков и Алексей Блохин - "Два Рояля"
+    token: mazhukov-blokhin
+  - id: 12
+    name: Денис Мажуков и Off Beat
+    token: offbeat
 - id: 8647
   date: '2008-02-22'
   band_id: 7
@@ -43,6 +50,10 @@
   club_id: 108
   club_name: Джигсо
   club_token: dzhigso
+  extra_bands:
+  - id: 92
+    name: Петр Подгородецкий
+    token: podgorodetsky
 - id: 8761
   date: '2008-03-08'
   band_id: 1
@@ -53,7 +64,10 @@
   club_token: dzhigso
 - id: 8786
   date: '2008-03-21'
+  band_id: 92
   band_name: Петр Подгородецкий
+  band_token: podgorodetsky
+  band_name_raw: Петр Подгородецкий
   club_id: 108
   club_name: Джигсо
   club_token: dzhigso
@@ -71,6 +85,10 @@
   club_id: 108
   club_name: Джигсо
   club_token: dzhigso
+  extra_bands:
+  - id: 92
+    name: Петр Подгородецкий
+    token: podgorodetsky
 - id: 8866
   date: '2008-04-12'
   band_id: 12

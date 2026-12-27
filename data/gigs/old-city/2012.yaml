@@ -164,14 +164,20 @@
 - id: 26035
   date: '2012-03-16'
   time: '20:00'
+  band_id: 731
   band_name: Gregor's Band
+  band_token: gregors
+  band_name_raw: Gregor's Band
   club_id: 441
   club_name: Старый Город
   club_token: old-city
 - id: 26036
   date: '2012-03-02'
   time: '20:00'
+  band_id: 731
   band_name: Gregor's Band
+  band_token: gregors
+  band_name_raw: Gregor's Band
   club_id: 441
   club_name: Старый Город
   club_token: old-city
@@ -185,7 +191,10 @@
 - id: 26038
   date: '2012-03-23'
   time: '20:00'
+  band_id: 731
   band_name: Gregor's Band
+  band_token: gregors
+  band_name_raw: Gregor's Band
   club_id: 441
   club_name: Старый Город
   club_token: old-city
@@ -283,7 +292,10 @@
 - id: 28489
   date: '2012-06-15'
   time: '20:00'
+  band_id: 731
   band_name: Gregor's Band
+  band_token: gregors
+  band_name_raw: Gregor's Band
   club_id: 441
   club_name: Старый Город
   club_token: old-city

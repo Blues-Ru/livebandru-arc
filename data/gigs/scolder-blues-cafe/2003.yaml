@@ -119,12 +119,20 @@
   club_id: 71
   club_name: Scolder Blues Cafe
   club_token: scolder-blues-cafe
+  extra_bands:
+  - id: 48
+    name: Wrong Way Band
+    token: wrong-way-band
 - id: 2573
   date: '2003-09-05'
   band_name: 'ОЧАКОВО-БЛЮЗ: Петрович и Bluesmakers'
   club_id: 71
   club_name: Scolder Blues Cafe
   club_token: scolder-blues-cafe
+  extra_bands:
+  - id: 42
+    name: Петрович & The Bluesmakers
+    token: bluesmakers
 - id: 2574
   date: '2003-09-06'
   band_name: 'ОЧАКОВО-БЛЮЗ: Louisiana Jumping Cats'
@@ -137,12 +145,20 @@
   club_id: 71
   club_name: Scolder Blues Cafe
   club_token: scolder-blues-cafe
+  extra_bands:
+  - id: 52
+    name: Blues Doctors
+    token: blues-doctors
 - id: 2578
   date: '2003-09-08'
   band_name: 'ОЧАКОВО-БЛЮЗ: Scolder Blues'
   club_id: 71
   club_name: Scolder Blues Cafe
   club_token: scolder-blues-cafe
+  extra_bands:
+  - id: 27
+    name: Scolder Blues
+    token: scolder-blues
 - id: 2625
   date: '2003-09-18'
   band_id: 27
@@ -193,14 +209,7 @@
   club_id: 71
   club_name: Scolder Blues Cafe
   club_token: scolder-blues-cafe
-- id: 2668
-  date: '2003-10-05'
-  band_id: 48
-  band_name: Wrong Way Band
-  band_token: wrong-way-band
-  club_id: 71
-  club_name: Scolder Blues Cafe
-  club_token: scolder-blues-cafe
+  verified: false
 - id: 2669
   date: '2003-10-06'
   band_id: 27
@@ -292,7 +301,10 @@
   price: 100 руб.
 - id: 2788
   date: '2003-10-31'
-  band_name: Bottlenecks Boogie Band (Гелюта - Братецкий)
+  band_id: 59
+  band_name: The Bottlenecks Boogie Band
+  band_token: the-bottlenecks-boogie-band
+  band_name_raw: Bottlenecks Boogie Band (Гелюта - Братецкий)
   club_id: 71
   club_name: Scolder Blues Cafe
   club_token: scolder-blues-cafe
@@ -303,6 +315,10 @@
   club_name: Scolder Blues Cafe
   club_token: scolder-blues-cafe
   price: 100 руб.
+  extra_bands:
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
 - id: 2779
   date: '2003-11-02'
   band_id: 48
@@ -341,7 +357,10 @@
   price: 100 руб.
 - id: 2813
   date: '2003-11-09'
-  band_name: Bottlenecks Boogie Band (Гелюта - Братецкий)
+  band_id: 59
+  band_name: The Bottlenecks Boogie Band
+  band_token: the-bottlenecks-boogie-band
+  band_name_raw: Bottlenecks Boogie Band (Гелюта - Братецкий)
   club_id: 71
   club_name: Scolder Blues Cafe
   club_token: scolder-blues-cafe
@@ -365,7 +384,10 @@
   club_token: scolder-blues-cafe
 - id: 2833
   date: '2003-11-15'
-  band_name: Bottlenecks Boogie Band (Гелюта - Братецкий)
+  band_id: 59
+  band_name: The Bottlenecks Boogie Band
+  band_token: the-bottlenecks-boogie-band
+  band_name_raw: Bottlenecks Boogie Band (Гелюта - Братецкий)
   club_id: 71
   club_name: Scolder Blues Cafe
   club_token: scolder-blues-cafe
@@ -407,7 +429,10 @@
   price: 100 руб.
 - id: 2854
   date: '2003-11-22'
-  band_name: Bottlenecks Boogie Band (Гелюта - Братецкий)
+  band_id: 59
+  band_name: The Bottlenecks Boogie Band
+  band_token: the-bottlenecks-boogie-band
+  band_name_raw: Bottlenecks Boogie Band (Гелюта - Братецкий)
   club_id: 71
   club_name: Scolder Blues Cafe
   club_token: scolder-blues-cafe
@@ -423,7 +448,10 @@
   price: 100 руб.
 - id: 2876
   date: '2003-11-27'
-  band_name: Bottlenecks Boogie Band (Гелюта - Братецкий)
+  band_id: 59
+  band_name: The Bottlenecks Boogie Band
+  band_token: the-bottlenecks-boogie-band
+  band_name_raw: Bottlenecks Boogie Band (Гелюта - Братецкий)
   club_id: 71
   club_name: Scolder Blues Cafe
   club_token: scolder-blues-cafe
@@ -435,6 +463,10 @@
   club_name: Scolder Blues Cafe
   club_token: scolder-blues-cafe
   price: 100 руб.
+  extra_bands:
+  - id: 48
+    name: Wrong Way Band
+    token: wrong-way-band
 - id: 2880
   date: '2003-12-04'
   band_id: 27
@@ -455,7 +487,10 @@
   price: 100 руб.
 - id: 2893
   date: '2003-12-07'
-  band_name: Bottlenecks Boogie Band (Гелюта - Братецкий)
+  band_id: 59
+  band_name: The Bottlenecks Boogie Band
+  band_token: the-bottlenecks-boogie-band
+  band_name_raw: Bottlenecks Boogie Band (Гелюта - Братецкий)
   club_id: 71
   club_name: Scolder Blues Cafe
   club_token: scolder-blues-cafe
@@ -467,12 +502,17 @@
   club_name: Scolder Blues Cafe
   club_token: scolder-blues-cafe
   price: 100 руб.
+  verified: false
 - id: 2912
   date: '2003-12-13'
   band_name: Dr. Nick & John's Gang
   club_id: 71
   club_name: Scolder Blues Cafe
   club_token: scolder-blues-cafe
+  extra_bands:
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
 - id: 2916
   date: '2003-12-14'
   band_id: 27
@@ -490,9 +530,13 @@
   club_id: 71
   club_name: Scolder Blues Cafe
   club_token: scolder-blues-cafe
+  verified: false
 - id: 2939
   date: '2003-12-25'
-  band_name: Bottlenecks Boogie Band
+  band_id: 59
+  band_name: The Bottlenecks Boogie Band
+  band_token: the-bottlenecks-boogie-band
+  band_name_raw: Bottlenecks Boogie Band
   club_id: 71
   club_name: Scolder Blues Cafe
   club_token: scolder-blues-cafe

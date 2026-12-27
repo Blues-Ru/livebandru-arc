@@ -34,7 +34,10 @@
 - id: 77327
   date: '2019-02-22'
   time: '20:30'
-  band_name: Рой Янг
+  band_id: 820
+  band_name: Roy Young
+  band_token: roy-young
+  band_name_raw: Рой Янг
   club_id: 911
   club_name: Академ Джаз Клуб
   club_token: academ-jazz
@@ -128,7 +131,10 @@
 - id: 77328
   date: '2019-02-23'
   time: '20:30'
-  band_name: Рой Янг
+  band_id: 820
+  band_name: Roy Young
+  band_token: roy-young
+  band_name_raw: Рой Янг
   club_id: 911
   club_name: Академ Джаз Клуб
   club_token: academ-jazz
@@ -416,6 +422,10 @@
   club_id: 911
   club_name: Академ Джаз Клуб
   club_token: academ-jazz
+  extra_bands:
+  - id: 820
+    name: Roy Young
+    token: roy-young
 - id: 82111
   date: '2019-10-17'
   time: '20:30'
@@ -505,6 +515,10 @@
   club_id: 911
   club_name: Академ Джаз Клуб
   club_token: academ-jazz
+  extra_bands:
+  - id: 820
+    name: Roy Young
+    token: roy-young
 - id: 82121
   date: '2019-11-23'
   time: '22:00'
@@ -512,6 +526,10 @@
   club_id: 911
   club_name: Академ Джаз Клуб
   club_token: academ-jazz
+  extra_bands:
+  - id: 820
+    name: Roy Young
+    token: roy-young
 - id: 82122
   date: '2019-11-24'
   time: '19:30'

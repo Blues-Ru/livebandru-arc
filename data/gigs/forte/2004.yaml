@@ -1,6 +1,9 @@
 - id: 2979
   date: '2004-01-24'
-  band_name: Gary Primich Band
+  band_id: 784
+  band_name: Gary Primich
+  band_token: gary-primich
+  band_name_raw: Gary Primich Band
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -38,13 +41,19 @@
   club_token: forte
 - id: 3293
   date: '2004-04-09'
+  band_id: 805
   band_name: Scott Henderson
+  band_token: scott-henderson
+  band_name_raw: Scott Henderson
   club_id: 1
   club_name: Forte
   club_token: forte
 - id: 3294
   date: '2004-04-10'
+  band_id: 805
   band_name: Scott Henderson
+  band_token: scott-henderson
+  band_name_raw: Scott Henderson
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -58,7 +67,10 @@
   club_token: forte
 - id: 3418
   date: '2004-06-02'
+  band_id: 780
   band_name: Kid Andersen
+  band_token: kid-andersen
+  band_name_raw: Kid Andersen
   club_id: 1
   club_name: Forte
   club_token: forte
@@ -68,6 +80,10 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+  extra_bands:
+  - id: 33
+    name: Арсен Шомахов и Регтайм
+    token: ragtime
 - id: 3812
   date: '2004-10-13'
   band_id: 1

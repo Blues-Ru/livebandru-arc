@@ -54,6 +54,9 @@
   - id: 1
     name: Blues Cousins
     token: blues-cousins
+  - id: 65
+    name: Николай Арутюнов и Funky Soul
+    token: nikolaj-arutyunov-i-funky-soul
 - id: 49079
   date: '2015-01-22'
   time: '21:00'
@@ -201,16 +204,6 @@
   - id: 19
     name: Dr. Nick
     token: dr-nick
-- id: 50201
-  date: '2015-03-14'
-  time: '20:30'
-  band_id: 19
-  band_name: Dr. Nick
-  band_token: dr-nick
-  club_id: 541
-  club_name: Rosie O'Grady's
-  club_token: rosie-ogradys
-  price: 500 руб.
 - id: 50299
   date: '2015-03-22'
   time: '20:00'

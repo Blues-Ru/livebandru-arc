@@ -141,6 +141,10 @@
   club_name: Союз Композиторов
   club_token: ucclub
   price: от 600 руб.
+  extra_bands:
+  - id: 92
+    name: Петр Подгородецкий
+    token: podgorodetsky
 - id: 76706
   date: '2019-03-06'
   time: '20:30'
@@ -706,6 +710,10 @@
   club_name: Союз Композиторов
   club_token: ucclub
   price: от 900 руб.
+  extra_bands:
+  - id: 92
+    name: Петр Подгородецкий
+    token: podgorodetsky
 - id: 78473
   date: '2019-04-17'
   time: '20:30'
@@ -1133,6 +1141,10 @@
   club_name: Союз Композиторов
   club_token: ucclub
   price: от 900 руб.
+  extra_bands:
+  - id: 92
+    name: Петр Подгородецкий
+    token: podgorodetsky
 - id: 79136
   date: '2019-06-26'
   time: '20:30'
@@ -1374,6 +1386,10 @@
   club_name: Союз Композиторов
   club_token: ucclub
   price: от 900 руб.
+  extra_bands:
+  - id: 92
+    name: Петр Подгородецкий
+    token: podgorodetsky
 - id: 79162
   date: '2019-08-04'
   time: '20:30'
@@ -1779,6 +1795,10 @@
   club_name: Союз Композиторов
   club_token: ucclub
   price: от 900 руб.
+  extra_bands:
+  - id: 92
+    name: Петр Подгородецкий
+    token: podgorodetsky
 - id: 80907
   date: '2019-10-05'
   time: '20:30'
@@ -2049,6 +2069,10 @@
   club_name: Союз Композиторов
   club_token: ucclub
   price: от 900 руб.
+  extra_bands:
+  - id: 92
+    name: Петр Подгородецкий
+    token: podgorodetsky
 - id: 80957
   date: '2019-11-24'
   time: '20:30'

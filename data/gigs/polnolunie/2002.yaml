@@ -20,6 +20,11 @@
   club_id: 25
   club_name: Полнолуние
   club_token: polnolunie
+  extra_bands:
+  - id: 35
+    name: Борис Булкин Бэнд
+    token: boris-bulkin
+  verified: false
 - id: 1426
   date: '2002-02-09'
   band_id: 27
@@ -49,6 +54,7 @@
   club_id: 25
   club_name: Полнолуние
   club_token: polnolunie
+  verified: false
 - id: 1576
   date: '2002-03-23'
   band_id: 35

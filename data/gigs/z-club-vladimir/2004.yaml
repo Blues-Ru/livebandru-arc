@@ -1,6 +1,9 @@
 - id: 2980
   date: '2004-01-25'
-  band_name: Gary Primich Band
+  band_id: 784
+  band_name: Gary Primich
+  band_token: gary-primich
+  band_name_raw: Gary Primich Band
   club_id: 1111
   club_name: Z-Club
   club_token: z-club-vladimir
@@ -12,9 +15,16 @@
   club_name: Z-Club
   club_token: z-club-vladimir
   club_name_raw: Владимир, Z-Club
+  extra_bands:
+  - id: 103
+    name: Eirik Bergene
+    token: eirik-bergene
 - id: 3422
   date: '2004-06-06'
+  band_id: 780
   band_name: Kid Andersen
+  band_token: kid-andersen
+  band_name_raw: Kid Andersen
   club_id: 1111
   club_name: Z-Club
   club_token: z-club-vladimir
@@ -35,6 +45,13 @@
   club_name: Z-Club
   club_token: z-club-vladimir
   club_name_raw: Владимир, Z-Club
+  extra_bands:
+  - id: 783
+    name: Mitch Kashmar
+    token: mitch-kashmar
+  - id: 803
+    name: Blues Harp Melt Down
+    token: blues-harp-melt-down
 - id: 4066
   date: '2004-12-19'
   band_id: 7

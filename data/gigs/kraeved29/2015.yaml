@@ -22,6 +22,10 @@
   club_id: 443
   club_name: Джаз-мастерская
   club_token: kraeved29
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
 - id: 49981
   date: '2015-03-21'
   time: '20:00'

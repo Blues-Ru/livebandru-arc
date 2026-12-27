@@ -469,6 +469,10 @@
   club_id: 37
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
+  extra_bands:
+  - id: 763
+    name: Тамара Оген & Magnet Vox
+    token: tamara-ogen
 - id: 72502
   date: '2018-05-19'
   time: '20:30'

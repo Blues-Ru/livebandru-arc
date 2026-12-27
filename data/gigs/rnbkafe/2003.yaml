@@ -156,6 +156,13 @@
   club_id: 64
   club_name: Рнбкафе
   club_token: rnbkafe
+  extra_bands:
+  - id: 20
+    name: Mishouris And His Orchestra
+    token: mishouris-and-his-orchestra
+  - id: 799
+    name: Jimmy D. Lane
+    token: jimmy-d-lane
 - id: 2585
   date: '2003-09-06'
   band_id: 7

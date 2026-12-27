@@ -5,9 +5,16 @@
   club_name: Проект О.Г.И.
   club_token: proekt-ogi
   club_name_raw: Проект ОГИ
+  extra_bands:
+  - id: 103
+    name: Eirik Bergene
+    token: eirik-bergene
 - id: 6214
   date: '2006-06-30'
-  band_name: Kid Andersen & The Rock Awhile Band
+  band_id: 780
+  band_name: Kid Andersen
+  band_token: kid-andersen
+  band_name_raw: Kid Andersen & The Rock Awhile Band
   club_id: 59
   club_name: Проект О.Г.И.
   club_token: proekt-ogi

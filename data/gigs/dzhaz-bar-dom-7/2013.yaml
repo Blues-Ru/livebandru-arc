@@ -278,6 +278,10 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 35391
   date: '2013-04-19'
   time: '21:00'
@@ -680,6 +684,10 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
+  extra_bands:
+  - id: 681
+    name: Септет Вячеслава Ипатова
+    token: ipatov-septet
 - id: 36657
   date: '2013-06-22'
   time: '23:30'
@@ -694,6 +702,10 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 36659
   date: '2013-06-25'
   time: '21:00'
@@ -1454,6 +1466,10 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
+  extra_bands:
+  - id: 681
+    name: Септет Вячеслава Ипатова
+    token: ipatov-septet
 - id: 39892
   date: '2013-11-10'
   time: '21:00'
@@ -1575,6 +1591,10 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 39909
   date: '2013-11-26'
   time: '21:00'
@@ -1722,6 +1742,10 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
+  extra_bands:
+  - id: 681
+    name: Септет Вячеслава Ипатова
+    token: ipatov-septet
 - id: 40743
   date: '2013-12-22'
   time: '21:00'
@@ -1787,6 +1811,10 @@
   club_id: 678
   club_name: Джаз-бар Дом 7
   club_token: dzhaz-bar-dom-7
+  extra_bands:
+  - id: 97
+    name: Alex Soloviev
+    token: alex-soloviev
 - id: 40752
   date: '2013-12-30'
   time: '21:00'

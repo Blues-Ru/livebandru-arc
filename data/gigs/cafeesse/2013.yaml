@@ -743,6 +743,10 @@
   club_id: 547
   club_name: Эссе Джаз-кафе
   club_token: cafeesse
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 36027
   date: '2013-05-03'
   time: '21:00'

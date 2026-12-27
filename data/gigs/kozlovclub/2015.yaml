@@ -283,10 +283,14 @@
 - id: 48571
   date: '2015-01-29'
   time: '20:00'
-  band_name: Bob Stroger (Chicago, USA)
+  band_id: 781
+  band_name: Bob Stroger
+  band_token: bob-stroger
+  band_name_raw: Bob Stroger (Chicago, USA)
   club_id: 598
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
+  price: 1000 руб.
 - id: 48572
   date: '2015-01-30'
   time: '20:00'
@@ -659,14 +663,6 @@
   club_id: 598
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
-- id: 49353
-  date: '2015-01-29'
-  time: '20:00'
-  band_name: Bob Stroger
-  club_id: 598
-  club_name: Клуб Алексея Козлова
-  club_token: kozlovclub
-  price: 1000 руб.
 - id: 49585
   date: '2015-03-15'
   time: '20:00'
@@ -880,17 +876,6 @@
   club_id: 598
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
-- id: 49781
-  date: '2015-03-16'
-  time: '20:00'
-  band_name: Надя Алексеева & Gordo Rei Latino
-  club_id: 598
-  club_name: Клуб Алексея Козлова
-  club_token: kozlovclub
-  extra_bands:
-  - id: 135
-    name: Gordo Rei Latino
-    token: gordo-rei-latino
 - id: 49782
   date: '2015-03-16'
   time: '20:00'
@@ -1114,6 +1099,10 @@
   club_id: 598
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
+  extra_bands:
+  - id: 595
+    name: Ольга Олейникова
+    token: olga-oleynikova
 - id: 50230
   date: '2015-04-17'
   time: '20:00'
@@ -1301,6 +1290,10 @@
   club_id: 598
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 50686
   date: '2015-04-27'
   time: '20:00'
@@ -1864,7 +1857,10 @@
 - id: 53863
   date: '2015-10-28'
   time: '20:00'
-  band_name: Kenny "Blues Boss" Wayne (США)
+  band_id: 779
+  band_name: Kenny "Blues Boss" Wayne
+  band_token: kenny-blues-boss-wayne
+  band_name_raw: Kenny "Blues Boss" Wayne (США)
   club_id: 598
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
@@ -2114,6 +2110,9 @@
   - id: 710
     name: Igor Prado & Raphael Wressnig
     token: prado-wressnig
+  - id: 596
+    name: Raphael Wressnig & The Soul Gift Band
+    token: wressnig-schultz
 - id: 51825
   date: '2015-06-16'
   time: '20:00'
@@ -2191,6 +2190,10 @@
   club_id: 598
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
+  extra_bands:
+  - id: 476
+    name: Agafonnikov-band
+    token: agafonnikov-band
 - id: 51826
   date: '2015-06-18'
   time: '20:00'
@@ -3269,7 +3272,10 @@
 - id: 53498
   date: '2015-10-10'
   time: '20:00'
-  band_name: Scott Henderson Trio
+  band_id: 805
+  band_name: Scott Henderson
+  band_token: scott-henderson
+  band_name_raw: Scott Henderson Trio
   club_id: 598
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub

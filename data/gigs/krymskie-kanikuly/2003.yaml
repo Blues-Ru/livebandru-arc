@@ -15,6 +15,11 @@
   club_token: krymskie-kanikuly
   club_name_raw: КЛУБ-КАФЕ "КРЫМСКИЕ КАНИКУЛЫ"
   price: 150 руб.
+  extra_bands:
+  - id: 81
+    name: Rattlesnakes
+    token: rattlesnakes
+  verified: false
 - id: 2396
   date: '2003-05-23'
   band_id: 33
@@ -37,6 +42,10 @@
   club_id: 67
   club_name: Крымские каникулы
   club_token: krymskie-kanikuly
+  extra_bands:
+  - id: 22
+    name: Big Blues Revival
+    token: big-blues-revival
 - id: 2466
   date: '2003-06-20'
   band_id: 4
@@ -54,6 +63,7 @@
   club_name: Крымские каникулы
   club_token: krymskie-kanikuly
   price: 150 руб.
+  verified: false
 - id: 2476
   date: '2003-07-03'
   band_id: 35
@@ -63,15 +73,7 @@
   club_name: Крымские каникулы
   club_token: krymskie-kanikuly
   price: 150 руб.
-- id: 2477
-  date: '2003-07-03'
-  band_id: 4
-  band_name: Stainless Blues Band
-  band_token: stainless
-  club_id: 67
-  club_name: Крымские каникулы
-  club_token: krymskie-kanikuly
-  price: 150 руб.
+  verified: false
 - id: 2475
   date: '2003-07-10'
   band_id: 35
@@ -104,12 +106,13 @@
   club_id: 67
   club_name: Крымские каникулы
   club_token: krymskie-kanikuly
-- id: 2649
-  date: '2003-11-08'
-  band_name: Big Blues Revival
-  club_id: 67
-  club_name: Крымские каникулы
-  club_token: krymskie-kanikuly
+  extra_bands:
+  - id: 20
+    name: Mishouris And His Orchestra
+    token: mishouris-and-his-orchestra
+  - id: 794
+    name: Knock-Out Greg & Blue Weather
+    token: knockout-greg
 - id: 2758
   date: '2003-11-08'
   band_name: 'Harp Blues Fest After-party: Big Blues Revival, Blues Doctors, Iness,
@@ -117,6 +120,16 @@
   club_id: 67
   club_name: Крымские каникулы
   club_token: krymskie-kanikuly
+  extra_bands:
+  - id: 22
+    name: Big Blues Revival
+    token: big-blues-revival
+  - id: 52
+    name: Blues Doctors
+    token: blues-doctors
+  - id: 31
+    name: Ines & S.B.A.
+    token: ines-sba
 - id: 2747
   date: '2003-11-12'
   band_id: 51

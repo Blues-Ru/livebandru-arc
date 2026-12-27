@@ -360,6 +360,10 @@
   club_name: Кафе Блюз
   club_token: cafe-blues
   price: бесплатный
+  extra_bands:
+  - id: 577
+    name: Best Blues Jam
+    token: best-blues-jam
 - id: 27131
   date: '2012-04-27'
   time: '22:00'
@@ -423,6 +427,10 @@
     много хороших музыкантов, чтобы пообщаться и устроить настоящее импровизационное\r\
     \nшоу. Помимо техасского, новоорлеанского и чикагского блюза прозвучат композиции\r\
     \nв стилях: ФАНК, СВИНГ, РОК-н-РОЛЛ, РУМБА."
+  extra_bands:
+  - id: 577
+    name: Best Blues Jam
+    token: best-blues-jam
 - id: 26425
   date: '2012-03-21'
   time: '22:00'
@@ -435,6 +443,10 @@
     много хороших музыкантов, чтобы пообщаться и устроить настоящее импровизационное\r\
     \nшоу. Помимо техасского, новоорлеанского и чикагского блюза прозвучат композиции\r\
     \nв стилях: ФАНК, СВИНГ, РОК-н-РОЛЛ, РУМБА."
+  extra_bands:
+  - id: 577
+    name: Best Blues Jam
+    token: best-blues-jam
 - id: 26426
   date: '2012-03-28'
   time: '22:00'
@@ -447,6 +459,10 @@
     много хороших музыкантов, чтобы пообщаться и устроить настоящее импровизационное\r\
     \nшоу. Помимо техасского, новоорлеанского и чикагского блюза прозвучат композиции\r\
     \nв стилях: ФАНК, СВИНГ, РОК-н-РОЛЛ, РУМБА."
+  extra_bands:
+  - id: 577
+    name: Best Blues Jam
+    token: best-blues-jam
 - id: 26415
   date: '2012-03-17'
   time: '22:00'
@@ -489,6 +505,10 @@
   club_name: Кафе Блюз
   club_token: cafe-blues
   price: бесплатный
+  extra_bands:
+  - id: 577
+    name: Best Blues Jam
+    token: best-blues-jam
 - id: 27129
   date: '2012-04-15'
   time: '20:00'
@@ -514,7 +534,10 @@
 - id: 27134
   date: '2012-04-20'
   time: '22:00'
+  band_id: 633
   band_name: Bad Bimbos
+  band_token: bad-bimbos
+  band_name_raw: Bad Bimbos
   club_id: 81
   club_name: Кафе Блюз
   club_token: cafe-blues
@@ -547,6 +570,10 @@
   club_name: Кафе Блюз
   club_token: cafe-blues
   price: бесплатный
+  extra_bands:
+  - id: 577
+    name: Best Blues Jam
+    token: best-blues-jam
 - id: 27138
   date: '2012-04-27'
   time: '23:50'
@@ -1014,7 +1041,10 @@
 - id: 29103
   date: '2012-08-18'
   time: '22:00'
+  band_id: 633
   band_name: Bad Bimbos
+  band_token: bad-bimbos
+  band_name_raw: Bad Bimbos
   club_id: 81
   club_name: Кафе Блюз
   club_token: cafe-blues
@@ -1153,6 +1183,10 @@
   club_name: Кафе Блюз
   club_token: cafe-blues
   price: бесплатно
+  extra_bands:
+  - id: 101
+    name: RawCats'88
+    token: raw-cats-88
 - id: 30408
   date: '2012-10-18'
   time: '21:00'
@@ -1254,6 +1288,10 @@
   club_id: 81
   club_name: Кафе Блюз
   club_token: cafe-blues
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
 - id: 30859
   date: '2012-11-30'
   time: '22:00'
@@ -1332,6 +1370,13 @@
   club_name: Кафе Блюз
   club_token: cafe-blues
   price: бесплатно
+  extra_bands:
+  - id: 81
+    name: Rattlesnakes
+    token: rattlesnakes
+  - id: 603
+    name: Праздник рок-н-ролла в Кафе Блюз
+    token: rock-n-roll-cafe
 - id: 30842
   date: '2012-11-09'
   time: '22:00'
@@ -1348,46 +1393,6 @@
   band_id: 577
   band_name: Best Blues Jam
   band_token: best-blues-jam
-  club_id: 81
-  club_name: Кафе Блюз
-  club_token: cafe-blues
-  price: бесплатно
-- id: 30845
-  date: '2012-10-15'
-  time: '22:00'
-  band_name: Праздник рок-н-ролла в Кафе Блюз с Rattlesnakes
-  club_id: 81
-  club_name: Кафе Блюз
-  club_token: cafe-blues
-  price: бесплатно
-  extra_bands:
-  - id: 603
-    name: Праздник рок-н-ролла в Кафе Блюз
-    token: rock-n-roll-cafe
-  - id: 81
-    name: Rattlesnakes
-    token: rattlesnakes
-- id: 30846
-  date: '2012-10-15'
-  time: '21:00'
-  band_name: Праздник рок-н-ролла в Кафе Блюз с группой Rattlesnakes
-  club_id: 81
-  club_name: Кафе Блюз
-  club_token: cafe-blues
-  price: бесплатно
-  extra_bands:
-  - id: 603
-    name: Праздник рок-н-ролла в Кафе Блюз
-    token: rock-n-roll-cafe
-  - id: 81
-    name: Rattlesnakes
-    token: rattlesnakes
-- id: 30847
-  date: '2012-10-15'
-  time: '21:00'
-  band_id: 603
-  band_name: Праздник рок-н-ролла в Кафе Блюз
-  band_token: rock-n-roll-cafe
   club_id: 81
   club_name: Кафе Блюз
   club_token: cafe-blues
@@ -1652,7 +1657,10 @@
 - id: 31991
   date: '2012-12-21'
   time: '22:00'
+  band_id: 633
   band_name: Bad Bimbos
+  band_token: bad-bimbos
+  band_name_raw: Bad Bimbos
   club_id: 81
   club_name: Кафе Блюз
   club_token: cafe-blues

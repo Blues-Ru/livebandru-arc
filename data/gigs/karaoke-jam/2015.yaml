@@ -6,6 +6,10 @@
   club_name: Караоке Джем
   club_token: karaoke-jam
   price: 1000 рублей
+  extra_bands:
+  - id: 781
+    name: Bob Stroger
+    token: bob-stroger
 - id: 49148
   date: '2015-02-23'
   time: '19:00'
@@ -51,6 +55,9 @@
   - id: 647
     name: Big Daddy Blues
     token: big-daddy-blues
+  - id: 547
+    name: Cleanhead Phil Speat
+    token: cleanhead-phil
 - id: 51472
   date: '2015-05-27'
   time: '20:00'

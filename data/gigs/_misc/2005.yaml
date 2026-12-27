@@ -67,6 +67,10 @@
   band_name: 'Фестиваль: Greyhound Blues, King Biscuit, Dirty Dozen'
   club_name: Планета льда
   city_id: 1
+  extra_bands:
+  - id: 45
+    name: Greyhound
+    token: greyhound
 - id: 4529
   date: '2005-04-01'
   band_id: 7
@@ -110,12 +114,14 @@
   club_name: Релакс /Unplugged Cafe
   city_id: 1
   price: 200р.
+  verified: false
 - id: 4756
   date: '2005-05-26'
   band_name: HOT ROD BAND
   club_name: Unplugged Cafe
   city_id: 1
   price: 150 руб.
+  verified: false
 - id: 4852
   date: '2005-07-01'
   band_id: 27
@@ -142,11 +148,7 @@
   band_name: Apple Jack
   club_name: Койот
   city_id: 1
-- id: 4948
-  date: '2005-08-12'
-  band_name: Apple Jack
-  club_name: Койот
-  city_id: 1
+  verified: false
 - id: 4983
   date: '2005-08-27'
   band_id: 56

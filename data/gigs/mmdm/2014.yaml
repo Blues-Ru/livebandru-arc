@@ -315,6 +315,10 @@
   club_id: 96
   club_name: Московский Международный Дом Музыки
   club_token: mmdm
+  extra_bands:
+  - id: 724
+    name: The Original Blues Brothers
+    token: original-blues-bros
 - id: 45225
   date: '2014-09-26'
   time: '19:00'

@@ -220,6 +220,10 @@
   club_name: Портъ Артуръ
   club_token: port-artur
   price: бесплатный
+  extra_bands:
+  - id: 438
+    name: Ксения Федулова
+    token: ksenia-fedulova
 - id: 70442
   date: '2018-02-24'
   time: '20:00'
@@ -900,6 +904,9 @@
   - id: 497
     name: Ольга Пономарева
     token: olga-ponomareva
+  - id: 496
+    name: Black & White
+    token: black-n-white
 - id: 73751
   date: '2018-08-23'
   time: '20:00'
@@ -1249,7 +1256,10 @@
 - id: 75164
   date: '2018-11-03'
   time: '20:00'
-  band_name: Suvorov 's Blues Band
+  band_id: 399
+  band_name: Suvorov Blues Band
+  band_token: suvorov-blues
+  band_name_raw: Suvorov 's Blues Band
   club_id: 775
   club_name: Портъ Артуръ
   club_token: port-artur

@@ -6,6 +6,7 @@
   club_name: Старый город (Сущевский вал 3/5)
   city_id: 1
   price: бесплатный
+  verified: false
 - id: 1420
   date: '2002-01-31'
   band_id: 26
@@ -50,21 +51,27 @@
   city_id: 1
 - id: 1568
   date: '2002-03-07'
+  band_id: 35
   band_name: Борис Булкин Бэнд
+  band_token: boris-bulkin
+  band_name_raw: Борис Булкин Бэнд
   club_name: Старый город
   city_id: 1
+  verified: false
 - id: 1593
   date: '2002-03-15'
   band_name: фольк-панк-певица Анастасия Головкина
   club_name: ЗЕРКАЛО
   city_id: 1
   price: 30 руб.
+  verified: false
 - id: 1594
   date: '2002-03-15'
   band_name: АНАСТАСИЯ ГОЛОВКИНА (фольк-панк)
   club_name: ЗЕРКАЛО
   city_id: 1
   price: 30 руб.
+  verified: false
 - id: 1607
   date: '2002-03-22'
   band_id: 19
@@ -173,6 +180,7 @@
   club_name: BilleVue, Open Air, Hamburg-Germany
   city_id: 1
   price: бесплатный
+  verified: false
 - id: 1939
   date: '2002-09-21'
   band_id: 26
@@ -186,6 +194,10 @@
   club_name: Нео-Клуб, Варшавка, 27
   city_id: 1
   price: 100 руб.
+  extra_bands:
+  - id: 62
+    name: Ваня Жук & The Juke Band
+    token: vanya-zhuk-the-juke-band
 - id: 1951
   date: '2002-09-28'
   band_id: 38
@@ -221,6 +233,7 @@
   band_token: dr-agranovsky-the-blues-spinners
   club_name: Туннель (Лубянский проезд, д.7)
   city_id: 1
+  verified: false
 - id: 2067
   date: '2002-11-23'
   band_id: 4

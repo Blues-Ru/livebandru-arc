@@ -51,6 +51,10 @@
   club_id: 62
   club_name: Expat
   club_token: expat
+  extra_bands:
+  - id: 43
+    name: Алексей "White" Белов и Удачное Приобретение
+    token: white
 - id: 1971
   date: '2002-10-03'
   band_id: 26

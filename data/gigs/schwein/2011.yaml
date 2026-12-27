@@ -479,6 +479,9 @@
   - id: 164
     name: Михаил Кистанов и Blues'n'Roads
     token: blues-n-roads
+  - id: 438
+    name: Ксения Федулова
+    token: ksenia-fedulova
 - id: 16687
   date: '2011-04-01'
   time: '23:00'
@@ -1571,16 +1574,6 @@
   club_name: Швайн
   club_token: schwein
   price: 500 руб.
-- id: 20953
-  date: '2011-08-05'
-  time: '23:00'
-  band_id: 239
-  band_name: Захар Май
-  band_token: zahar-may
-  club_id: 33
-  club_name: Швайн
-  club_token: schwein
-  price: 500 руб.
 - id: 20954
   date: '2011-08-10'
   time: '19:30'
@@ -1756,14 +1749,6 @@
   - id: 174
     name: Бони Нем
     token: boni-nem
-- id: 22069
-  date: '2011-10-02'
-  time: '22:00'
-  band_name: Колдстрим
-  club_id: 33
-  club_name: Швайн
-  club_token: schwein
-  price: 300 руб.
 - id: 22070
   date: '2011-10-03'
   time: '20:00'
@@ -1951,6 +1936,7 @@
   club_id: 33
   club_name: Швайн
   club_token: schwein
+  price: 300 руб.
 - id: 22869
   date: '2011-11-04'
   time: '23:00'

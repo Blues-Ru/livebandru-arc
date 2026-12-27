@@ -2622,6 +2622,10 @@
   club_id: 598
   club_name: Клуб Алексея Козлова
   club_token: kozlovclub
+  extra_bands:
+  - id: 805
+    name: Scott Henderson
+    token: scott-henderson
 - id: 46465
   date: '2014-10-23'
   time: '20:00'

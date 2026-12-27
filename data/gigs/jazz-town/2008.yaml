@@ -20,6 +20,13 @@
   club_id: 95
   club_name: Jazz Town
   club_token: jazz-town
+  extra_bands:
+  - id: 71
+    name: Арсен Шомахов
+    token: arsen-shomakhov
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 8524
   date: '2008-01-27'
   band_id: 63

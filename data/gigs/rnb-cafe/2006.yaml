@@ -7,18 +7,16 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
-- id: 5538
-  date: '2006-01-10'
-  band_name: Dirty "D" Юрия Каверкина, акустика
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
 - id: 5539
   date: '2006-01-12'
   band_name: Gadjes Band, акустический джаз и блюз
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 64
+    name: Gadjes Band
+    token: gadjes-band
 - id: 5540
   date: '2006-01-13'
   band_id: 20
@@ -57,18 +55,26 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
 - id: 5545
   date: '2006-01-18'
   band_name: Михаил Мишурис и Евгений Немов, акустика
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
-- id: 5546
-  date: '2006-01-19'
-  band_name: Dirty "D" Юрия Каверкина, акустика
-  club_id: 74
-  club_name: Ритм Блюз Кафе
-  club_token: rnb-cafe
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 5547
   date: '2006-01-20'
   band_id: 13
@@ -79,7 +85,10 @@
   club_token: rnb-cafe
 - id: 5548
   date: '2006-01-21'
+  band_id: 61
   band_name: 26 Герц
+  band_token: 26herz
+  band_name_raw: 26 Герц
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -96,6 +105,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 5552
   date: '2006-01-25'
   band_id: 56
@@ -110,6 +123,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 64
+    name: Gadjes Band
+    token: gadjes-band
 - id: 5554
   date: '2006-01-27'
   band_id: 22
@@ -133,6 +150,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 66
+    name: Егор Майоров и Сергей Виноградов
+    token: egor-majorov-i-sergej-vinogradov
 - id: 5586
   date: '2006-01-10'
   band_id: 58
@@ -163,6 +184,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 5650
   date: '2006-01-31'
   band_name: '"Майор Виноградов", дуэт, акустика'
@@ -176,12 +204,20 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 64
+    name: Gadjes Band
+    token: gadjes-band
 - id: 5652
   date: '2006-02-02'
   band_name: Dirty Dozen Юрия Каверкина, акустика
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 5653
   date: '2006-02-03'
   band_id: 38
@@ -225,6 +261,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 64
+    name: Gadjes Band
+    token: gadjes-band
 - id: 5659
   date: '2006-02-09'
   band_name: James Wheeler (Чикаго)
@@ -286,6 +326,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 5730
   date: '2006-02-16'
   band_id: 20
@@ -332,12 +379,20 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 5736
   date: '2006-02-23'
   band_name: Dirty Dozen Юрия Каверкина
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 5737
   date: '2006-02-24'
   band_id: 22
@@ -353,6 +408,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: '500'
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 818
+    name: Keith Dunn
+    token: keith-dunn
 - id: 5740
   date: '2006-02-26'
   band_name: Открытый Блюзовый Джем, 19.00
@@ -367,6 +429,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 5742
   date: '2006-02-28'
   band_name: '"Майор Виноградов", акустика'
@@ -380,12 +449,20 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 5779
   date: '2006-03-02'
   band_name: Gadjes Band, акустика, джаз, блюз
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 64
+    name: Gadjes Band
+    token: gadjes-band
 - id: 5780
   date: '2006-03-03'
   band_id: 60
@@ -428,7 +505,10 @@
   price: бесплатный
 - id: 5840
   date: '2006-03-07'
-  band_name: RawCats`88
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: RawCats`88
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -450,7 +530,10 @@
   club_token: rnb-cafe
 - id: 5843
   date: '2006-03-11'
+  band_id: 61
   band_name: 26 Герц
+  band_token: 26herz
+  band_name_raw: 26 Герц
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -491,6 +574,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 81
+    name: Rattlesnakes
+    token: rattlesnakes
 - id: 5851
   date: '2006-03-19'
   band_name: Открытый Блюзовый Джем, 18.00
@@ -512,12 +599,23 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 5854
   date: '2006-03-23'
   band_name: Gadjes Band, джаз-квартет
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 64
+    name: Gadjes Band
+    token: gadjes-band
 - id: 5855
   date: '2006-03-25'
   band_id: 22
@@ -533,6 +631,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 5857
   date: '2006-03-28'
   band_name: Егор Майоров и Сергей Виноградов, акустика
@@ -540,6 +645,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 66
+    name: Егор Майоров и Сергей Виноградов
+    token: egor-majorov-i-sergej-vinogradov
 - id: 5858
   date: '2006-03-29'
   band_id: 56
@@ -571,6 +680,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: '400'
+  extra_bands:
+  - id: 103
+    name: Eirik Bergene
+    token: eirik-bergene
 - id: 5869
   date: '2006-03-17'
   band_name: '*****Eirik Bergene & Tommy Kristiansen with Junior Watson'
@@ -578,6 +691,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 500 руб.
+  extra_bands:
+  - id: 103
+    name: Eirik Bergene
+    token: eirik-bergene
+  - id: 816
+    name: Junior Watson
+    token: junior-watson
 - id: 5870
   date: '2006-03-26'
   band_name: Открытый блюзовый Джем, 18.00
@@ -605,6 +725,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 5905
   date: '2006-04-03'
   band_id: 19
@@ -640,7 +764,10 @@
   club_token: rnb-cafe
 - id: 5909
   date: '2006-04-08'
+  band_id: 61
   band_name: 26 Герц
+  band_token: 26herz
+  band_name_raw: 26 Герц
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -667,6 +794,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 66
+    name: Егор Майоров и Сергей Виноградов
+    token: egor-majorov-i-sergej-vinogradov
 - id: 5913
   date: '2006-04-12'
   band_id: 55
@@ -730,6 +861,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: '500'
+  extra_bands:
+  - id: 787
+    name: Lurrie Bell
+    token: lurrie-bell
 - id: 5921
   date: '2006-04-20'
   band_name: '*****Lurrie Bell, Чикаго, США'
@@ -737,6 +872,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: '500'
+  extra_bands:
+  - id: 787
+    name: Lurrie Bell
+    token: lurrie-bell
 - id: 5922
   date: '2006-04-21'
   band_name: '*****Lurrie Bell, Чикаго, США'
@@ -744,6 +883,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: '500'
+  extra_bands:
+  - id: 787
+    name: Lurrie Bell
+    token: lurrie-bell
 - id: 5923
   date: '2006-04-22'
   band_id: 22
@@ -766,6 +909,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 6022
   date: '2006-04-26'
   band_id: 46
@@ -781,9 +931,16 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 6024
   date: '2006-04-27'
+  band_id: 64
   band_name: Gadjes Band
+  band_token: gadjes-band
+  band_name_raw: Gadjes Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -801,12 +958,23 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 6027
   date: '2006-05-10'
   band_name: Михаил Мишурис и Евгений Немов, дуэт
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 6028
   date: '2006-05-11'
   band_id: 40
@@ -829,6 +997,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 66
+    name: Егор Майоров и Сергей Виноградов
+    token: egor-majorov-i-sergej-vinogradov
 - id: 6031
   date: '2006-05-14'
   band_name: Открытый Блюзовый Джем, 18.00
@@ -851,9 +1023,16 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 6034
   date: '2006-05-17'
+  band_id: 64
   band_name: Gadjes Band
+  band_token: gadjes-band
+  band_name_raw: Gadjes Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -865,7 +1044,10 @@
   club_token: rnb-cafe
 - id: 6036
   date: '2006-05-19'
+  band_id: 53
   band_name: Soul Mate
+  band_token: soulmate
+  band_name_raw: Soul Mate
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -897,6 +1079,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 6041
   date: '2006-05-24'
   band_id: 56
@@ -957,9 +1143,19 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 6134
   date: '2006-06-07'
-  band_name: Jumping Cats
+  band_id: 46
+  band_name: The Jumping Cats
+  band_token: jumping-cats
+  band_name_raw: Jumping Cats
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -979,7 +1175,10 @@
   club_token: rnb-cafe
 - id: 6137
   date: '2006-06-10'
+  band_id: 61
   band_name: 26 Герц
+  band_token: 26herz
+  band_name_raw: 26 Герц
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1005,9 +1204,16 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 6141
   date: '2006-06-15'
+  band_id: 64
   band_name: Gadjes Band
+  band_token: gadjes-band
+  band_name_raw: Gadjes Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1041,12 +1247,23 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 6146
   date: '2006-06-21'
   band_name: Dirty "D" Юрия Каверкина
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 6147
   date: '2006-06-22'
   band_id: 38
@@ -1057,7 +1274,10 @@
   club_token: rnb-cafe
 - id: 6148
   date: '2006-05-26'
-  band_name: RawCats`88
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: RawCats`88
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1067,6 +1287,13 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 6151
   date: '2006-05-28'
   band_name: Открытый Блюзовый Джем, 18.00
@@ -1089,12 +1316,20 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 66
+    name: Егор Майоров и Сергей Виноградов
+    token: egor-majorov-i-sergej-vinogradov
 - id: 6154
   date: '2006-05-31'
   band_name: Вадим Иващенко и Павел Зибров, акустика
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 6205
   date: '2006-06-13'
   band_name: '***Brian Templeton And Enrico Crivellaro Band'
@@ -1102,6 +1337,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: '500'
+  extra_bands:
+  - id: 792
+    name: Enrico Crivellaro
+    token: enrico-crivellaro
+  - id: 793
+    name: Brian Templeton
+    token: brian-templeton
 - id: 6207
   date: '2006-06-17'
   band_name: King Size Омара Итковици
@@ -1122,9 +1364,16 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 780
+    name: Kid Andersen
+    token: kid-andersen
 - id: 6213
   date: '2006-06-29'
-  band_name: Kid Andersen & The Rock Awhile Band
+  band_id: 780
+  band_name: Kid Andersen
+  band_token: kid-andersen
+  band_name_raw: Kid Andersen & The Rock Awhile Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1142,6 +1391,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 6231
   date: '2006-06-25'
   band_name: Открытый Блюзовый Джем, 18.00
@@ -1165,15 +1418,25 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 66
+    name: Егор Майоров и Сергей Виноградов
+    token: egor-majorov-i-sergej-vinogradov
 - id: 6234
   date: '2006-06-30'
-  band_name: Rattle Snakes
+  band_id: 81
+  band_name: Rattlesnakes
+  band_token: rattlesnakes
+  band_name_raw: Rattle Snakes
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
 - id: 6235
   date: '2006-07-01'
-  band_name: 'Gadjes Band '
+  band_id: 64
+  band_name: Gadjes Band
+  band_token: gadjes-band
+  band_name_raw: 'Gadjes Band '
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1199,12 +1462,20 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 6239
   date: '2006-07-05'
   band_name: Егор Майоров и Сергей Виноградов, акустика
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 66
+    name: Егор Майоров и Сергей Виноградов
+    token: egor-majorov-i-sergej-vinogradov
 - id: 6240
   date: '2006-07-06'
   band_name: 'Азартная игра '
@@ -1249,15 +1520,25 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 6246
   date: '2006-07-12'
+  band_id: 64
   band_name: Gadjes Band
+  band_token: gadjes-band
+  band_name_raw: Gadjes Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
 - id: 6247
   date: '2006-07-13'
-  band_name: RawCats`88
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: RawCats`88
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1270,7 +1551,10 @@
   price: '500'
 - id: 6249
   date: '2006-07-15'
+  band_id: 61
   band_name: 26 Герц
+  band_token: 26herz
+  band_name_raw: 26 Герц
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1296,12 +1580,23 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 6253
   date: '2006-07-20'
   band_name: Dirty "D" Юрия Каверкина
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 6254
   date: '2006-07-21'
   band_id: 13
@@ -1341,6 +1636,13 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 6342
   date: '2006-07-26'
   band_id: 56
@@ -1367,7 +1669,10 @@
   club_token: rnb-cafe
 - id: 6345
   date: '2006-07-29'
-  band_name: Вадим Иващенко и Bone Shakers
+  band_id: 63
+  band_name: Вадим Иващенко и The Boneshakers
+  band_token: ivaschenko
+  band_name_raw: Вадим Иващенко и Bone Shakers
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1380,7 +1685,10 @@
   price: бесплатный
 - id: 6347
   date: '2006-07-31'
+  band_id: 66
   band_name: Егор Майоров и Сергей Виноградов
+  band_token: egor-majorov-i-sergej-vinogradov
+  band_name_raw: Егор Майоров и Сергей Виноградов
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1391,6 +1699,13 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 6349
   date: '2006-08-02'
   band_id: 58
@@ -1438,7 +1753,10 @@
   price: бесплатный
 - id: 6355
   date: '2006-08-08'
+  band_id: 66
   band_name: Егор Майоров и Сергей Виноградов
+  band_token: egor-majorov-i-sergej-vinogradov
+  band_name_raw: Егор Майоров и Сергей Виноградов
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1448,9 +1766,16 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 6357
   date: '2006-08-10'
+  band_id: 64
   band_name: Gadjes Band
+  band_token: gadjes-band
+  band_name_raw: Gadjes Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1464,7 +1789,10 @@
   club_token: rnb-cafe
 - id: 6359
   date: '2006-08-12'
-  band_name: RawCats`88
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: RawCats`88
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1490,6 +1818,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 6363
   date: '2006-08-16'
   band_id: 56
@@ -1512,6 +1844,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 6366
   date: '2006-08-20'
   band_name: ' Open Blues Jam, 18.00'
@@ -1533,6 +1869,13 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 6369
   date: '2006-08-23'
   band_name: '***Petrovitch-HarmonikaMan & the HotRod Band'
@@ -1546,6 +1889,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 6438
   date: '2006-08-25'
   band_id: 1
@@ -1560,6 +1907,10 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 88
+    name: Omar Itcovici & The Kingsize
+    token: omar
 - id: 6440
   date: '2006-08-27'
   band_name: Open Blues Jam, 18.00
@@ -1582,9 +1933,16 @@
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 6443
   date: '2006-08-31'
+  band_id: 64
   band_name: Gadjes Band
+  band_token: gadjes-band
+  band_name_raw: Gadjes Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1625,6 +1983,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 6502
   date: '2006-09-06'
   band_name: Bob Stroger (USA,Chicago) / Daniel Ruffo & Omar Itkovici (Argentina)
@@ -1632,6 +1994,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 500 руб.
+  extra_bands:
+  - id: 781
+    name: Bob Stroger
+    token: bob-stroger
 - id: 6503
   date: '2006-09-07'
   band_name: Bob Stroger (USA,Chicago) / Daniel Ruffo & Omar Itkovici (Argentina)
@@ -1639,6 +2005,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 500 руб.
+  extra_bands:
+  - id: 781
+    name: Bob Stroger
+    token: bob-stroger
 - id: 6504
   date: '2006-09-08'
   band_name: Bob Stroger (USA,Chicago) / Daniel Ruffo & Omar Itkovici (Argentina)
@@ -1646,6 +2016,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 600 руб.
+  extra_bands:
+  - id: 781
+    name: Bob Stroger
+    token: bob-stroger
 - id: 6505
   date: '2006-09-09'
   band_id: 55
@@ -1680,14 +2054,20 @@
   price: бесплатный
 - id: 6509
   date: '2006-09-12'
+  band_id: 66
   band_name: Егор Майоров и Сергей Виноградов
+  band_token: egor-majorov-i-sergej-vinogradov
+  band_name_raw: Егор Майоров и Сергей Виноградов
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
 - id: 6510
   date: '2006-09-13'
+  band_id: 64
   band_name: Gadjes Band
+  band_token: gadjes-band
+  band_name_raw: Gadjes Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1733,6 +2113,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 6516
   date: '2006-09-20'
   band_name: Михаил Мишурис и Евгений Немов
@@ -1740,6 +2124,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 6517
   date: '2006-09-21'
   band_id: 60
@@ -1774,7 +2165,10 @@
   price: бесплатный
 - id: 6521
   date: '2006-09-25'
-  band_name: 'Егор Майоров и Сергей Виноградов '
+  band_id: 66
+  band_name: Егор Майоров и Сергей Виноградов
+  band_token: egor-majorov-i-sergej-vinogradov
+  band_name_raw: 'Егор Майоров и Сергей Виноградов '
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1786,9 +2180,16 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 6523
   date: '2006-09-27'
-  band_name: 'Rockin''Dad '
+  band_id: 70
+  band_name: Rockin' Dad
+  band_token: rockindad
+  band_name_raw: 'Rockin''Dad '
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1819,6 +2220,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
 - id: 6527
   date: '2006-10-01'
   band_name: 'Открытый блюзовый Джем, 18.00 '
@@ -1855,7 +2260,10 @@
   price: бесплатный
 - id: 6599
   date: '2006-10-03'
+  band_id: 66
   band_name: Егор Майоров и Сергей Виноградов
+  band_token: egor-majorov-i-sergej-vinogradov
+  band_name_raw: Егор Майоров и Сергей Виноградов
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1883,7 +2291,10 @@
   price: 200 руб.
 - id: 6603
   date: '2006-10-07'
-  band_name: Rattle Snakes
+  band_id: 81
+  band_name: Rattlesnakes
+  band_token: rattlesnakes
+  band_name_raw: Rattle Snakes
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1902,9 +2313,16 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 6606
   date: '2006-10-11'
+  band_id: 64
   band_name: Gadjes Band
+  band_token: gadjes-band
+  band_name_raw: Gadjes Band
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1950,6 +2368,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 6612
   date: '2006-10-17'
   band_name: Вадим Иващенко и Павел Зибров
@@ -1957,6 +2382,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 6613
   date: '2006-10-18'
   band_id: 55
@@ -1982,7 +2411,10 @@
   price: 200 руб.
 - id: 6616
   date: '2006-10-21'
-  band_name: RawCats`88
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: RawCats`88
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2010,6 +2442,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: '500'
+  extra_bands:
+  - id: 71
+    name: Арсен Шомахов
+    token: arsen-shomakhov
+  - id: 120
+    name: Wolf Mail
+    token: wolf-mail
 - id: 6620
   date: '2006-10-26'
   band_name: '*****Арсен Шомахов представляет: Wolf Mail (USA)'
@@ -2017,6 +2456,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: '500'
+  extra_bands:
+  - id: 71
+    name: Арсен Шомахов
+    token: arsen-shomakhov
+  - id: 120
+    name: Wolf Mail
+    token: wolf-mail
 - id: 6621
   date: '2006-10-27'
   band_id: 13
@@ -2058,9 +2504,19 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 6673
   date: '2006-11-01'
-  band_name: Rockin`Dad
+  band_id: 70
+  band_name: Rockin' Dad
+  band_token: rockindad
+  band_name_raw: Rockin`Dad
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2102,6 +2558,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 6679
   date: '2006-11-07'
   band_name: Владимир Кораблин и Илья Гиверц, акустический блюз
@@ -2173,6 +2636,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: '500'
+  extra_bands:
+  - id: 783
+    name: Mitch Kashmar
+    token: mitch-kashmar
 - id: 6688
   date: '2006-11-16'
   band_id: 65
@@ -2189,6 +2656,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: '600'
+  extra_bands:
+  - id: 783
+    name: Mitch Kashmar
+    token: mitch-kashmar
 - id: 6690
   date: '2006-11-18'
   band_name: '*****The Silvertones (Германия)'
@@ -2255,6 +2726,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
+  extra_bands:
+  - id: 74
+    name: Old Fashion Blues Project
+    token: old-fashion
 - id: 6807
   date: '2006-11-26'
   band_name: Открытый Блюзовый Джем, 18,00
@@ -2278,6 +2753,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
+  extra_bands:
+  - id: 66
+    name: Егор Майоров и Сергей Виноградов
+    token: egor-majorov-i-sergej-vinogradov
 - id: 6810
   date: '2006-11-29'
   band_id: 55
@@ -2342,6 +2821,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
+  extra_bands:
+  - id: 64
+    name: Gadjes Band
+    token: gadjes-band
 - id: 6867
   date: '2006-12-07'
   band_name: '*****Omar Itcovici и Dr. Аграновский представляют: Eddie C. Campbell
@@ -2350,6 +2833,16 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: '500'
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 88
+    name: Omar Itcovici & The Kingsize
+    token: omar
+  - id: 819
+    name: Eddie C. Campbell
+    token: eddie-c-campbell
 - id: 6868
   date: '2006-12-08'
   band_name: '*****Omar Itcovici и Dr. Аграновский представляют: Eddie C. Campbell
@@ -2358,6 +2851,16 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: '600'
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 88
+    name: Omar Itcovici & The Kingsize
+    token: omar
+  - id: 819
+    name: Eddie C. Campbell
+    token: eddie-c-campbell
 - id: 6869
   date: '2006-12-09'
   band_name: '*****Omar Itcovici и Dr. Аграновский представляют: Eddie C. Campbell
@@ -2366,6 +2869,16 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: '600'
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 88
+    name: Omar Itcovici & The Kingsize
+    token: omar
+  - id: 819
+    name: Eddie C. Campbell
+    token: eddie-c-campbell
 - id: 6870
   date: '2006-12-10'
   band_name: 'Открытый Блюзовый Джем, 18,00 '
@@ -2396,6 +2909,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
+  extra_bands:
+  - id: 250
+    name: Cpt.Nemoff Blues Trio
+    token: evgeny-nemov
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 6935
   date: '2006-12-15'
   band_id: 34
@@ -2407,7 +2927,10 @@
   price: '300'
 - id: 6936
   date: '2006-12-16'
+  band_id: 70
   band_name: Rockin' Dad
+  band_token: rockindad
+  band_name_raw: Rockin' Dad
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2426,16 +2949,26 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 66
+    name: Егор Майоров и Сергей Виноградов
+    token: egor-majorov-i-sergej-vinogradov
 - id: 6944
   date: '2006-12-19'
-  band_name: Вадим Иващенко и Bone Shakers
+  band_id: 63
+  band_name: Вадим Иващенко и The Boneshakers
+  band_token: ivaschenko
+  band_name_raw: Вадим Иващенко и Bone Shakers
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 200 руб.
 - id: 6945
   date: '2006-12-23'
-  band_name: Rawcats`88
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: Rawcats`88
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe

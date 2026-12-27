@@ -1,6 +1,9 @@
 - id: 8732
   date: '2008-03-07'
+  band_id: 103
   band_name: Eirik Bergene
+  band_token: eirik-bergene
+  band_name_raw: Eirik Bergene
   club_id: 113
   club_name: Money Honey
   club_token: money-honey
@@ -20,3 +23,10 @@
   club_name: Money Honey
   club_token: money-honey
   price: 250 руб.
+  extra_bands:
+  - id: 49
+    name: Chill Out
+    token: chill-out
+  - id: 103
+    name: Eirik Bergene
+    token: eirik-bergene

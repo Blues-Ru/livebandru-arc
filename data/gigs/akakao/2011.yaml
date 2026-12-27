@@ -18,6 +18,10 @@
   club_name: Акакао
   club_token: akakao
   price: бесплатный
+  extra_bands:
+  - id: 497
+    name: Ольга Пономарева
+    token: olga-ponomareva
 - id: 17079
   date: '2011-03-24'
   time: '20:00'
@@ -37,6 +41,10 @@
   club_name: Акакао
   club_token: akakao
   price: 200 руб.
+  extra_bands:
+  - id: 91
+    name: Dynamic James
+    token: dynamic-james
 - id: 17725
   date: '2011-04-14'
   time: '20:00'

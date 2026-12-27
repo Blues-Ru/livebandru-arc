@@ -4,12 +4,20 @@
   club_id: 37
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
+  extra_bands:
+  - id: 49
+    name: Chill Out
+    token: chill-out
 - id: 8613
   date: '2008-02-22'
   band_name: The Chill Out Blues Band
   club_id: 37
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
+  extra_bands:
+  - id: 49
+    name: Chill Out
+    token: chill-out
 - id: 8791
   date: '2008-03-14'
   band_id: 49

@@ -23,19 +23,28 @@
   club_token: poslednie-dengi
 - id: 2261
   date: '2003-03-10'
+  band_id: 41
   band_name: Lonesome Blues Band
+  band_token: lonesome-blues-band
+  band_name_raw: Lonesome Blues Band
   club_id: 63
   club_name: Последние деньги
   club_token: poslednie-dengi
 - id: 2262
   date: '2003-03-17'
+  band_id: 41
   band_name: Lonesome Blues Band
+  band_token: lonesome-blues-band
+  band_name_raw: Lonesome Blues Band
   club_id: 63
   club_name: Последние деньги
   club_token: poslednie-dengi
 - id: 2263
   date: '2003-03-24'
+  band_id: 41
   band_name: Lonesome Blues Band
+  band_token: lonesome-blues-band
+  band_name_raw: Lonesome Blues Band
   club_id: 63
   club_name: Последние деньги
   club_token: poslednie-dengi
@@ -102,6 +111,7 @@
   club_name: Последние деньги
   club_token: poslednie-dengi
   price: 100 руб.
+  verified: false
 - id: 2464
   date: '2003-06-15'
   band_name: Тамара кожекина и Boogie Chillen
@@ -109,6 +119,7 @@
   club_name: Последние деньги
   club_token: poslednie-dengi
   price: 100 руб.
+  verified: false
 - id: 2461
   date: '2003-06-26'
   band_id: 13
@@ -127,7 +138,10 @@
   club_token: poslednie-dengi
 - id: 2516
   date: '2003-08-06'
+  band_id: 52
   band_name: Blues Doctors
+  band_token: blues-doctors
+  band_name_raw: Blues Doctors
   club_id: 63
   club_name: Последние деньги
   club_token: poslednie-dengi
@@ -145,6 +159,10 @@
   club_id: 63
   club_name: Последние деньги
   club_token: poslednie-dengi
+  extra_bands:
+  - id: 52
+    name: Blues Doctors
+    token: blues-doctors
 - id: 2624
   date: '2003-09-25'
   band_id: 26

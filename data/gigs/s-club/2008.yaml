@@ -79,6 +79,10 @@
   club_name: S-Club
   club_token: s-club
   price: 100 руб.
+  extra_bands:
+  - id: 430
+    name: The Blues Alligators
+    token: blues-alligators
 - id: 9391
   date: '2008-09-28'
   band_name: Большой блюзовый вечер с Львом Торским
@@ -98,3 +102,7 @@
   club_id: 105
   club_name: S-Club
   club_token: s-club
+  extra_bands:
+  - id: 430
+    name: The Blues Alligators
+    token: blues-alligators

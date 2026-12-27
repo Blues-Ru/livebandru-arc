@@ -179,68 +179,6 @@
   club_id: 100
   club_name: Союз Композиторов
   club_token: ucclub
-- id: 62144
-  date: '2017-01-01'
-  time: '20:30'
-  band_id: 162
-  band_name: Esh
-  band_token: esh
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-- id: 62147
-  date: '2017-01-05'
-  time: '20:30'
-  band_name: Катерина Балыкбаева
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-- id: 62149
-  date: '2017-01-07'
-  time: '20:30'
-  band_name: Алла Рид
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-- id: 62150
-  date: '2017-01-08'
-  time: '20:30'
-  band_name: The Kikipickles
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-- id: 62152
-  date: '2017-01-11'
-  time: '20:30'
-  band_name: Seven/Eight Band
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-- id: 62160
-  date: '2017-01-22'
-  time: '20:30'
-  band_name: Classy Jazz Олега Матвеева  и Дарья Дари
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-- id: 62166
-  date: '2017-01-29'
-  time: '20:30'
-  band_name: Ольга Олейникова. Reflections Duo
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-  extra_bands:
-  - id: 595
-    name: Ольга Олейникова
-    token: olga-oleynikova
-- id: 62167
-  date: '2017-01-31'
-  time: '20:30'
-  band_name: Григорий Зайцев Бэнд и Марианна Савон
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
 - id: 62103
   date: '2017-01-03'
   time: '20:30'
@@ -291,138 +229,9 @@
   - id: 595
     name: Ольга Олейникова
     token: olga-oleynikova
-- id: 62145
-  date: '2017-01-03'
-  time: '20:30'
-  band_id: 125
-  band_name: Jazz Sisters
-  band_token: jazz-sisters
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-- id: 62146
-  date: '2017-01-04'
-  time: '20:30'
-  band_id: 128
-  band_name: Cigar Hall
-  band_token: cigar-hall
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-- id: 62148
-  date: '2017-01-06'
-  time: '20:30'
-  band_name: The Beatles глазами звезд московского блюза. Проект Левана Ломидзе и
-    Blues Cousins
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-  extra_bands:
-  - id: 1
-    name: Blues Cousins
-    token: blues-cousins
-- id: 62151
-  date: '2017-01-10'
-  time: '20:30'
-  band_name: Chicago Groove
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-- id: 62153
-  date: '2017-01-12'
-  time: '20:30'
-  band_name: Фредерик Белинский
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-- id: 62154
-  date: '2017-01-13'
-  time: '20:30'
-  band_id: 15
-  band_name: Modern Blues Band
-  band_token: modern-blues-band
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-- id: 62155
-  date: '2017-01-14'
-  time: '20:30'
-  band_id: 632
-  band_name: Real Jam
-  band_token: real-jam
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-- id: 62156
-  date: '2017-01-15'
-  time: '20:30'
-  band_name: Вейланд Родд
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-- id: 62157
-  date: '2017-01-17'
-  time: '20:30'
-  band_name: '"Фрэнк Синатра. Коррида любви". Музыкально-драматический спектакль к
-    100-летию Фрэнка Синатры'
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-- id: 62158
-  date: '2017-01-20'
-  time: '20:30'
-  band_id: 368
-  band_name: Трио Даниила Крамера
-  band_token: daniel-kramer
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-- id: 62159
-  date: '2017-01-21'
-  time: '20:30'
-  band_id: 327
-  band_name: Софи Окран
-  band_token: sofi-okran
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-- id: 62161
-  date: '2017-01-24'
-  time: '20:30'
-  band_name: Nataly Kozlova Funk Corporation
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-- id: 62162
-  date: '2017-01-25'
-  time: '20:30'
-  band_name: Анна Королёва с программой "Song for Sax"
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-- id: 62163
-  date: '2017-01-26'
-  time: '20:30'
-  band_id: 132
-  band_name: Сергей Манукян
-  band_token: manukyan
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-- id: 62164
-  date: '2017-01-27'
-  time: '20:30'
-  band_name: Сергей Галанин и СерьГа
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
-- id: 62165
-  date: '2017-01-28'
-  time: '20:30'
-  band_name: Che Guevara Jazz
-  club_id: 100
-  club_name: Союз Композиторов
-  club_token: ucclub
+  - id: 727
+    name: Reflections Duo
+    token: reflections-duo
 - id: 62803
   date: '2017-02-03'
   time: '20:30'
@@ -643,6 +452,10 @@
   club_id: 100
   club_name: Союз Композиторов
   club_token: ucclub
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 63546
   date: '2017-03-03'
   time: '20:30'
@@ -1081,6 +894,10 @@
   club_id: 100
   club_name: Союз Композиторов
   club_token: ucclub
+  extra_bands:
+  - id: 580
+    name: Folkline
+    token: folkline
 - id: 64518
   date: '2017-05-25'
   time: '20:30'

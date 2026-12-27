@@ -82,7 +82,10 @@
   price: 200 руб.
 - id: 8434
   date: '2008-01-11'
+  band_id: 85
   band_name: Старая Гвардия
+  band_token: staraya-guardia
+  band_name_raw: Старая Гвардия
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -146,7 +149,10 @@
   price: 300 руб.
 - id: 8459
   date: '2008-01-19'
-  band_name: Omar Itcovici & the Kingsize
+  band_id: 88
+  band_name: Omar Itcovici & The Kingsize
+  band_token: omar
+  band_name_raw: Omar Itcovici & the Kingsize
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -194,14 +200,20 @@
   price: 300 руб.
 - id: 8465
   date: '2008-01-25'
+  band_id: 61
   band_name: 26 Герц
+  band_token: 26herz
+  band_name_raw: 26 Герц
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
 - id: 8466
   date: '2008-01-26'
-  band_name: Old Fashioned Blues Project
+  band_id: 74
+  band_name: Old Fashion Blues Project
+  band_token: old-fashion
+  band_name_raw: Old Fashioned Blues Project
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -263,35 +275,50 @@
   price: бесплатный
 - id: 8474
   date: '2008-01-18'
-  band_name: Мишурис и сотоварищи - акустика
+  band_id: 72
+  band_name: Мишурис  сотоварищи (акустика)
+  band_token: mishuris-sotovarishchi-akustika
+  band_name_raw: Мишурис и сотоварищи - акустика
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
 - id: 8475
   date: '2008-01-19'
-  band_name: Мишурис и сотоварищи - акустика
+  band_id: 72
+  band_name: Мишурис  сотоварищи (акустика)
+  band_token: mishuris-sotovarishchi-akustika
+  band_name_raw: Мишурис и сотоварищи - акустика
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
 - id: 8476
   date: '2008-01-25'
-  band_name: Мишурис и сотоварищи - акустика
+  band_id: 72
+  band_name: Мишурис  сотоварищи (акустика)
+  band_token: mishuris-sotovarishchi-akustika
+  band_name_raw: Мишурис и сотоварищи - акустика
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
 - id: 8477
   date: '2008-01-26'
-  band_name: Мишурис и сотоварищи - акустика
+  band_id: 72
+  band_name: Мишурис  сотоварищи (акустика)
+  band_token: mishuris-sotovarishchi-akustika
+  band_name_raw: Мишурис и сотоварищи - акустика
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
 - id: 8568
   date: '2008-02-01'
-  band_name: RawCats`88
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: RawCats`88
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -332,7 +359,10 @@
   price: бесплатный
 - id: 8573
   date: '2008-02-06'
-  band_name: Rattle Snakes
+  band_id: 81
+  band_name: Rattlesnakes
+  band_token: rattlesnakes
+  band_name_raw: Rattle Snakes
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -344,6 +374,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 600 руб.
+  extra_bands:
+  - id: 414
+    name: Pera Joe
+    token: pera-joe
 - id: 8575
   date: '2008-02-08'
   band_name: '***Pera Joe Blues Band (Белград)***'
@@ -351,6 +385,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 600 руб.
+  extra_bands:
+  - id: 414
+    name: Pera Joe
+    token: pera-joe
 - id: 8576
   date: '2008-02-09'
   band_name: '***Pera Joe Blues Band (Белград)***'
@@ -358,6 +396,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 600 руб.
+  extra_bands:
+  - id: 414
+    name: Pera Joe
+    token: pera-joe
 - id: 8577
   date: '2008-02-10'
   band_name: 'Открытый Блюзовый Джем, 18.00 '
@@ -624,7 +666,10 @@
   price: бесплатный
 - id: 8664
   date: '2008-03-01'
+  band_id: 85
   band_name: Старая Гвардия
+  band_token: staraya-guardia
+  band_name_raw: Старая Гвардия
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -772,7 +817,10 @@
   price: 300 руб.
 - id: 8682
   date: '2008-03-14'
-  band_name: RawCats`88
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: RawCats`88
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -788,7 +836,10 @@
   price: бесплатный
 - id: 8685
   date: '2008-03-15'
+  band_id: 61
   band_name: 26 Герц
+  band_token: 26herz
+  band_name_raw: 26 Герц
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -965,7 +1016,10 @@
   price: бесплатный
 - id: 8778
   date: '2008-03-29'
-  band_name: Old Fashioned Blues Project (С.Петербург)
+  band_id: 74
+  band_name: Old Fashion Blues Project
+  band_token: old-fashion
+  band_name_raw: Old Fashioned Blues Project (С.Петербург)
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1020,7 +1074,10 @@
   price: 250 руб.
 - id: 8808
   date: '2008-04-03'
-  band_name: Rattle Snakes
+  band_id: 81
+  band_name: Rattlesnakes
+  band_token: rattlesnakes
+  band_name_raw: Rattle Snakes
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1045,7 +1102,10 @@
   price: бесплатный
 - id: 8811
   date: '2008-04-05'
-  band_name: Omar Itcovici & the Kingsize
+  band_id: 88
+  band_name: Omar Itcovici & The Kingsize
+  band_token: omar
+  band_name_raw: Omar Itcovici & the Kingsize
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1099,6 +1159,19 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
+  - id: 595
+    name: Ольга Олейникова
+    token: olga-oleynikova
 - id: 8818
   date: '2008-04-10'
   band_id: 1
@@ -1190,18 +1263,36 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: '700'
+  extra_bands:
+  - id: 88
+    name: Omar Itcovici & The Kingsize
+    token: omar
+  - id: 788
+    name: Carlos del Junco
+    token: carlos-del-junco
 - id: 8842
   date: '2008-04-19'
   band_name: '***Carlos del Junco*** - мастер-класс'
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 788
+    name: Carlos del Junco
+    token: carlos-del-junco
 - id: 8843
   date: '2008-04-19'
   band_name: '***Carlos del Junco*** При поддержке Omar Itcovici & the Kingsize'
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
+  extra_bands:
+  - id: 88
+    name: Omar Itcovici & The Kingsize
+    token: omar
+  - id: 788
+    name: Carlos del Junco
+    token: carlos-del-junco
 - id: 8844
   date: '2008-04-18'
   band_id: 72
@@ -1288,7 +1379,10 @@
   price: 300 руб.
 - id: 8908
   date: '2008-04-25'
-  band_name: Old Fashioned Blues Project
+  band_id: 74
+  band_name: Old Fashion Blues Project
+  band_token: old-fashion
+  band_name_raw: Old Fashioned Blues Project
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1347,14 +1441,20 @@
   price: 300 руб.
 - id: 8920
   date: '2008-05-01'
-  band_name: Omar Itcovici & the Kingsize
+  band_id: 88
+  band_name: Omar Itcovici & The Kingsize
+  band_token: omar
+  band_name_raw: Omar Itcovici & the Kingsize
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
 - id: 8921
   date: '2008-05-02'
-  band_name: RawCats`88
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: RawCats`88
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1464,14 +1564,20 @@
   price: 300 руб.
 - id: 8935
   date: '2008-05-16'
-  band_name: '"Старая Гвардия"'
+  band_id: 85
+  band_name: Старая Гвардия
+  band_token: staraya-guardia
+  band_name_raw: '"Старая Гвардия"'
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
 - id: 8936
   date: '2008-05-17'
+  band_id: 61
   band_name: 26 Герц
+  band_token: 26herz
+  band_name_raw: 26 Герц
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1517,6 +1623,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 90
+    name: The Aftermath
+    token: aftermath
+  - id: 19
+    name: Dr. Nick
+    token: dr-nick
 - id: 9012
   date: '2008-05-20'
   band_id: 46
@@ -1754,7 +1867,10 @@
   price: 250 руб.
 - id: 9057
   date: '2008-06-19'
-  band_name: Rattle Snakes
+  band_id: 81
+  band_name: Rattlesnakes
+  band_token: rattlesnakes
+  band_name_raw: Rattle Snakes
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1869,6 +1985,16 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 9128
   date: '2008-06-26'
   band_id: 15
@@ -1957,7 +2083,10 @@
   price: 300 руб.
 - id: 9138
   date: '2008-07-05'
-  band_name: '"Старая Гвардия"'
+  band_id: 85
+  band_name: Старая Гвардия
+  band_token: staraya-guardia
+  band_name_raw: '"Старая Гвардия"'
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1971,7 +2100,10 @@
   price: бесплатный
 - id: 9140
   date: '2008-07-07'
-  band_name: 'The Aftermath '
+  band_id: 90
+  band_name: The Aftermath
+  band_token: aftermath
+  band_name_raw: 'The Aftermath '
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -1993,6 +2125,16 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 9143
   date: '2008-07-10'
   band_id: 63
@@ -2004,7 +2146,10 @@
   price: 300 руб.
 - id: 9144
   date: '2008-07-11'
-  band_name: RawCats`88
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: RawCats`88
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2068,6 +2213,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 9155
   date: '2008-07-05'
   band_name: Слава Деренчук(Swing Gitane) и компания! Акустика
@@ -2167,6 +2316,19 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
+  - id: 595
+    name: Ольга Олейникова
+    token: olga-oleynikova
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 9217
   date: '2008-07-24'
   band_name: Кукуруза
@@ -2176,7 +2338,10 @@
   price: 300 руб.
 - id: 9218
   date: '2008-07-25'
-  band_name: Omar Itcovici & King Size
+  band_id: 88
+  band_name: Omar Itcovici & The Kingsize
+  band_token: omar
+  band_name_raw: Omar Itcovici & King Size
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2192,7 +2357,10 @@
   price: бесплатный
 - id: 9220
   date: '2008-07-26'
-  band_name: Chill Out (C. Петербург)
+  band_id: 49
+  band_name: Chill Out
+  band_token: chill-out
+  band_name_raw: Chill Out (C. Петербург)
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2240,7 +2408,10 @@
   price: 300 руб.
 - id: 9230
   date: '2008-08-01'
+  band_id: 61
   band_name: 26 Герц
+  band_token: 26herz
+  band_name_raw: 26 Герц
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2357,6 +2528,19 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
+  - id: 122
+    name: Алена Иванова и MC-Band
+    token: mc-band
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 9244
   date: '2008-08-14'
   band_name: '***Washing Mashine Оксаны Кочубей'
@@ -2423,6 +2607,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 9288
   date: '2008-08-16'
   band_name: Jazz Sisters
@@ -2437,6 +2625,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 9290
   date: '2008-08-17'
   band_name: 'Открытый Блюзовый Джем, 18.00 '
@@ -2470,6 +2662,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 250 руб.
+  extra_bands:
+  - id: 86
+    name: Dans Ramblers
+    token: dans-ramblers
 - id: 9294
   date: '2008-08-21'
   band_name: Rattle Snakes - Лучший отечественный Рокабилли!!!
@@ -2477,6 +2673,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 81
+    name: Rattlesnakes
+    token: rattlesnakes
 - id: 9295
   date: '2008-08-22'
   band_name: '*** Eirik Bergene (Norway) & Chill Out Blues Band (СПб)'
@@ -2484,6 +2684,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 49
+    name: Chill Out
+    token: chill-out
+  - id: 103
+    name: Eirik Bergene
+    token: eirik-bergene
 - id: 9296
   date: '2008-08-22'
   band_name: Вячеслав Деренчук и Ко, акустика
@@ -2498,6 +2705,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 9298
   date: '2008-08-24'
   band_name: Открытый Блюзовый Джем, 18.00
@@ -2531,6 +2742,19 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
+  - id: 595
+    name: Ольга Олейникова
+    token: olga-oleynikova
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
 - id: 9302
   date: '2008-08-29'
   band_id: 74
@@ -2551,7 +2775,10 @@
   price: бесплатный
 - id: 9304
   date: '2008-08-30'
+  band_id: 85
   band_name: Старая Гвардия
+  band_token: staraya-guardia
+  band_name_raw: Старая Гвардия
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2643,7 +2870,10 @@
   price: 300 руб.
 - id: 9328
   date: '2008-09-06'
-  band_name: RawCats`88
+  band_id: 101
+  band_name: RawCats'88
+  band_token: raw-cats-88
+  band_name_raw: RawCats`88
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2698,7 +2928,10 @@
   price: 300 руб.
 - id: 9335
   date: '2008-09-12'
+  band_id: 53
   band_name: Soul Mate
+  band_token: soulmate
+  band_name_raw: Soul Mate
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2785,6 +3018,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 9346
   date: '2008-09-21'
   band_name: 'Открытый Блюзовый Джем, 18.00 '
@@ -2872,6 +3109,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 250 руб.
+  extra_bands:
+  - id: 501
+    name: Joakim Tinderholt
+    token: joakim-tinderholt
+  - id: 46
+    name: The Jumping Cats
+    token: jumping-cats
 - id: 9380
   date: '2008-10-23'
   band_id: 70
@@ -2904,6 +3148,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 81
+    name: Rattlesnakes
+    token: rattlesnakes
 - id: 9402
   date: '2008-10-03'
   band_id: 74
@@ -2924,7 +3172,10 @@
   price: бесплатный
 - id: 9404
   date: '2008-10-04'
-  band_name: Omar Itcovici & the Kingsize
+  band_id: 88
+  band_name: Omar Itcovici & The Kingsize
+  band_token: omar
+  band_name_raw: Omar Itcovici & the Kingsize
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -2943,6 +3194,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 224
+    name: Открытый блюзовый джем Дома у Дороги
+    token: roadhouse-jam
 - id: 9407
   date: '2008-10-06'
   band_id: 19
@@ -2969,6 +3224,19 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
+  - id: 595
+    name: Ольга Олейникова
+    token: olga-oleynikova
 - id: 9410
   date: '2008-10-09'
   band_id: 58
@@ -2994,6 +3262,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 9413
   date: '2008-10-11'
   band_name: '***Blue Monday Blues Band***(Австрия)'
@@ -3118,6 +3390,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
 - id: 9511
   date: '2008-10-24'
   band_id: 63
@@ -3190,6 +3469,13 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 600 руб.
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 818
+    name: Keith Dunn
+    token: keith-dunn
 - id: 9532
   date: '2008-10-31'
   band_name: '***RawCats`88 - Празднуем День Рождения Валерия Сеткина-«Индейца»!'
@@ -3197,9 +3483,16 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 400 руб.
+  extra_bands:
+  - id: 101
+    name: RawCats'88
+    token: raw-cats-88
 - id: 9533
   date: '2008-11-01'
+  band_id: 85
   band_name: Старая Гвардия
+  band_token: staraya-guardia
+  band_name_raw: Старая Гвардия
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3254,6 +3547,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 81
+    name: Rattlesnakes
+    token: rattlesnakes
 - id: 9541
   date: '2008-11-07'
   band_id: 18
@@ -3339,6 +3636,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 9574
   date: '2008-11-07'
   band_name: Ночная акустика с Юрием Каверкиным и Ко
@@ -3346,6 +3647,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 9575
   date: '2008-11-08'
   band_name: Swing Gitane, ночная акустика
@@ -3446,6 +3751,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 9661
   date: '2008-11-23'
   band_name: Открытый Блюзовый Джем, 18.00
@@ -3479,6 +3788,16 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 9665
   date: '2008-11-27'
   band_id: 40
@@ -3556,6 +3875,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 500 руб.
+  extra_bands:
+  - id: 414
+    name: Pera Joe
+    token: pera-joe
 - id: 9679
   date: '2008-12-05'
   band_name: '***BluesLine*** Н. Тагил'
@@ -3563,6 +3886,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 400 руб.
+  extra_bands:
+  - id: 156
+    name: Blues Line
+    token: blues-line
 - id: 9680
   date: '2008-12-06'
   band_name: '***Pera Joe Blues Band*** '
@@ -3570,6 +3897,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 500 руб.
+  extra_bands:
+  - id: 414
+    name: Pera Joe
+    token: pera-joe
 - id: 9681
   date: '2008-12-07'
   time: '18:00'
@@ -3606,6 +3937,19 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
+  - id: 595
+    name: Ольга Олейникова
+    token: olga-oleynikova
 - id: 9685
   date: '2008-12-11'
   band_id: 63
@@ -3618,7 +3962,10 @@
 - id: 9696
   date: '2008-12-12'
   time: '21:00'
+  band_id: 85
   band_name: Старая Гвардия
+  band_token: staraya-guardia
+  band_name_raw: Старая Гвардия
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3636,7 +3983,10 @@
 - id: 9698
   date: '2008-12-13'
   time: '21:00'
-  band_name: Omar Itcovici & the Kingsize
+  band_id: 88
+  band_name: Omar Itcovici & The Kingsize
+  band_token: omar
+  band_name_raw: Omar Itcovici & the Kingsize
   club_id: 74
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
@@ -3706,6 +4056,10 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: бесплатный
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 9707
   date: '2008-12-21'
   time: '21:00'
@@ -3743,6 +4097,19 @@
   club_name: Ритм Блюз Кафе
   club_token: rnb-cafe
   price: 300 руб.
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 63
+    name: Вадим Иващенко и The Boneshakers
+    token: ivaschenko
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
+  - id: 122
+    name: Алена Иванова и MC-Band
+    token: mc-band
 - id: 9711
   date: '2008-12-25'
   time: '21:00'

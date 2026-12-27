@@ -284,6 +284,10 @@
   club_id: 48
   club_name: Филармония джазовой музыки
   club_token: jazz-hall
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 69491
   date: '2018-02-15'
   time: '19:00'

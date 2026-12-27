@@ -1840,6 +1840,10 @@
   club_id: 35
   club_name: JFC Jazz Club
   club_token: jfc
+  extra_bands:
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry
 - id: 52958
   date: '2015-08-23'
   time: '20:00'

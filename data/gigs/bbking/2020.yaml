@@ -36,6 +36,9 @@
   - id: 13
     name: Черный Хлеб и д-р Аграновский
     token: agranovsky
+  - id: 26
+    name: Dr. Agranovsky & The Blues Spinners
+    token: dr-agranovsky-the-blues-spinners
 - id: 83746
   date: '2020-02-20'
   time: '20:30'
@@ -116,6 +119,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 18
+    name: Mishouris Blues Band
+    token: mishouris
 - id: 83754
   date: '2020-03-04'
   time: '20:30'
@@ -144,6 +151,10 @@
   club_id: 5
   club_name: B.B.King
   club_token: bbking
+  extra_bands:
+  - id: 97
+    name: Alex Soloviev
+    token: alex-soloviev
 - id: 83744
   date: '2020-02-13'
   time: '20:30'

@@ -40,6 +40,12 @@
   - id: 561
     name: Jose Luis Pardo
     token: jose-luis-pardo
+  - id: 627
+    name: J.C. Smith
+    token: j-c-smith
+  - id: 88
+    name: Omar Itcovici & The Kingsize
+    token: omar
 - id: 28119
   date: '2012-06-06'
   time: '20:00'
@@ -73,7 +79,10 @@
 - id: 31847
   date: '2012-12-05'
   time: '20:00'
-  band_name: J.C. Smith (США)
+  band_id: 627
+  band_name: J.C. Smith
+  band_token: j-c-smith
+  band_name_raw: J.C. Smith (США)
   club_id: 277
   club_name: Джаз Кафе Underground
   club_token: underground-jazz

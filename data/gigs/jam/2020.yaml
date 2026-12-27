@@ -315,6 +315,10 @@
   club_name: JAM Club
   club_token: jam
   price: 700 руб.
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 83147
   date: '2020-01-20'
   time: '20:00'
@@ -654,6 +658,10 @@
   club_name: JAM Club
   club_token: jam
   price: 700 руб.
+  extra_bands:
+  - id: 58
+    name: Юрий Каверкин и Nothing Personal
+    token: kaverkin
 - id: 83172
   date: '2020-01-31'
   time: '20:00'
@@ -902,7 +910,10 @@
 - id: 83599
   date: '2020-03-13'
   time: '20:00'
-  band_name: Николай Арутюнов & Funky Soul
+  band_id: 65
+  band_name: Николай Арутюнов и Funky Soul
+  band_token: nikolaj-arutyunov-i-funky-soul
+  band_name_raw: Николай Арутюнов & Funky Soul
   club_id: 832
   club_name: JAM Club
   club_token: jam

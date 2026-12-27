@@ -19,9 +19,19 @@
   club_name: ROKS club
   city_id: 2
   price: 200 руб.
+  extra_bands:
+  - id: 119
+    name: Ярослав Помогайкин & 911 Band
+    token: 911-band
+  - id: 22
+    name: Big Blues Revival
+    token: big-blues-revival
 - id: 8787
   date: '2008-03-22'
+  band_id: 92
   band_name: Петр Подгородецкий
+  band_token: podgorodetsky
+  band_name_raw: Петр Подгородецкий
   club_name: 'Ресторан Штольня '
   city_id: 1
 - id: 8956
@@ -39,6 +49,7 @@
   band_token: scolder-blues
   club_name: фестиваль "Троицк,Лето!" г.Троицк www.troitskleto.ru
   city_id: 1
+  verified: false
 - id: 9024
   date: '2008-05-24'
   band_id: 13
@@ -108,12 +119,25 @@
   club_name: Раменское
   city_id: 1
   price: 400 руб.
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+  verified: false
 - id: 9282
   date: '2008-08-02'
   band_name: Blues Cousins, Никольский, ТРЕК, Stainless Blues Band, и мн. др.
   club_name: Раменское http://romantik-fest.ru
   city_id: 1
   price: 400 руб.
+  extra_bands:
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+  - id: 4
+    name: Stainless Blues Band
+    token: stainless
+  verified: false
 - id: 9381
   date: '2008-10-18'
   band_id: 70
@@ -139,13 +163,21 @@
   price: 150 руб.
 - id: 9468
   date: '2008-10-08'
+  band_id: 413
   band_name: Юрий Наумов
+  band_token: yuri-naumov
+  band_name_raw: Юрий Наумов
   city_id: 2
+  verified: false
 - id: 9469
   date: '2008-10-08'
+  band_id: 413
   band_name: Юрий Наумов
+  band_token: yuri-naumov
+  band_name_raw: Юрий Наумов
   club_name: www.kvartirniki.spb.ru
   city_id: 2
+  verified: false
 - id: 9515
   date: '2008-10-28'
   band_id: 12
@@ -165,3 +197,7 @@
   club_name: Senova
   city_id: 2
   price: бесплатный
+  extra_bands:
+  - id: 430
+    name: The Blues Alligators
+    token: blues-alligators

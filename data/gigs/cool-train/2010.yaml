@@ -228,6 +228,10 @@
   club_id: 72
   club_name: Cool Train (см. Б2)
   club_token: cool-train
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 13737
   date: '2010-11-30'
   time: '21:00'

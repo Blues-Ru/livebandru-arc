@@ -1067,6 +1067,9 @@
   - id: 710
     name: Igor Prado & Raphael Wressnig
     token: prado-wressnig
+  - id: 596
+    name: Raphael Wressnig & The Soul Gift Band
+    token: wressnig-schultz
 - id: 51660
   date: '2015-06-15'
   time: '21:00'
@@ -1460,7 +1463,10 @@
 - id: 52614
   date: '2015-07-09'
   time: '21:00'
+  band_id: 682
   band_name: Cross-Eyed Cats
+  band_token: crosseyed-cats
+  band_name_raw: Cross-Eyed Cats
   club_id: 725
   club_name: Дом у Дороги
   club_token: roadhouse
@@ -1689,7 +1695,10 @@
 - id: 52800
   date: '2015-08-06'
   time: '21:00'
+  band_id: 682
   band_name: Cross-Eyed Cats
+  band_token: crosseyed-cats
+  band_name_raw: Cross-Eyed Cats
   club_id: 725
   club_name: Дом у Дороги
   club_token: roadhouse
@@ -2066,6 +2075,10 @@
   club_name: Дом у Дороги
   club_token: roadhouse
   price: плати, сколько хочешь
+  extra_bands:
+  - id: 728
+    name: Бэнд Михаила Владимирова
+    token: bmv
 - id: 53318
   date: '2015-09-04'
   time: '21:00'
@@ -2454,6 +2467,10 @@
   club_id: 725
   club_name: Дом у Дороги
   club_token: roadhouse
+  extra_bands:
+  - id: 682
+    name: Cross-Eyed Cats
+    token: crosseyed-cats
 - id: 54911
   date: '2015-11-06'
   time: '21:00'
@@ -2793,3 +2810,6 @@
   - id: 164
     name: Михаил Кистанов и Blues'n'Roads
     token: blues-n-roads
+  - id: 551
+    name: Елена Шерри
+    token: elena-sherry

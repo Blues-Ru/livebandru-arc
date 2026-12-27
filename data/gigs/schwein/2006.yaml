@@ -16,32 +16,15 @@
   club_token: schwein
 - id: 6013
   date: '2006-05-03'
-  band_name: Rockin'Dad
+  band_id: 70
+  band_name: Rockin' Dad
+  band_token: rockindad
+  band_name_raw: Rockin'Dad
   club_id: 33
   club_name: Швайн
   club_token: schwein
   price: бесплатный
-- id: 6048
-  date: '2006-05-03'
-  band_name: Rockin'Dad
-  club_id: 33
-  club_name: Швайн
-  club_token: schwein
-  price: бесплатный
-- id: 6059
-  date: '2006-05-03'
-  band_name: Rockin'Dad
-  club_id: 33
-  club_name: Швайн
-  club_token: schwein
-  price: бесплатный
-- id: 6080
-  date: '2006-05-03'
-  band_name: Rockin'Dad
-  club_id: 33
-  club_name: Швайн
-  club_token: schwein
-  price: бесплатный
+  verified: false
 - id: 6116
   date: '2006-06-01'
   band_id: 4

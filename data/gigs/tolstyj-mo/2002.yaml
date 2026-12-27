@@ -166,6 +166,7 @@
   club_id: 30
   club_name: Толстый Мо
   club_token: tolstyj-mo
+  verified: false
 - id: 1861
   date: '2002-07-31'
   band_id: 20
@@ -174,6 +175,7 @@
   club_id: 30
   club_name: Толстый Мо
   club_token: tolstyj-mo
+  verified: false
 - id: 1908
   date: '2002-09-06'
   band_id: 15
@@ -239,6 +241,7 @@
   club_name: Толстый Мо
   club_token: tolstyj-mo
   price: бесплатный
+  verified: false
 - id: 2106
   date: '2002-12-11'
   band_id: 20

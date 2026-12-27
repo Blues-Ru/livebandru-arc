@@ -26,6 +26,10 @@
   club_name: Джаз-мастерская
   club_token: kraeved29
   price: 200-350 руб.
+  extra_bands:
+  - id: 233
+    name: Трио Ильича и Co
+    token: trio-ilicha-co
 - id: 32847
   date: '2013-01-25'
   time: '20:00'
@@ -74,6 +78,10 @@
   club_id: 443
   club_name: Джаз-мастерская
   club_token: kraeved29
+  extra_bands:
+  - id: 561
+    name: Jose Luis Pardo
+    token: jose-luis-pardo
 - id: 33440
   date: '2013-02-16'
   time: '20:00'

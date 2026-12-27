@@ -4,6 +4,10 @@
   club_id: 73
   club_name: ЦДХ
   club_token: cha
+  extra_bands:
+  - id: 414
+    name: Pera Joe
+    token: pera-joe
 - id: 4563
   date: '2005-04-29'
   band_id: 1
@@ -18,15 +22,25 @@
   club_id: 73
   club_name: ЦДХ
   club_token: cha
+  extra_bands:
+  - id: 789
+    name: Bob Brozman
+    token: bob-brozman
 - id: 5091
   date: '2005-09-22'
+  band_id: 785
   band_name: John Primer
+  band_token: john-primer
+  band_name_raw: John Primer
   club_id: 73
   club_name: ЦДХ
   club_token: cha
 - id: 5092
   date: '2005-09-23'
+  band_id: 785
   band_name: John Primer
+  band_token: john-primer
+  band_name_raw: John Primer
   club_id: 73
   club_name: ЦДХ
   club_token: cha
@@ -44,6 +58,13 @@
   club_id: 73
   club_name: ЦДХ
   club_token: cha
+  extra_bands:
+  - id: 28
+    name: Станция Мир
+    token: st-mir
+  - id: 800
+    name: Paul Lamb & The King Snakes
+    token: paul-lamb
 - id: 5459
   date: '2005-12-04'
   band_name: 'Фестиваль гармоники: Eirik Bergene & The Jumpin'' Cats, Михаил "Петрович"
@@ -51,3 +72,16 @@
   club_id: 73
   club_name: ЦДХ
   club_token: cha
+  extra_bands:
+  - id: 103
+    name: Eirik Bergene
+    token: eirik-bergene
+  - id: 46
+    name: The Jumping Cats
+    token: jumping-cats
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich

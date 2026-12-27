@@ -52,6 +52,10 @@
   club_token: cat-art
   club_name_raw: Чеширский Кот
   price: 100 руб.
+  extra_bands:
+  - id: 430
+    name: The Blues Alligators
+    token: blues-alligators
 - id: 9389
   date: '2008-10-07'
   band_name: Биг-Сур
@@ -76,6 +80,10 @@
   club_token: cat-art
   club_name_raw: Чеширский Кот
   price: 100 руб.
+  extra_bands:
+  - id: 430
+    name: The Blues Alligators
+    token: blues-alligators
 - id: 9610
   date: '2008-11-03'
   band_name: THE BLACKSQUARES THE WICKET THE MORNING AFTER

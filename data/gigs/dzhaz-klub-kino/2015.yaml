@@ -418,6 +418,10 @@
   club_id: 804
   club_name: Джаз-клуб "Кино"
   club_token: dzhaz-klub-kino
+  extra_bands:
+  - id: 476
+    name: Agafonnikov-band
+    token: agafonnikov-band
 - id: 52295
   date: '2015-07-02'
   time: '20:30'

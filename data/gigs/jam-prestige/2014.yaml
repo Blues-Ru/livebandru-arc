@@ -591,6 +591,10 @@
   club_id: 446
   club_name: Jam Prestige
   club_token: jam-prestige
+  extra_bands:
+  - id: 627
+    name: J.C. Smith
+    token: j-c-smith
 - id: 42976
   date: '2014-04-09'
   time: '20:30'
@@ -642,6 +646,10 @@
   club_id: 446
   club_name: Jam Prestige
   club_token: jam-prestige
+  extra_bands:
+  - id: 821
+    name: Lance Lopez
+    token: lance-lopez
 - id: 42983
   date: '2014-04-19'
   time: '20:00'
@@ -721,6 +729,10 @@
   club_id: 446
   club_name: Jam Prestige
   club_token: jam-prestige
+  extra_bands:
+  - id: 821
+    name: Lance Lopez
+    token: lance-lopez
 - id: 43033
   date: '2014-04-27'
   time: '20:00'

@@ -88,6 +88,10 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 58812
   date: '2016-05-23'
   time: '20:00'
@@ -208,6 +212,10 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 59096
   date: '2016-06-20'
   time: '20:00'
@@ -1193,6 +1201,10 @@
   club_id: 1
   club_name: Forte
   club_token: forte
+  extra_bands:
+  - id: 80
+    name: Lex & Team
+    token: lex-n-team
 - id: 62467
   date: '2016-12-28'
   time: '20:00'

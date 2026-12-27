@@ -27,7 +27,10 @@
   price: 70 руб
 - id: 1465
   date: '2002-02-06'
+  band_id: 28
   band_name: Станция Мир
+  band_token: st-mir
+  band_name_raw: Станция Мир
   club_id: 37
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
@@ -97,6 +100,7 @@
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
   price: 100 руб.
+  verified: false
 - id: 1567
   date: '2002-03-25'
   band_id: 30
@@ -115,15 +119,6 @@
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
   price: 70 руб
-- id: 1590
-  date: '2002-03-11'
-  band_id: 30
-  band_name: Underground Sunburn
-  band_token: underground-sunburn
-  club_id: 37
-  club_name: G.A. Blues Club
-  club_token: g.a.-blues-club
-  price: 50 руб.
 - id: 1644
   date: '2002-04-12'
   band_id: 23
@@ -169,6 +164,7 @@
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
   price: 100 руб.
+  verified: false
 - id: 1891
   date: '2002-09-13'
   band_id: 23
@@ -196,6 +192,7 @@
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
   price: 100 руб.
+  verified: false
 - id: 1937
   date: '2002-09-23'
   band_id: 30
@@ -205,6 +202,7 @@
   club_name: G.A. Blues Club
   club_token: g.a.-blues-club
   price: 100 руб.
+  verified: false
 - id: 1985
   date: '2002-10-18'
   band_id: 23

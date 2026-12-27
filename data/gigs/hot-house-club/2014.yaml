@@ -129,6 +129,10 @@
   club_name: Hot House Club
   club_token: hot-house-club
   price: бесплатный
+  extra_bands:
+  - id: 705
+    name: Клягин & Терешина Band
+    token: klyagin-tereshina
 - id: 47243
   date: '2014-10-19'
   time: '20:00'

@@ -252,6 +252,10 @@
   club_id: 48
   club_name: Филармония джазовой музыки
   club_token: jazz-hall
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 40930
   date: '2014-01-14'
   time: '20:00'
@@ -1550,6 +1554,10 @@
   club_id: 48
   club_name: Филармония джазовой музыки
   club_token: jazz-hall
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 45118
   date: '2014-08-22'
   time: '20:00'
@@ -1765,6 +1773,9 @@
   - id: 551
     name: Елена Шерри
     token: elena-sherry
+  - id: 24
+    name: Belinov Blues Band
+    token: belinov-blues-band
 - id: 45140
   date: '2014-07-05'
   time: '19:00'
@@ -1959,6 +1970,10 @@
   club_id: 48
   club_name: Филармония джазовой музыки
   club_token: jazz-hall
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 46142
   date: '2014-09-10'
   time: '20:00'
@@ -2414,6 +2429,10 @@
   club_id: 48
   club_name: Филармония джазовой музыки
   club_token: jazz-hall
+  extra_bands:
+  - id: 29
+    name: Максим Некрасов Бэнд
+    token: maksim-nekrasov-bend
 - id: 47682
   date: '2014-12-20'
   time: '20:00'

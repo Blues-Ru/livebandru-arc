@@ -4,6 +4,7 @@
   club_name: Ста'ffка
   city_id: 1
   price: бесплатный
+  verified: false
 - id: 5717
   date: '2006-02-14'
   band_id: 13
@@ -27,10 +28,14 @@
   city_id: 1
 - id: 5751
   date: '2006-02-24'
+  band_id: 69
   band_name: Drunken Sailors Band
+  band_token: drunken-sailors-band
+  band_name_raw: Drunken Sailors Band
   club_name: Pow Wow
   city_id: 1
   price: 80 руб.
+  verified: false
 - id: 5787
   date: '2006-03-19'
   band_id: 46
@@ -50,9 +55,16 @@
   band_name: 'Eirik Bergene & Tommy Kristiansen '
   club_name: 10th Annual Vladimir City Blues Fest.
   city_id: 1
+  extra_bands:
+  - id: 103
+    name: Eirik Bergene
+    token: eirik-bergene
 - id: 5878
   date: '2006-03-19'
+  band_id: 816
   band_name: Junior Watson
+  band_token: junior-watson
+  band_name_raw: Junior Watson
   club_name: 10th Annual Vladimir City Blues Fest.
   city_id: 1
 - id: 5952
@@ -70,12 +82,14 @@
   club_name: MojoClub, Санкт-Петербург
   city_id: 1
   price: от 200 рублей
+  verified: false
 - id: 6062
   date: '2006-05-11'
   band_name: Funeral Blues Band & StillWater
   club_name: S-Club (СПб, 1 линия В.О., д.14)
   city_id: 1
   price: 50 руб.
+  verified: false
 - id: 6097
   date: '2006-05-20'
   band_id: 13
@@ -96,29 +110,27 @@
   club_name: бар-клуб "TAXI"
   city_id: 2
   price: бесплатный
+  verified: false
 - id: 6160
   date: '2006-05-26'
   band_name: Blues on the water
   club_name: Mojo club (теплоходы)
   city_id: 2
+  verified: false
 - id: 6161
   date: '2006-05-26'
   band_name: Медведь и Компания
   club_name: Шансон
   city_id: 1
   price: '200'
-- id: 6162
-  date: '2006-05-26'
-  band_name: Медведь и Компания
-  club_name: Шансон
-  city_id: 1
-  price: '200'
+  verified: false
 - id: 6177
   date: '2006-06-02'
   band_name: Infinity Band
   club_name: г. Владикавказ Art club Infinity
   city_id: 1
   price: 200 руб
+  verified: false
 - id: 6206
   date: '2006-06-16'
   band_id: 13
@@ -132,6 +144,28 @@
     Cousins, Доктор Аграновский, Петрович и Hot Rod Band, Modern Blues Band'
   club_name: Лефортово
   city_id: 1
+  extra_bands:
+  - id: 13
+    name: Черный Хлеб и д-р Аграновский
+    token: agranovsky
+  - id: 1
+    name: Blues Cousins
+    token: blues-cousins
+  - id: 7
+    name: Crossroadz
+    token: crossroadz
+  - id: 15
+    name: Modern Blues Band
+    token: modern-blues-band
+  - id: 60
+    name: Петрович & Hot Rod Band
+    token: petrovich
+  - id: 780
+    name: Kid Andersen
+    token: kid-andersen
+  - id: 815
+    name: Chris Duarte
+    token: chris-duarte
 - id: 6223
   date: '2006-07-01'
   band_id: 12
@@ -160,6 +194,7 @@
   band_token: stainless
   club_name: Лефортово Блюз-фестиваль
   city_id: 1
+  verified: false
 - id: 6322
   date: '2006-07-19'
   band_id: 27
@@ -176,6 +211,7 @@
   club_name: Водоем в районе деревни Кутузово
   city_id: 1
   price: Бесплатно
+  verified: false
 - id: 6437
   date: '2006-08-27'
   band_id: 4
@@ -184,6 +220,7 @@
   club_name: Водоем в районе деревни Кутузово.
   city_id: 1
   price: Бесплатно
+  verified: false
 - id: 6454
   date: '2006-08-26'
   band_id: 13

@@ -1431,6 +1431,10 @@
   club_id: 547
   club_name: Эссе Джаз-кафе
   club_token: cafeesse
+  extra_bands:
+  - id: 61
+    name: 26 Герц
+    token: 26herz
 - id: 64897
   date: '2017-05-12'
   band_name: 'Midnight Jazz: Сергей Головня и Swing Machine'
@@ -3223,6 +3227,10 @@
   club_id: 547
   club_name: Эссе Джаз-кафе
   club_token: cafeesse
+  extra_bands:
+  - id: 820
+    name: Roy Young
+    token: roy-young
 - id: 68838
   date: '2017-11-13'
   time: '20:30'

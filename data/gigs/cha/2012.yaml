@@ -13,6 +13,10 @@
   club_id: 73
   club_name: ЦДХ
   club_token: cha
+  extra_bands:
+  - id: 476
+    name: Agafonnikov-band
+    token: agafonnikov-band
 - id: 28403
   date: '2012-06-10'
   time: '20:00'
@@ -52,3 +56,7 @@
   club_id: 73
   club_name: ЦДХ
   club_token: cha
+  extra_bands:
+  - id: 476
+    name: Agafonnikov-band
+    token: agafonnikov-band

@@ -374,15 +374,6 @@
   club_id: 35
   club_name: JFC Jazz Club
   club_token: jfc
-- id: 15800
-  date: '2011-02-23'
-  time: '20:00'
-  band_id: 141
-  band_name: Игорь Бутман
-  band_token: igor-butman
-  club_id: 35
-  club_name: JFC Jazz Club
-  club_token: jfc
 - id: 15814
   date: '2011-02-24'
   time: '20:00'
@@ -394,13 +385,6 @@
   date: '2011-02-25'
   time: '20:00'
   band_name: Ансамбль Ильи Луштака (гитара), Алексей Питкевич
-  club_id: 35
-  club_name: JFC Jazz Club
-  club_token: jfc
-- id: 15842
-  date: '2011-02-26'
-  time: '20:00'
-  band_name: Михаил Эдельштейн (гитара), Джерри Ким (гитара)
   club_id: 35
   club_name: JFC Jazz Club
   club_token: jfc
@@ -1292,6 +1276,9 @@
   - id: 497
     name: Ольга Пономарева
     token: olga-ponomareva
+  - id: 496
+    name: Black & White
+    token: black-n-white
 - id: 21375
   date: '2011-09-07'
   time: '19:30'
@@ -1598,13 +1585,6 @@
   club_id: 35
   club_name: JFC Jazz Club
   club_token: jfc
-- id: 20643
-  date: '2011-07-08'
-  time: '19:30'
-  band_name: Gang Blues Band
-  club_id: 35
-  club_name: JFC Jazz Club
-  club_token: jfc
 - id: 20645
   date: '2011-07-10'
   time: '19:30'
@@ -1837,6 +1817,9 @@
   - id: 497
     name: Ольга Пономарева
     token: olga-ponomareva
+  - id: 496
+    name: Black & White
+    token: black-n-white
 - id: 21003
   date: '2011-08-26'
   time: '19:30'
@@ -2032,6 +2015,10 @@
   club_name: JFC Jazz Club
   club_token: jfc
   price: от 200р.
+  extra_bands:
+  - id: 273
+    name: The Blues Gang
+    token: blues-gang
 - id: 21379
   date: '2011-09-11'
   time: '19:30'
@@ -2143,6 +2130,9 @@
   - id: 497
     name: Ольга Пономарева
     token: olga-ponomareva
+  - id: 496
+    name: Black & White
+    token: black-n-white
 - id: 21903
   date: '2011-10-11'
   time: '19:30'
@@ -2555,6 +2545,9 @@
   - id: 497
     name: Ольга Пономарева
     token: olga-ponomareva
+  - id: 496
+    name: Black & White
+    token: black-n-white
 - id: 22413
   date: '2011-11-07'
   time: '19:30'

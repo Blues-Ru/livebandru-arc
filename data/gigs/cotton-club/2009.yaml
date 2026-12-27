@@ -330,6 +330,9 @@
   - id: 88
     name: Omar Itcovici & The Kingsize
     token: omar
+  - id: 807
+    name: Mud Morganfield
+    token: mud-morganfield
 - id: 10948
   date: '2009-10-17'
   time: '20:30'
@@ -343,6 +346,9 @@
   - id: 88
     name: Omar Itcovici & The Kingsize
     token: omar
+  - id: 807
+    name: Mud Morganfield
+    token: mud-morganfield
 - id: 10949
   date: '2009-10-18'
   time: '20:00'
@@ -396,6 +402,9 @@
   - id: 19
     name: Dr. Nick
     token: dr-nick
+  - id: 595
+    name: Ольга Олейникова
+    token: olga-oleynikova
 - id: 10939
   date: '2009-10-08'
   time: '21:00'
@@ -496,6 +505,10 @@
   club_name: Cotton Club
   club_token: cotton-club
   price: 500 руб.
+  extra_bands:
+  - id: 164
+    name: Михаил Кистанов и Blues'n'Roads
+    token: blues-n-roads
 - id: 11097
   date: '2009-10-30'
   time: '23:00'
@@ -514,6 +527,10 @@
   club_name: Cotton Club
   club_token: cotton-club
   price: 400 руб.
+  extra_bands:
+  - id: 411
+    name: Гастарбайтер Блюз
+    token: gastarbayter-blues
 - id: 11099
   date: '2009-11-01'
   time: '20:00'
@@ -567,6 +584,9 @@
   - id: 19
     name: Dr. Nick
     token: dr-nick
+  - id: 595
+    name: Ольга Олейникова
+    token: olga-oleynikova
 - id: 11113
   date: '2009-11-19'
   time: '20:00'
@@ -775,6 +795,10 @@
   club_name: Cotton Club
   club_token: cotton-club
   price: 500 руб.
+  extra_bands:
+  - id: 164
+    name: Михаил Кистанов и Blues'n'Roads
+    token: blues-n-roads
 - id: 11137
   date: '2009-11-27'
   time: '23:30'

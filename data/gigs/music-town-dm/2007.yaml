@@ -148,7 +148,10 @@
   club_token: music-town-dm
 - id: 7508
   date: '2007-05-16'
+  band_id: 285
   band_name: Richie's Blues Band
+  band_token: richies-blues-band
+  band_name_raw: Richie's Blues Band
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -166,12 +169,7 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
-- id: 7604
-  date: '2007-05-27'
-  band_name: Mississippi Twins (Кораблин&Гиверц)
-  club_id: 102
-  club_name: Music Town (Дмитровка)
-  club_token: music-town-dm
+  verified: false
 - id: 7656
   date: '2007-06-03'
   band_id: 19
@@ -278,7 +276,10 @@
   club_token: music-town-dm
 - id: 7905
   date: '2007-08-15'
+  band_id: 71
   band_name: Арсен Шомахов
+  band_token: arsen-shomakhov
+  band_name_raw: Арсен Шомахов
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -337,6 +338,7 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  verified: false
 - id: 8111
   date: '2007-09-27'
   band_id: 12
@@ -423,9 +425,13 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  verified: false
 - id: 8221
   date: '2007-11-01'
+  band_id: 87
   band_name: Мистер Твистер
+  band_token: mister-twister
+  band_name_raw: Мистер Твистер
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -453,13 +459,19 @@
   club_token: music-town-dm
 - id: 8225
   date: '2007-11-05'
-  band_name: Lex&Team
+  band_id: 80
+  band_name: Lex & Team
+  band_token: lex-n-team
+  band_name_raw: Lex&Team
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
 - id: 8226
   date: '2007-11-06'
-  band_name: Richie’s Blues Band
+  band_id: 285
+  band_name: Richie's Blues Band
+  band_token: richies-blues-band
+  band_name_raw: Richie’s Blues Band
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -472,12 +484,6 @@
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
 - id: 8227
-  date: '2007-11-09'
-  band_name: Sapgir Band
-  club_id: 102
-  club_name: Music Town (Дмитровка)
-  club_token: music-town-dm
-- id: 8286
   date: '2007-11-09'
   band_name: Sapgir Band
   club_id: 102
@@ -534,23 +540,21 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
-- id: 8282
-  date: '2007-11-16'
-  band_id: 12
-  band_name: Денис Мажуков и Off Beat
-  band_token: offbeat
-  club_id: 102
-  club_name: Music Town (Дмитровка)
-  club_token: music-town-dm
 - id: 8234
   date: '2007-11-17'
-  band_name: Грассмейстер
+  band_id: 8
+  band_name: ГрАссмейстер
+  band_token: grassmejster
+  band_name_raw: Грассмейстер
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
 - id: 8235
   date: '2007-11-18'
-  band_name: Bosa Brava Club
+  band_id: 98
+  band_name: Bossa Bravo Club
+  band_token: bossa-bravo
+  band_name_raw: Bosa Brava Club
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
@@ -590,6 +594,13 @@
   club_id: 102
   club_name: Music Town (Дмитровка)
   club_token: music-town-dm
+  extra_bands:
+  - id: 71
+    name: Арсен Шомахов
+    token: arsen-shomakhov
+  - id: 120
+    name: Wolf Mail
+    token: wolf-mail
 - id: 8297
   date: '2007-12-04'
   band_id: 27
