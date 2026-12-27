@@ -100,4 +100,18 @@
   </div>
   {% endif %}
 </div>
+{%- if bluesru_photos %}
+<div class="clear"></div>
+<h4 class="und">Фото на Blues.Ru</h4>
+<div id="photosBox">
+  {% for p in bluesru_photos %}
+  <div class="thumbnail">
+    <a class="thumblink" href="https://blues.ru{{ p.url }}" target="_blank"><img src="https://blues.ru{{ p.thumb }}" loading="lazy" alt="" /></a>
+    <a class="subj" href="https://blues.ru{{ p.url }}" target="_blank">{{ p.title }}</a><br/>
+    <span class="aux">{{ p.date[:4] }}, {{ p.photo_count }} фото</span>
+  </div>
+  {% endfor %}
+</div>
+<div class="clear"></div>
+{%- endif %}
 {% endblock %}

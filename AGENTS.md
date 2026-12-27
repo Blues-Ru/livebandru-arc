@@ -27,3 +27,12 @@ paths, not hostnames, so the main project cannot do this for static pages. Do no
 **DNS**: keep `liveband.ru` and `www.liveband.ru` **DNS only** (grey cloud). The Cloudflare
 proxy blocks visitors from Russia. Cloudflare may turn it on when a custom domain is added
 or moved, so check it afterwards.
+
+## Photos on Blues.Ru
+
+Band pages link to photo albums on blues.ru ("Фото на Blues.Ru"). The list is
+`data/bluesru_photos.json`, a copy of `https://blues.ru/photo/artists.json`; the build never
+contacts blues.ru. After galleries or their tags change there, copy the file again:
+`curl -sf https://blues.ru/photo/artists.json -o data/bluesru_photos.json`. A gallery names
+its bands in `liveband_tags` (blues.ru repo), so a renamed band token must be changed there too.
+Thumbnails load from blues.ru.

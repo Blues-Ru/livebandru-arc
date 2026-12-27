@@ -55,6 +55,20 @@ def load_gigs() -> list:
     return gigs
 
 
+def load_bluesru_photos() -> dict:
+    """{band token: [photo album on blues.ru, ...]}, oldest first.
+
+    data/bluesru_photos.json is a copy of https://blues.ru/photo/artists.json,
+    refreshed by hand; see AGENTS.md.
+    """
+    by_token = defaultdict(list)
+    albums = json.loads((DATA / "bluesru_photos.json").read_text(encoding="utf-8"))
+    for album in sorted(albums, key=lambda a: a['date']):
+        for token in album['bands']:
+            by_token[token].append(album)
+    return by_token
+
+
 def gig_band_ids(gig) -> set:
     """Ids of every band card linked to a gig: the headliner and extra_bands.
 
@@ -418,6 +432,7 @@ def generate_bands(env, bands, gigs_by_band, gigs_by_club, clubs_by_id, bands_by
     tmpl_reviews = env.get_template('band_reviews.html.j2')
     tmpl_music   = env.get_template('band_music.html.j2')
     tmpl_photo   = env.get_template('band_photo.html.j2')
+    bluesru_photos = load_bluesru_photos()
 
     for band in bands:
         token    = band['token']
@@ -479,6 +494,7 @@ def generate_bands(env, bands, gigs_by_band, gigs_by_club, clubs_by_id, bands_by
             'main_youtube': main_yt,
             'music_clips': music_clips_nav,
             'year_stats': year_stats,
+            'bluesru_photos': bluesru_photos.get(token, []),
             'gigs_block_align': 'lBlock' if has_music else 'wBlock',
             'music_block_align': 'rBlock' if has_gigs else 'wBlock',
         }
